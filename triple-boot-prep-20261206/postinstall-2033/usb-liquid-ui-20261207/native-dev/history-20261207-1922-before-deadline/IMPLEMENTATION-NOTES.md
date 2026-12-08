@@ -1,0 +1,20 @@
+# Liquid picker implementation status
+
+2026-12-07: approved dark/logo production implementation, source frozen for main-thread build and performance validation.
+
+- TBUI0001 exact 10 records, RGBA8, 16 MiB cap; ID1=1280x800, ID2=420x476 ->210x238, ID3=768x128 first 12 64px cells ->16px glyphs; ID10..16=384x448 ->192x224.
+- Uniform centered scale=min(w/1280,h/800); main/rescue tiles left304/544/784 top276; glass left=centerX-105 top274; tools ID13 ->32x37 centered(screenW-60scale,screenH-60scale); countdown center(640,720).
+- Initial Windows, 15-second default Windows; any input cancels countdown. Arrows cycle four main/three rescue items; Tab focuses tool; Enter opens rescue; rescue Esc restores tool focus; main Esc returns EFI_ABORTED.
+- Files are exclusively LoadedImage.DeviceHandle/EFI/TribootLiquid. Only existing 1024-byte choice.env is opened writable: one Write, Flush, Close, reopen, size+EOF+byte-exact readback. Never CREATE, resize, delete, load an OS, ExitBootServices, reboot or write logs.
+- GOP selection prefers console GOP, then enumerated GOP handles. EDID Active/Discovered on selected GOP, then console handle; no global EDID association. Validate header/checksum/DTD; prefer native, then2560x1600/1920x1200/1920x1080/1280x800, actual SetMode. Free every QueryMode buffer.
+- Startup premultiplied BGRA conversion and bilinear resampling; background/main/rescue foreground+opaque rows; 17 page phases (endpoints reused), 15 interior foreground/row pairs. Extra phase RAM about93.3MB at2560x1600; insufficient allocation safely returns EFI error.
+- 200ms Q16 cubic time motion and current-position retarget; 8ms periodic wakeup. No FPS claim from timer. Normal animation only old/new glass; page only row/tool. No per-frame full-screen repaint or source resampling.
+- Glass refraction uses startup integer LUT with sparse rim intervals, cached background sampling and whole-location bounds guard; no per-frame sqrt/blur. SSE2 source-over/phase caches and fused glass+foreground keep logos/text crisp.
+- Row restoration excludes live-glass holes, avoiding duplicate background/static/reset copies. BGRX direct framebuffer uses validated stride/size/base+length then REP row copy; RGBX uses SSE2 channel swap; bitmask/BltOnly use GOP.Blt. Original mode, screen, cursor restored on every exit.
+- Same production binary diagnostics: only CPUID TCGTCGTCGTCG or explicit UTF16 LoadOptions token TBUI_DIAGNOSTIC permits COM1 I/O. Animation records in RAM; serial dump only after cleanup. Ordinary physical execution performs no port I/O.
+- TBUI_MODE w h pixelFormat stride framebufferBytes direct; TBUI_GOP original selected; TBUI_EDID w h; TBUI_PCI vendor device or unknown (same GOP handle only).
+- TBUI_FRAME renderStartUs drawUs presentUs dirtyPixels focusPhysicalPx episodeID; only animation, including terminal frame; idle->motion increments episode, rapid reversal keeps it. TBUI_STATS totalAnimationFrames lostRecords; TBUI_EXIT EFIstatus.
+- Verified strict Zig0.14.1 -O2 -Wall -Wextra -Werror UEFI build; host actual-production SIMD/scalar pixel checks, framebuffer guards, RGBX swap, and current-position reversal. Main thread owns QEMU/real draw+present and deployment; current candidate still requires final same-binary performance/cadence validation. No width-step deformation added.
+- Compile: M/tools/zig-x86_64-windows-0.14.1/zig.exe cc -target x86_64-uefi -std=c11 -ffreestanding -fno-builtin -fno-stack-protector -mno-red-zone -fshort-wchar -mno-stack-arg-probe -O2 -Wall -Wextra -Werror -nostdlib -Wl,--entry,efi_main L/src/picker.c -o L/native-dev/Picker.efi
+- Compile environment: ZIG_GLOBAL_CACHE_DIR=L/native-dev/zig-global-cache; ZIG_LOCAL_CACHE_DIR=L/native-dev/zig-local-cache; TEMP=TMP=L/native-dev/temp. native-dev temporary binaries are not stage deliverables.
+- Known limits: no verified physical GPU identity/FPS/scanout; EDID absent in current OVMF means documented fallback wins. A build_caches allocation failure can retain its local wallpaper/tile until UEFI image teardown; APP-owned allocations are freed. Final notes/source/binary hashes are supplied to main thread separately.

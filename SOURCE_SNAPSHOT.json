@@ -1,0 +1,2312 @@
+{
+  "source_repository": "weiliang12331/private-projects-workspace",
+  "source_commit": "0d6fbbcd7dd97fd75306e52fe96c92b1d28b3e6f",
+  "project_title": "三系统引导与图形菜单工具",
+  "source_file_count": 384,
+  "files": [
+    {
+      "path": "finish_graphical_boot.py",
+      "source_path": "finish_graphical_boot.py",
+      "sha256": "7b1acc0fcf55462f9e5ee878d522b9239942a1e46cdf68eb20533daeba167fa2",
+      "original_sha256": "7b1acc0fcf55462f9e5ee878d522b9239942a1e46cdf68eb20533daeba167fa2"
+    },
+    {
+      "path": "localize_boot_menu_zh.py",
+      "source_path": "localize_boot_menu_zh.py",
+      "sha256": "492e0b5de4f1137be5729fc062fc352447bfa095f114f4d978e4b468176672b8",
+      "original_sha256": "492e0b5de4f1137be5729fc062fc352447bfa095f114f4d978e4b468176672b8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/audit_readonly.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/audit_readonly.py",
+      "sha256": "d6d966369792ede5159cdd6b82bcb4f065dcfec602c28173ff28509423a521b2",
+      "original_sha256": "d6d966369792ede5159cdd6b82bcb4f065dcfec602c28173ff28509423a521b2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/crosscheck.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/crosscheck.py",
+      "sha256": "64ad548f5a6e308c901fa95b2e991d4fdb8ee82938c4c30acae8d55fd96591d5",
+      "original_sha256": "64ad548f5a6e308c901fa95b2e991d4fdb8ee82938c4c30acae8d55fd96591d5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/finalize_evidence.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/finalize_evidence.py",
+      "sha256": "03bfa8f6042d39edb6890c395d72e183fe8dc92894709f8b09d8296a857d88d2",
+      "original_sha256": "03bfa8f6042d39edb6890c395d72e183fe8dc92894709f8b09d8296a857d88d2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/prepare_bootargs_candidate.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/prepare_bootargs_candidate.py",
+      "sha256": "d5b41d2c1513b2e632feb0fbac168840174521be2e206703e85ed4286faec72b",
+      "original_sha256": "d5b41d2c1513b2e632feb0fbac168840174521be2e206703e85ed4286faec72b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/provenance_compare.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/provenance_compare.py",
+      "sha256": "337aa84d575c8fc34f842e676693f6504b716c5ff726946eb6de95909ee91924",
+      "original_sha256": "337aa84d575c8fc34f842e676693f6504b716c5ff726946eb6de95909ee91924"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/upstream-1401-policy.py",
+      "source_path": "triple-boot-prep-20261206/agent-efi/upstream-1401-policy.py",
+      "sha256": "de8717f4368f0c9f57bba876b53e7ec4c09091e2a54f1043b85ebec33ae7b4c5",
+      "original_sha256": "de8717f4368f0c9f57bba876b53e7ec4c09091e2a54f1043b85ebec33ae7b4c5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-efi/upstream-v2.6.5-README.md",
+      "source_path": "triple-boot-prep-20261206/agent-efi/upstream-v2.6.5-README.md",
+      "sha256": "6e6391657c5c883aeb9e14d49c1a7ee8fd472accaf9998ef10f085f18cbbb479",
+      "original_sha256": "6e6391657c5c883aeb9e14d49c1a7ee8fd472accaf9998ef10f085f18cbbb479"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/collect-current-usb.ps1",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/collect-current-usb.ps1",
+      "sha256": "001a4cf779c63675fdd0119dd86ff5939f770f25f0701d6a49b3a1c93485f81c",
+      "original_sha256": "001a4cf779c63675fdd0119dd86ff5939f770f25f0701d6a49b3a1c93485f81c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/finalize-audit.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/finalize-audit.py",
+      "sha256": "e7eebdbf23b4da43eba80938b1c72bb60677b4de8c60bd9e907bdc37e04670ef",
+      "original_sha256": "e7eebdbf23b4da43eba80938b1c72bb60677b4de8c60bd9e907bdc37e04670ef"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/finish-ubuntu-menu.candidate.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/finish-ubuntu-menu.candidate.sh",
+      "sha256": "bdeae90f1c42ba248b65dd7eef29ae4f09c48795738699af76e4a56c1fcc548d",
+      "original_sha256": "bdeae90f1c42ba248b65dd7eef29ae4f09c48795738699af76e4a56c1fcc548d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/inspect-nvidia-license.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/inspect-nvidia-license.py",
+      "sha256": "5359b10d6515bb3f2ab06ccdf35d21390be44fdd4a7304302a0b9837c80e662c",
+      "original_sha256": "5359b10d6515bb3f2ab06ccdf35d21390be44fdd4a7304302a0b9837c80e662c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/inspect-offline-and-theme.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/inspect-offline-and-theme.py",
+      "sha256": "9493e737dd50886599a7e796335d0451f4358c45edc6281199e96c992143ceec",
+      "original_sha256": "9493e737dd50886599a7e796335d0451f4358c45edc6281199e96c992143ceec"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/live-preflight-readonly.candidate.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/live-preflight-readonly.candidate.sh",
+      "sha256": "2c978e400f3cab444ad0cee0855ce343f057257fe4e29fd1534431c8b255b872",
+      "original_sha256": "2c978e400f3cab444ad0cee0855ce343f057257fe4e29fd1534431c8b255b872"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-chmod-config/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-chmod-config/mock-transaction.sh",
+      "sha256": "f4149e0c107edbf8e67c5d91df31f318c4de6ae687dee96e1b0d05d813df2213",
+      "original_sha256": "f4149e0c107edbf8e67c5d91df31f318c4de6ae687dee96e1b0d05d813df2213"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-copy-theme/mock-transaction.sh",
+      "sha256": "74195740e091eaaed27f2243d49cd47cdcfeaf6be931b8accd3b7d0a74afe717",
+      "original_sha256": "74195740e091eaaed27f2243d49cd47cdcfeaf6be931b8accd3b7d0a74afe717"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-grub-mkconfig/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-grub-mkconfig/mock-transaction.sh",
+      "sha256": "f8686c4c189b34c4982cea722acb511fbb7f98c82f055cf72517d692dbccb18f",
+      "original_sha256": "f8686c4c189b34c4982cea722acb511fbb7f98c82f055cf72517d692dbccb18f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-grub-script-check/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-grub-script-check/mock-transaction.sh",
+      "sha256": "f300368f9f750962a56b8cffd6086059d871e390d1a94377dcdad6b716495f6f",
+      "original_sha256": "f300368f9f750962a56b8cffd6086059d871e390d1a94377dcdad6b716495f6f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-publish/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-publish/mock-transaction.sh",
+      "sha256": "2336f1b141739ecd5d1347542e52822bdbb1116bb604c18cc447a1620a41f8f8",
+      "original_sha256": "2336f1b141739ecd5d1347542e52822bdbb1116bb604c18cc447a1620a41f8f8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-stage-mktemp/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-stage-mktemp/mock-transaction.sh",
+      "sha256": "14fa2d5ef227644b488b0b749154ffe33ab590a6adfce0c9f9dd20246fae9c8f",
+      "original_sha256": "14fa2d5ef227644b488b0b749154ffe33ab590a6adfce0c9f9dd20246fae9c8f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-success/mock-rollback.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-success/mock-rollback.sh",
+      "sha256": "1bfd42ceb5e341ee76ea9d05c351c63173ba6ccc352077ae5fd95a47cd156e39",
+      "original_sha256": "1bfd42ceb5e341ee76ea9d05c351c63173ba6ccc352077ae5fd95a47cd156e39"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-success/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/candidate-success/mock-transaction.sh",
+      "sha256": "21761d7e05e0ba22f3e6615d3da8cbe6a44aa5b5728ff1f5bc8da8126d9f10bd",
+      "original_sha256": "21761d7e05e0ba22f3e6615d3da8cbe6a44aa5b5728ff1f5bc8da8126d9f10bd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/original-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v2/original-copy-theme/mock-transaction.sh",
+      "sha256": "74cccc9e9c1e428ebba139c01aa7c28413dd5ed4e1e59f9e4633a7385327c875",
+      "original_sha256": "74cccc9e9c1e428ebba139c01aa7c28413dd5ed4e1e59f9e4633a7385327c875"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-chmod-config/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-chmod-config/mock-transaction.sh",
+      "sha256": "21f47b2025dbaa6268f3173dfc9238557a0e8a4294f175ef348ca1d0876f87fb",
+      "original_sha256": "21f47b2025dbaa6268f3173dfc9238557a0e8a4294f175ef348ca1d0876f87fb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-copy-theme/mock-transaction.sh",
+      "sha256": "22a548c3e8df7104cd7e1b7af0570bb503aaa4b3b71d21ded86f3a9be6209fe4",
+      "original_sha256": "22a548c3e8df7104cd7e1b7af0570bb503aaa4b3b71d21ded86f3a9be6209fe4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-grub-mkconfig/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-grub-mkconfig/mock-transaction.sh",
+      "sha256": "790915c7df67c5cacb6af607bc99fa1aa5cbcefef979c5168624f2f92062d3ef",
+      "original_sha256": "790915c7df67c5cacb6af607bc99fa1aa5cbcefef979c5168624f2f92062d3ef"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-grub-script-check/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-grub-script-check/mock-transaction.sh",
+      "sha256": "f946419e47d64092b28aa7c865dc9458ed5f167125aa9162e4444fb794db8afc",
+      "original_sha256": "f946419e47d64092b28aa7c865dc9458ed5f167125aa9162e4444fb794db8afc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-publish/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-publish/mock-transaction.sh",
+      "sha256": "a3d049b5211ed1f4d3544a8dbacfac0db6b0f65322fbe311d9eae97201f49459",
+      "original_sha256": "a3d049b5211ed1f4d3544a8dbacfac0db6b0f65322fbe311d9eae97201f49459"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-stage-mktemp/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-stage-mktemp/mock-transaction.sh",
+      "sha256": "bbf54040b48ec911c77226190de825e0c8ba5aed289e07cc0d226b3229bdab38",
+      "original_sha256": "bbf54040b48ec911c77226190de825e0c8ba5aed289e07cc0d226b3229bdab38"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-success/mock-rollback.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-success/mock-rollback.sh",
+      "sha256": "07c064cd1a2173a0430125e8a3a7260ca7161182bf58444c4bedb16be38f9bcc",
+      "original_sha256": "07c064cd1a2173a0430125e8a3a7260ca7161182bf58444c4bedb16be38f9bcc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-success/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/candidate-success/mock-transaction.sh",
+      "sha256": "0832cb0cc5e5d9a759078d1ce481dcef16c3e62399ca64c6de2ee8d68c917282",
+      "original_sha256": "0832cb0cc5e5d9a759078d1ce481dcef16c3e62399ca64c6de2ee8d68c917282"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/original-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v3/original-copy-theme/mock-transaction.sh",
+      "sha256": "89db176569656a087705e463b7bf8e32ecc5e5f9400fb39bc5b3acee98c43e84",
+      "original_sha256": "89db176569656a087705e463b7bf8e32ecc5e5f9400fb39bc5b3acee98c43e84"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-chmod-config/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-chmod-config/mock-transaction.sh",
+      "sha256": "d9956cfb75ceb7004ebc11edb9ea9e4de4caf23ce14429636e6398a5a2169c63",
+      "original_sha256": "d9956cfb75ceb7004ebc11edb9ea9e4de4caf23ce14429636e6398a5a2169c63"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-copy-theme/mock-transaction.sh",
+      "sha256": "e4504f6e5c589d4117b2b436e920225f8034edd1004e35eadb70089668eb562c",
+      "original_sha256": "e4504f6e5c589d4117b2b436e920225f8034edd1004e35eadb70089668eb562c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-grub-mkconfig/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-grub-mkconfig/mock-transaction.sh",
+      "sha256": "ab10f9ff899bfc142d9940884c3cb2adbe89ba7f9db24757053a42fe60d56d6e",
+      "original_sha256": "ab10f9ff899bfc142d9940884c3cb2adbe89ba7f9db24757053a42fe60d56d6e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-grub-script-check/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-grub-script-check/mock-transaction.sh",
+      "sha256": "0968e9b948b643457393471e3c99ee8f86d711a1d77c422c674c6c3e37b0d34f",
+      "original_sha256": "0968e9b948b643457393471e3c99ee8f86d711a1d77c422c674c6c3e37b0d34f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-publish-and-restore/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-publish-and-restore/mock-transaction.sh",
+      "sha256": "5a03632e0905bbba05ed3fd85bac59f9179a5d76f94d78d2e269dfea8097b3d9",
+      "original_sha256": "5a03632e0905bbba05ed3fd85bac59f9179a5d76f94d78d2e269dfea8097b3d9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-publish/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-publish/mock-transaction.sh",
+      "sha256": "7c7aa606bcd9da6fc707c18c8135c23047767532618e2712c40dc054b2a1956c",
+      "original_sha256": "7c7aa606bcd9da6fc707c18c8135c23047767532618e2712c40dc054b2a1956c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-stage-mktemp/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-stage-mktemp/mock-transaction.sh",
+      "sha256": "249646dbc55454a558b894b619ce371a53c875d6354cd2ff2e6f57ce81776820",
+      "original_sha256": "249646dbc55454a558b894b619ce371a53c875d6354cd2ff2e6f57ce81776820"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-success/mock-rollback.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-success/mock-rollback.sh",
+      "sha256": "8ec14342208e7913dad14e57f4b24c38b6be9cba80a753ee76351771fcee1a6f",
+      "original_sha256": "8ec14342208e7913dad14e57f4b24c38b6be9cba80a753ee76351771fcee1a6f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-success/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/candidate-success/mock-transaction.sh",
+      "sha256": "e44ec4114a84ff4fa21c68226cd73b555fcc80cce166749c0968ae8df8c4c352",
+      "original_sha256": "e44ec4114a84ff4fa21c68226cd73b555fcc80cce166749c0968ae8df8c4c352"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/original-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests-v4/original-copy-theme/mock-transaction.sh",
+      "sha256": "cfe908ef114a37118afe00d429f074287aff2b7447e55d17c064a737710a3573",
+      "original_sha256": "cfe908ef114a37118afe00d429f074287aff2b7447e55d17c064a737710a3573"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-chmod-config/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-chmod-config/mock-transaction.sh",
+      "sha256": "1a1e966b2951332b62329a018c308d8577bf12f0a2ed727ae9dd9c8694c55e87",
+      "original_sha256": "1a1e966b2951332b62329a018c308d8577bf12f0a2ed727ae9dd9c8694c55e87"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-copy-theme/mock-transaction.sh",
+      "sha256": "4f7cda5d46557634c42df76bf15b198fbb613a955bc72354c2b5b1b1f00a8b08",
+      "original_sha256": "4f7cda5d46557634c42df76bf15b198fbb613a955bc72354c2b5b1b1f00a8b08"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-grub-mkconfig/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-grub-mkconfig/mock-transaction.sh",
+      "sha256": "e897466875e00499b656e119987f1788ca2572cf961eb9e5636f372cd3ed1f49",
+      "original_sha256": "e897466875e00499b656e119987f1788ca2572cf961eb9e5636f372cd3ed1f49"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-grub-script-check/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-grub-script-check/mock-transaction.sh",
+      "sha256": "b101f87b2243e7c14d495474740ada9ba4c16fdbd0333d83ecc550964ba9fd22",
+      "original_sha256": "b101f87b2243e7c14d495474740ada9ba4c16fdbd0333d83ecc550964ba9fd22"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-publish/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-publish/mock-transaction.sh",
+      "sha256": "f1bd0a2d9586633fcc7bdf6eb16d13413fdcd8e4289609bc641c7b2a2530ed06",
+      "original_sha256": "f1bd0a2d9586633fcc7bdf6eb16d13413fdcd8e4289609bc641c7b2a2530ed06"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-stage-mktemp/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-stage-mktemp/mock-transaction.sh",
+      "sha256": "8bb056ae1fb8f2c80fa36fc2a8bbe27d23ada1822b56afaa9f7c70b6e38ec449",
+      "original_sha256": "8bb056ae1fb8f2c80fa36fc2a8bbe27d23ada1822b56afaa9f7c70b6e38ec449"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-success/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/candidate-success/mock-transaction.sh",
+      "sha256": "96ac93319aa9ef7990d8a3c2766c59946565fa15fbb4c598b62cebe649302cd4",
+      "original_sha256": "96ac93319aa9ef7990d8a3c2766c59946565fa15fbb4c598b62cebe649302cd4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/original-copy-theme/mock-transaction.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/mock-tests/original-copy-theme/mock-transaction.sh",
+      "sha256": "ec063028467e0357d2fec58dbfe7b7ec64cdb33caa82454257114cac19c707da",
+      "original_sha256": "ec063028467e0357d2fec58dbfe7b7ec64cdb33caa82454257114cac19c707da"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/test-candidates.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/test-candidates.py",
+      "sha256": "3620b54d5582082e87cc09774ce9416fc634aeced5545dc14e3bd23bb8ac0c34",
+      "original_sha256": "3620b54d5582082e87cc09774ce9416fc634aeced5545dc14e3bd23bb8ac0c34"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-key-files.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-key-files.py",
+      "sha256": "b1381a668ed9d9175df3aec74f350e0a88d553e1fd18bdd951a48c1dce15e0ae",
+      "original_sha256": "b1381a668ed9d9175df3aec74f350e0a88d553e1fd18bdd951a48c1dce15e0ae"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-parent-offline-set.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-parent-offline-set.py",
+      "sha256": "98bdfc42db9f5f2f89312d598968e5c4b353da828ed02c79c385d63be7d21832",
+      "original_sha256": "98bdfc42db9f5f2f89312d598968e5c4b353da828ed02c79c385d63be7d21832"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-software-provides.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/audit-round2/verify-software-provides.py",
+      "sha256": "4f7d72c66016527dd98f6d6b2d68c37cd88d3d5a01a260cde33aaa05750f479e",
+      "original_sha256": "4f7d72c66016527dd98f6d6b2d68c37cd88d3d5a01a260cde33aaa05750f479e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/collect_inventory.ps1",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/collect_inventory.ps1",
+      "sha256": "253d5b93e7ff55e665599417e5752cbe43403f5c80828733f9aed9a2ffee5db8",
+      "original_sha256": "253d5b93e7ff55e665599417e5752cbe43403f5c80828733f9aed9a2ffee5db8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/inspect_boot.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/inspect_boot.py",
+      "sha256": "692e9950af17b5daab09d3681b9e54727d1b560de5412965a0d29c0c4382b900",
+      "original_sha256": "692e9950af17b5daab09d3681b9e54727d1b560de5412965a0d29c0c4382b900"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/live-preflight-readonly.sh",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/live-preflight-readonly.sh",
+      "sha256": "71f735af177d67a2fa83ce0bc1396ee223dd3c9d40cbdf01a4687744a5e2c15f",
+      "original_sha256": "71f735af177d67a2fa83ce0bc1396ee223dd3c9d40cbdf01a4687744a5e2c15f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/agent-ubuntu/verify_media.py",
+      "source_path": "triple-boot-prep-20261206/agent-ubuntu/verify_media.py",
+      "sha256": "9dab613e198e573f71bc0e614329ab2e12b0b09822723cc03c32a869dae039cd",
+      "original_sha256": "9dab613e198e573f71bc0e614329ab2e12b0b09822723cc03c32a869dae039cd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/audit-round3/collect-current-readonly.ps1",
+      "source_path": "triple-boot-prep-20261206/audit-round3/collect-current-readonly.ps1",
+      "sha256": "14606883e268855ef73d42bf7b8f2394046c8276310fe738ab3296a1870939ff",
+      "original_sha256": "14606883e268855ef73d42bf7b8f2394046c8276310fe738ab3296a1870939ff"
+    },
+    {
+      "path": "triple-boot-prep-20261206/audit-round3/compare-inventory-and-media.py",
+      "source_path": "triple-boot-prep-20261206/audit-round3/compare-inventory-and-media.py",
+      "sha256": "746079335f39919eeff64447bf335f4de10d3e724a4a9a8436a2f18616d02977",
+      "original_sha256": "746079335f39919eeff64447bf335f4de10d3e724a4a9a8436a2f18616d02977"
+    },
+    {
+      "path": "triple-boot-prep-20261206/audit-round3/verify-config-and-prepare-recovery.py",
+      "source_path": "triple-boot-prep-20261206/audit-round3/verify-config-and-prepare-recovery.py",
+      "sha256": "09b148970231feb95d0c5cb9b7cd28d8bd5fd26176dfbe59eeb2409a4b87671b",
+      "original_sha256": "09b148970231feb95d0c5cb9b7cd28d8bd5fd26176dfbe59eeb2409a4b87671b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/audit-round3/verify-deliverables.py",
+      "source_path": "triple-boot-prep-20261206/audit-round3/verify-deliverables.py",
+      "sha256": "57f098391ec0c0aa3a9c16d331aca4e9cee7c17455fd0698a8186a3def560f6c",
+      "original_sha256": "57f098391ec0c0aa3a9c16d331aca4e9cee7c17455fd0698a8186a3def560f6c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/audit-round3/verify-postdeployment-readonly.py",
+      "source_path": "triple-boot-prep-20261206/audit-round3/verify-postdeployment-readonly.py",
+      "sha256": "453e2d455f58481bbcc6d46c39fb4e300788a5446baf115557ab49a9cf625d84",
+      "original_sha256": "453e2d455f58481bbcc6d46c39fb4e300788a5446baf115557ab49a9cf625d84"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/Tahoe-README-before-review.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/Tahoe-README-before-review.md",
+      "sha256": "946c995617c8c6d7ded45785d7457d8dfb663885210f0575e3de01c62ef110ac",
+      "original_sha256": "946c995617c8c6d7ded45785d7457d8dfb663885210f0575e3de01c62ef110ac"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/collect-final-storage.ps1",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/collect-final-storage.ps1",
+      "sha256": "2b773541a5fe8d4ed3c5c9669749448429075bd99862173d66537172b648b08f",
+      "original_sha256": "2b773541a5fe8d4ed3c5c9669749448429075bd99862173d66537172b648b08f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/arrowlake-i2c-README.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/arrowlake-i2c-README.md",
+      "sha256": "a69524e706e7efad1414fd4ee658911c6f690d425844350129f79b1c53e6ce5e",
+      "original_sha256": "a69524e706e7efad1414fd4ee658911c6f690d425844350129f79b1c53e6ce5e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/audit-two-efi.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/audit-two-efi.py",
+      "sha256": "6ddb93d7d43b0c0f6a9a5c7458208da1cdcc2b8ba2b4890fd0715ad67b120949",
+      "original_sha256": "6ddb93d7d43b0c0f6a9a5c7458208da1cdcc2b8ba2b4890fd0715ad67b120949"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/build-inspection-summary.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/build-inspection-summary.py",
+      "sha256": "aa021c73d89c7ce3657689cf86ecc90f02b4e5f726fd3c25053620a43c9b890e",
+      "original_sha256": "aa021c73d89c7ce3657689cf86ecc90f02b4e5f726fd3c25053620a43c9b890e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/build-matrix.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/build-matrix.py",
+      "sha256": "446f32bc90227b4026b7c865f6e5bae284978246683f7df9af8edaa990ab78d6",
+      "original_sha256": "446f32bc90227b4026b7c865f6e5bae284978246683f7df9af8edaa990ab78d6"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/sequoia-diagnostic-I2C3-probe/README-候选边界.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/sequoia-diagnostic-I2C3-probe/README-候选边界.md",
+      "sha256": "f309a4fcd60c4f07e80e5af354901968642b2418f7efe116fb491f8729bd36fb",
+      "original_sha256": "f309a4fcd60c4f07e80e5af354901968642b2418f7efe116fb491f8729bd36fb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/sequoia-diagnostic-I2C3-probe/macos-readonly-acceptance.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/sequoia-diagnostic-I2C3-probe/macos-readonly-acceptance.sh",
+      "sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870",
+      "original_sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/tahoe-installer-I2C3-probe/README-候选边界.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/tahoe-installer-I2C3-probe/README-候选边界.md",
+      "sha256": "f309a4fcd60c4f07e80e5af354901968642b2418f7efe116fb491f8729bd36fb",
+      "original_sha256": "f309a4fcd60c4f07e80e5af354901968642b2418f7efe116fb491f8729bd36fb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/tahoe-installer-I2C3-probe/macos-readonly-acceptance.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/candidates/tahoe-installer-I2C3-probe/macos-readonly-acceptance.sh",
+      "sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870",
+      "original_sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/collect-hardware-readonly.ps1",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/collect-hardware-readonly.ps1",
+      "sha256": "d794865cfc11a38abb2099b84f8a86451528eedf6609ffc5be519b485e727df7",
+      "original_sha256": "d794865cfc11a38abb2099b84f8a86451528eedf6609ffc5be519b485e727df7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/extract-historical-hardware.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/extract-historical-hardware.py",
+      "sha256": "8ee575c8cd8997f104792d91f48a66acc1999d56e6941965444bbde086c52898",
+      "original_sha256": "8ee575c8cd8997f104792d91f48a66acc1999d56e6941965444bbde086c52898"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/finalize-verification.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/finalize-verification.py",
+      "sha256": "0a4dbb55d07e96a2b89e5e2b40b8108c56c7fccba8553056cb8eb8fdd8acdb2f",
+      "original_sha256": "0a4dbb55d07e96a2b89e5e2b40b8108c56c7fccba8553056cb8eb8fdd8acdb2f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/finish-deliverables.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/finish-deliverables.py",
+      "sha256": "b8ca82d81c2add00b79323da4271401149a291c81eecba202903a9c87847f257",
+      "original_sha256": "b8ca82d81c2add00b79323da4271401149a291c81eecba202903a9c87847f257"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/forbidden-tag-README.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/forbidden-tag-README.md",
+      "sha256": "00158885dc428ad7d51b407161051352cbcc7b6e2250d77cb41f68002ff66523",
+      "original_sha256": "00158885dc428ad7d51b407161051352cbcc7b6e2250d77cb41f68002ff66523"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/macos-readonly-acceptance.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/macos-readonly-acceptance.sh",
+      "sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870",
+      "original_sha256": "ddbf8072623537e06916ec5a79d9d20fc5a18fe12f0a3388ebfa38d6faf48870"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/package-combined.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/package-combined.py",
+      "sha256": "825ad9e40c431341f17383ab1d6df40b95ec33b2ad3d75d836953b56ea71f56a",
+      "original_sha256": "825ad9e40c431341f17383ab1d6df40b95ec33b2ad3d75d836953b56ea71f56a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/prepare-candidates.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/prepare-candidates.py",
+      "sha256": "ffd231d7db1a31cdda4f7eec640a11d1c9336526c3c74f181b99556bf38e8c21",
+      "original_sha256": "ffd231d7db1a31cdda4f7eec640a11d1c9336526c3c74f181b99556bf38e8c21"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/refine-cpu-candidates.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/refine-cpu-candidates.py",
+      "sha256": "ab512b410c178a4a7066ce0cbcf1cab676009d0857c2628f1f0953d1e92ded3a",
+      "original_sha256": "ab512b410c178a4a7066ce0cbcf1cab676009d0857c2628f1f0953d1e92ded3a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/review-extra-sources.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/review-extra-sources.py",
+      "sha256": "eb852e4cbc02845151ccab0309ba5e8b64fdf469385fa57542d51dd9f5907c4c",
+      "original_sha256": "eb852e4cbc02845151ccab0309ba5e8b64fdf469385fa57542d51dd9f5907c4c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/validate-and-disassemble.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/validate-and-disassemble.py",
+      "sha256": "38e6e93f6a8706c69b6e0aacd39df2bc81de06be8a45a3f5325493d2d2d56b6e",
+      "original_sha256": "38e6e93f6a8706c69b6e0aacd39df2bc81de06be8a45a3f5325493d2d2d56b6e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/efi-audit/verify-binary-acpi.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/efi-audit/verify-binary-acpi.py",
+      "sha256": "135050d95d2300872c482ff84a5693d42565aaf928d78fcfdafeb10f7636b3da",
+      "original_sha256": "135050d95d2300872c482ff84a5693d42565aaf928d78fcfdafeb10f7636b3da"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/export-trusted-apple-root.cjs",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/export-trusted-apple-root.cjs",
+      "sha256": "00d62b436d1c2f096d67861d2a274c3dc12cbf018f356cd6ea7b9f67da986fa9",
+      "original_sha256": "00d62b436d1c2f096d67861d2a274c3dc12cbf018f356cd6ea7b9f67da986fa9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/finalize-delivery.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/finalize-delivery.py",
+      "sha256": "39d6510c8b5b9e281dc657cfaaf64ad038b785c9dfae6c32725dc2b4b5b62265",
+      "original_sha256": "39d6510c8b5b9e281dc657cfaaf64ad038b785c9dfae6c32725dc2b4b5b62265"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/inspect-apple-certs.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/inspect-apple-certs.py",
+      "sha256": "3e50626a4a4e369bb69002c3eef8d13b82a33582569d94cf73f9ef7943217960",
+      "original_sha256": "3e50626a4a4e369bb69002c3eef8d13b82a33582569d94cf73f9ef7943217960"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/inspect-theme-scripts.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/inspect-theme-scripts.py",
+      "sha256": "c0c79ed41199db9da8d4337013899c7bc4c45f449a58973f5305bc43774a8623",
+      "original_sha256": "c0c79ed41199db9da8d4337013899c7bc4c45f449a58973f5305bc43774a8623"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/publish-media-verification.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/publish-media-verification.py",
+      "sha256": "f2142e169e6bd98a19b5f5149d8bc2c3dc92c88bbedbdbe52751d562f195be0b",
+      "original_sha256": "f2142e169e6bd98a19b5f5149d8bc2c3dc92c88bbedbdbe52751d562f195be0b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/bundle/README.zh-CN.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/bundle/README.zh-CN.md",
+      "sha256": "66d5a3398bd48ae5861f2d0822b0ef13d587cd61edf752859c7d798aa13ffb07",
+      "original_sha256": "66d5a3398bd48ae5861f2d0822b0ef13d587cd61edf752859c7d798aa13ffb07"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/bundle/diagnose-native.mjs",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/bundle/diagnose-native.mjs",
+      "sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b",
+      "original_sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/bundle/installer.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/bundle/installer.py",
+      "sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797",
+      "original_sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/complete-public-metadata.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/complete-public-metadata.py",
+      "sha256": "486f2f62d286146ad6d4dc984f3a90ca5923f08c35d59f337b6dcac687f9bd7a",
+      "original_sha256": "486f2f62d286146ad6d4dc984f3a90ca5923f08c35d59f337b6dcac687f9bd7a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/create-entrypoints.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/create-entrypoints.py",
+      "sha256": "42638bdba3dfc0f53a364e0d98224a9e1411df86252cd70a8872a986315a330c",
+      "original_sha256": "42638bdba3dfc0f53a364e0d98224a9e1411df86252cd70a8872a986315a330c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0-linux-x64/README.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0-linux-x64/README.md",
+      "sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7",
+      "original_sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0/README.md",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0/README.md",
+      "sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7",
+      "original_sha256": "ba4e1f69ff48386e72a9c5e1edaf76aad64a475c2d51af79ccba6d1128261ba7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0/bin/codex.js",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/evidence/codex-0.174.0/bin/codex.js",
+      "sha256": "2df5872e22d0da48d1a4bcc4791ce30ae7e00f9b9214b2dd261ba6d9baae590b",
+      "original_sha256": "2df5872e22d0da48d1a4bcc4791ce30ae7e00f9b9214b2dd261ba6d9baae590b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/fetch-complete-lock-metadata.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/fetch-complete-lock-metadata.py",
+      "sha256": "993d5b9059ec6e940a0650f250c374e206b218319e112a13b558a5081e274939",
+      "original_sha256": "993d5b9059ec6e940a0650f250c374e206b218319e112a13b558a5081e274939"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/fetch-official-metadata.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/fetch-official-metadata.py",
+      "sha256": "cd76de63403630f8e45c42a0fcb3f71a935c2580b08e8072c0f8e9568593034f",
+      "original_sha256": "cd76de63403630f8e45c42a0fcb3f71a935c2580b08e8072c0f8e9568593034f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/finalize-delivery.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/finalize-delivery.py",
+      "sha256": "bb6298a422632b85703d8d262380a1bdedd7f440aee9c921516d40d58e2bc6be",
+      "original_sha256": "bb6298a422632b85703d8d262380a1bdedd7f440aee9c921516d40d58e2bc6be"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/inspect-and-pack.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/inspect-and-pack.py",
+      "sha256": "8b28cc2f9fa75daac031b43009dbfe4673aa0a7e7f309bda6b11c7b83ab2d1d5",
+      "original_sha256": "8b28cc2f9fa75daac031b43009dbfe4673aa0a7e7f309bda6b11c7b83ab2d1d5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/prepare-payloads.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/prepare-payloads.py",
+      "sha256": "a49ef9600184c3bc27ec3b7a38edaca953c4be5d2c19822be330b74eb08b76a0",
+      "original_sha256": "a49ef9600184c3bc27ec3b7a38edaca953c4be5d2c19822be330b74eb08b76a0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/repair-checksum-line-endings.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/repair-checksum-line-endings.py",
+      "sha256": "81db055a686690ade0599f3906c1686a64c5591aedf89c9b40db6b6a332622d9",
+      "original_sha256": "81db055a686690ade0599f3906c1686a64c5591aedf89c9b40db6b6a332622d9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/verify-final-delivery.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/verify-final-delivery.py",
+      "sha256": "d4970dd651667e40f173c991142768b94c459bd800ba18ed88b801797cc3681e",
+      "original_sha256": "d4970dd651667e40f173c991142768b94c459bd800ba18ed88b801797cc3681e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/verify-final-offline.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/verify-final-offline.py",
+      "sha256": "3ab55137a77583042a7985ba80e0fd87e8514415ebcf01106ea3f7f29406bbea",
+      "original_sha256": "3ab55137a77583042a7985ba80e0fd87e8514415ebcf01106ea3f7f29406bbea"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/verify-packed-store.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/verify-packed-store.py",
+      "sha256": "97fe7fa7c3689258bc6f7d23ceb84785feab7131d7535c358bb75efe2f8dfd9c",
+      "original_sha256": "97fe7fa7c3689258bc6f7d23ceb84785feab7131d7535c358bb75efe2f8dfd9c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/一键安装三件套.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/一键安装三件套.sh",
+      "sha256": "df913b7d6863b01342fd53942b0e1e869a4585d06b3c2b70776b01e699f2e871",
+      "original_sha256": "df913b7d6863b01342fd53942b0e1e869a4585d06b3c2b70776b01e699f2e871"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/启动三件套.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/启动三件套.sh",
+      "sha256": "539dc99fa46424344b73353c1155a4cd206408c63e13bafe00865e1544813355",
+      "original_sha256": "539dc99fa46424344b73353c1155a4cd206408c63e13bafe00865e1544813355"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/software/检查三件套.sh",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/software/检查三件套.sh",
+      "sha256": "2c0f5a67b22f618934925fcfe78c392556d9a6c74d765c95ea3f3f0e20815b4b",
+      "original_sha256": "2c0f5a67b22f618934925fcfe78c392556d9a6c74d765c95ea3f3f0e20815b4b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/verify-apple-installers.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/verify-apple-installers.py",
+      "sha256": "75b3ed1ae83bbbb16143447978a99cf234664de6d5aa3a63b0186e86a5dc4293",
+      "original_sha256": "75b3ed1ae83bbbb16143447978a99cf234664de6d5aa3a63b0186e86a5dc4293"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/verify-handoff.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/verify-handoff.py",
+      "sha256": "d09d54e202195a636329467e1110c31dff007c1910e9d098005bdee64d3c238c",
+      "original_sha256": "d09d54e202195a636329467e1110c31dff007c1910e9d098005bdee64d3c238c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/verify-recovery-signature.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/verify-recovery-signature.py",
+      "sha256": "0bde143009efbbbc28c4b6f9c57f696a84522385826ffbc83e170d7d861aeefb",
+      "original_sha256": "0bde143009efbbbc28c4b6f9c57f696a84522385826ffbc83e170d7d861aeefb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/continuation-1850/verify-storage-and-backups.py",
+      "source_path": "triple-boot-prep-20261206/continuation-1850/verify-storage-and-backups.py",
+      "sha256": "44de3a8dacc1e61b18a10dff665a6374b4337232348c623c48557a1fb98f0634",
+      "original_sha256": "44de3a8dacc1e61b18a10dff665a6374b4337232348c623c48557a1fb98f0634"
+    },
+    {
+      "path": "triple-boot-prep-20261206/download-software.py",
+      "source_path": "triple-boot-prep-20261206/download-software.py",
+      "sha256": "96fa02f91e2468a277258705e6f27d49225cf4c8f94769aa32a1d270ac4361e6",
+      "original_sha256": "96fa02f91e2468a277258705e6f27d49225cf4c8f94769aa32a1d270ac4361e6"
+    },
+    {
+      "path": "triple-boot-prep-20261206/finish-ubuntu-menu.sh",
+      "source_path": "triple-boot-prep-20261206/finish-ubuntu-menu.sh",
+      "sha256": "96f0c84a2970d5e0012251ea875c803b56c1913c9f5a6723ee5ae38ae2249bc3",
+      "original_sha256": "96f0c84a2970d5e0012251ea875c803b56c1913c9f5a6723ee5ae38ae2249bc3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/inventory-backup.ps1",
+      "source_path": "triple-boot-prep-20261206/inventory-backup.ps1",
+      "sha256": "c55646363200bbb1a91df44f4b8ff06f6cd2f27e7c4517a2dd3de0cd291e67fe",
+      "original_sha256": "c55646363200bbb1a91df44f4b8ff06f6cd2f27e7c4517a2dd3de0cd291e67fe"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/Continue-AutoMigration.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/Continue-AutoMigration.ps1",
+      "sha256": "889006d0c3892f3c0b2fb0534f6d4249673321cf4ee830c7a8decba619ffc2bf",
+      "original_sha256": "889006d0c3892f3c0b2fb0534f6d4249673321cf4ee830c7a8decba619ffc2bf"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/add-motion-ui-sdl-runtime-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/add-motion-ui-sdl-runtime-20261207.py",
+      "sha256": "12a3bbba8f7058a014c0224a98f7b7a4046232c2a62529cb3860ab9ec5668df7",
+      "original_sha256": "12a3bbba8f7058a014c0224a98f7b7a4046232c2a62529cb3860ab9ec5668df7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/original/Continue-AutoMigration.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/original/Continue-AutoMigration.ps1",
+      "sha256": "7416ff96b1d1251ece5ebefe72d0f596a703ed95a564a949165f9a08339d17ee",
+      "original_sha256": "7416ff96b1d1251ece5ebefe72d0f596a703ed95a564a949165f9a08339d17ee"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/original/diagnose-native.mjs",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/original/diagnose-native.mjs",
+      "sha256": "b0987b497b484518cc2762ac1866e27ab989d6232ffb7943e2e2d3123a2a93d4",
+      "original_sha256": "b0987b497b484518cc2762ac1866e27ab989d6232ffb7943e2e2d3123a2a93d4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/payload/diagnose-native.mjs",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/payload/diagnose-native.mjs",
+      "sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b",
+      "original_sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/payload/rebuild-apps-archive.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/payload/rebuild-apps-archive.py",
+      "sha256": "ad6bc31a420cbcd71fdbf3635a4a4d15f751785e680de5f1fede3023a302b8fe",
+      "original_sha256": "ad6bc31a420cbcd71fdbf3635a4a4d15f751785e680de5f1fede3023a302b8fe"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/rebuild-apps-archive.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/rebuild-apps-archive.py",
+      "sha256": "ad6bc31a420cbcd71fdbf3635a4a4d15f751785e680de5f1fede3023a302b8fe",
+      "original_sha256": "ad6bc31a420cbcd71fdbf3635a4a4d15f751785e680de5f1fede3023a302b8fe"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/repair-applications.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/repair-applications.sh",
+      "sha256": "af0e7d8525161501236da2dd7b8a877ee4aeb5df28b22563c625ec1c53bd193a",
+      "original_sha256": "af0e7d8525161501236da2dd7b8a877ee4aeb5df28b22563c625ec1c53bd193a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/test-repair-gate.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-retry-20261206/test-repair-gate.ps1",
+      "sha256": "1178d7fb3be870fec03a5d9cbcc28792b961d75a9c6e30ccfb214c23f57379cb",
+      "original_sha256": "1178d7fb3be870fec03a5d9cbcc28792b961d75a9c6e30ccfb214c23f57379cb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/corrected/installer.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/corrected/installer.py",
+      "sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797",
+      "original_sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/desktop/diagnose-native.mjs",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/desktop/diagnose-native.mjs",
+      "sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b",
+      "original_sha256": "91d51f17b8e8cfd0726b1e09e7fa167e48bca1f4ab1424a0e7d826a542475b8b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/desktop/installer.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/desktop/installer.py",
+      "sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472",
+      "original_sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/workspace-source/diagnose-native.mjs",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/workspace-source/diagnose-native.mjs",
+      "sha256": "b0987b497b484518cc2762ac1866e27ab989d6232ffb7943e2e2d3123a2a93d4",
+      "original_sha256": "b0987b497b484518cc2762ac1866e27ab989d6232ffb7943e2e2d3123a2a93d4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/workspace-source/installer.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/delivery-before-fixes/workspace-source/installer.py",
+      "sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472",
+      "original_sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/include-checksum-repair.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/include-checksum-repair.py",
+      "sha256": "a5e9bfa393b1333ce05498b10dc5a30194e47c3d9a986c6a70f7efd1c3da04d2",
+      "original_sha256": "a5e9bfa393b1333ce05498b10dc5a30194e47c3d9a986c6a70f7efd1c3da04d2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/original/installer.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/original/installer.py",
+      "sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472",
+      "original_sha256": "493f77880fd928957547eda2bf80702cef2ed464f47310bb8bec48694a744472"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/payload/installer.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/payload/installer.py",
+      "sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797",
+      "original_sha256": "89ccc7b84ca9ee2e05f600671102abff1cc39a504b01a53ec34ecdcc5aaa2797"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/payload/rebuild-apps-archive.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/payload/rebuild-apps-archive.py",
+      "sha256": "604a0ad939e592355cf26d901f6f6b24fee78b1e9e24ebbe61becf1f4643e8c2",
+      "original_sha256": "604a0ad939e592355cf26d901f6f6b24fee78b1e9e24ebbe61becf1f4643e8c2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/rebuild-apps-archive.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/rebuild-apps-archive.py",
+      "sha256": "604a0ad939e592355cf26d901f6f6b24fee78b1e9e24ebbe61becf1f4643e8c2",
+      "original_sha256": "604a0ad939e592355cf26d901f6f6b24fee78b1e9e24ebbe61becf1f4643e8c2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/repair-applications.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/repair-applications.sh",
+      "sha256": "3230d0fc7a155a942db4b8f2d695686c609b120685ec7dad87d6ad21e97fbacc",
+      "original_sha256": "3230d0fc7a155a942db4b8f2d695686c609b120685ec7dad87d6ad21e97fbacc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/request-restart.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/request-restart.ps1",
+      "sha256": "3061ad86287d6894d217098d185ee5ef04aabf19ded056911035f472edb0f0b2",
+      "original_sha256": "3061ad86287d6894d217098d185ee5ef04aabf19ded056911035f472edb0f0b2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/sync-delivery-kit.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/sync-delivery-kit.py",
+      "sha256": "21e5088b3ac67a38f10063aa7ff9af0027097d9f566e6628a565fd97e3a2bc10",
+      "original_sha256": "21e5088b3ac67a38f10063aa7ff9af0027097d9f566e6628a565fd97e3a2bc10"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/test-cookie-probe.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/test-cookie-probe.py",
+      "sha256": "f18fefdba6666240e15e5fb1e8249fa866b4f31d9f34ba58acae5ae3c5a3169e",
+      "original_sha256": "f18fefdba6666240e15e5fb1e8249fa866b4f31d9f34ba58acae5ae3c5a3169e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/test-proof-gates.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/test-proof-gates.ps1",
+      "sha256": "8b19aabd073080f56076759d8c50fa0127675c58ad968ba77a90d4326ecdd0e5",
+      "original_sha256": "8b19aabd073080f56076759d8c50fa0127675c58ad968ba77a90d4326ecdd0e5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/verify-final-archive.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/app-web-retry-20261207/verify-final-archive.py",
+      "sha256": "364b501f57dce137129123cf633cc81d89b6593cea712726cb6b6bdf0f073785",
+      "original_sha256": "364b501f57dce137129123cf633cc81d89b6593cea712726cb6b6bdf0f073785"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/audit-restored-state.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/audit-restored-state.py",
+      "sha256": "d3e585001494e312b1a1c2ffd49004afac9684d78b65c6b0de2375427ea7bf33",
+      "original_sha256": "d3e585001494e312b1a1c2ffd49004afac9684d78b65c6b0de2375427ea7bf33"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/audit-ring-resume-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/audit-ring-resume-20261208.py",
+      "sha256": "a4ae94e1cafad46e20a92f64ae980862d1fb57a5608b0db5013ef9db5f5d1ff9",
+      "original_sha256": "a4ae94e1cafad46e20a92f64ae980862d1fb57a5608b0db5013ef9db5f5d1ff9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/backup-before-migration.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/backup-before-migration.py",
+      "sha256": "23ae6ca24141a6c2db3f0cca634709adcf0d18513367f10d20d698780feb4eb0",
+      "original_sha256": "23ae6ca24141a6c2db3f0cca634709adcf0d18513367f10d20d698780feb4eb0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/backup-extra-partitions.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/backup-extra-partitions.py",
+      "sha256": "9d769420a9220d4ca93ad69c31ce4ee662cff58cf7bb406254d2e06b1b6bef35",
+      "original_sha256": "9d769420a9220d4ca93ad69c31ce4ee662cff58cf7bb406254d2e06b1b6bef35"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-automatic-migration.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-automatic-migration.py",
+      "sha256": "7cc3298354f46b57881607a614d334b99e306a460fd04b64b4c1432459313ad7",
+      "original_sha256": "7cc3298354f46b57881607a614d334b99e306a460fd04b64b4c1432459313ad7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-firpe-addition-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-firpe-addition-20261207.py",
+      "sha256": "32c3bb21165c88ebe51de7756f00ba77467d4bdb779e18cef48af4ac294a374d",
+      "original_sha256": "32c3bb21165c88ebe51de7756f00ba77467d4bdb779e18cef48af4ac294a374d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-approved-assets-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-approved-assets-20261207.py",
+      "sha256": "b3ef091bbb8bbef28bb61801ad0f093e75156530d8654b5b192af11723d7a2d3",
+      "original_sha256": "b3ef091bbb8bbef28bb61801ad0f093e75156530d8654b5b192af11723d7a2d3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-assets-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-assets-20261207.py",
+      "sha256": "d4b103e50a3320fde0286b1d176660de45073d2d317bccace296355e8069b2c6",
+      "original_sha256": "d4b103e50a3320fde0286b1d176660de45073d2d317bccace296355e8069b2c6"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-liquid-ui-20261207.py",
+      "sha256": "bc8744790df9946306d279998d09aee8d68c2a2eaac1de79df761e3bf4214496",
+      "original_sha256": "bc8744790df9946306d279998d09aee8d68c2a2eaac1de79df761e3bf4214496"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-macos-direct-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-macos-direct-20261207.py",
+      "sha256": "99a5f37b7bc7d1a7e07e4206bc284f09f5c3e14a3cab6208e149d125e5096271",
+      "original_sha256": "99a5f37b7bc7d1a7e07e4206bc284f09f5c3e14a3cab6208e149d125e5096271"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-motion-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-motion-ui-20261207.py",
+      "sha256": "a1e4fc52a8dafd0eac7d0136d20223cbd624c095640aafcfd71fa4466e284ce5",
+      "original_sha256": "a1e4fc52a8dafd0eac7d0136d20223cbd624c095640aafcfd71fa4466e284ce5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-ring-animation-preview-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-ring-animation-preview-20261207.py",
+      "sha256": "ff8ea804b3ec2815589efffc9c34b700a490ad3300c8aa2e330a9615a2dadc29",
+      "original_sha256": "ff8ea804b3ec2815589efffc9c34b700a490ad3300c8aa2e330a9615a2dadc29"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-ring-assets-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-ring-assets-20261207.py",
+      "sha256": "c86de74124adbf4d31ddc2b7e155d3551f20a2173ddcff629bb37092042f2755",
+      "original_sha256": "c86de74124adbf4d31ddc2b7e155d3551f20a2173ddcff629bb37092042f2755"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-ring-firpe-asset-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-ring-firpe-asset-20261207.py",
+      "sha256": "7134d9ee782bbba373507026183ba8c86a7432f2264d9d36ad384995eed58887",
+      "original_sha256": "7134d9ee782bbba373507026183ba8c86a7432f2264d9d36ad384995eed58887"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-ring-orbit-preview-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-ring-orbit-preview-20261208.py",
+      "sha256": "f858a4b1195efefdf50f6e1af9c6c4aefa6e1fd3d98be23d5245c8fd2a20e6b8",
+      "original_sha256": "f858a4b1195efefdf50f6e1af9c6c4aefa6e1fd3d98be23d5245c8fd2a20e6b8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-ring-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-ring-ui-20261207.py",
+      "sha256": "91993dcbf18c1918a29693af8f94ae29dcfc2834ebbb644079c6df8ce89311cb",
+      "original_sha256": "91993dcbf18c1918a29693af8f94ae29dcfc2834ebbb644079c6df8ce89311cb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/build-usb-visual-v2-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/build-usb-visual-v2-20261207.py",
+      "sha256": "1c9447c8fc91e5ab037875eb72427c7e0853479bd281da55eed93ce32cbd9b44",
+      "original_sha256": "1c9447c8fc91e5ab037875eb72427c7e0853479bd281da55eed93ce32cbd9b44"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/capture-windows-boot-acceptance.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/capture-windows-boot-acceptance.ps1",
+      "sha256": "bf85ecb93c50c6976708d84adfd44f4c13bd79ec855761b612b0c88286661d66",
+      "original_sha256": "bf85ecb93c50c6976708d84adfd44f4c13bd79ec855761b612b0c88286661d66"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/complete-motion-ui-emulator-runtime-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/complete-motion-ui-emulator-runtime-20261207.py",
+      "sha256": "aeefaa11510bbe1b150290239e0f9d85644a7d028176592181a7a220f3ca161d",
+      "original_sha256": "aeefaa11510bbe1b150290239e0f9d85644a7d028176592181a7a220f3ca161d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-auto-payload.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-auto-payload.py",
+      "sha256": "a9b131abf0765a62a8ed383a7a3fe3e520b632bed5847e243e701e3969300f4e",
+      "original_sha256": "a9b131abf0765a62a8ed383a7a3fe3e520b632bed5847e243e701e3969300f4e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-graphical-repair-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-graphical-repair-20261207.py",
+      "sha256": "d08157e5a13db6921979babf0ace59eee0c9830254ce00921395271dff616296",
+      "original_sha256": "d08157e5a13db6921979babf0ace59eee0c9830254ce00921395271dff616296"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-liquid-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-liquid-ui-20261207.py",
+      "sha256": "e9df943c6964eeb94652a64641b9aa024acc1720aec6bef6c469e4101aae769c",
+      "original_sha256": "e9df943c6964eeb94652a64641b9aa024acc1720aec6bef6c469e4101aae769c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-motion-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-motion-ui-20261207.py",
+      "sha256": "a7a059b71ee3d9f940fcb2752ef7347848ab52cf9c443ff2ab37dc2c947a14be",
+      "original_sha256": "a7a059b71ee3d9f940fcb2752ef7347848ab52cf9c443ff2ab37dc2c947a14be"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-ring-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-ring-ui-20261207.py",
+      "sha256": "5c97bab1132a9d306a14bc36b0dd23f0ba1ea2b56532cc734efa72886e00be87",
+      "original_sha256": "5c97bab1132a9d306a14bc36b0dd23f0ba1ea2b56532cc734efa72886e00be87"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-triboot-menu-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-triboot-menu-20261207.py",
+      "sha256": "3845196fbb12bfe270ca8a67afdca407d93bb55de63193f18dfc4ff0b05af839",
+      "original_sha256": "3845196fbb12bfe270ca8a67afdca407d93bb55de63193f18dfc4ff0b05af839"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-visual-v2-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/deploy-usb-visual-v2-20261207.py",
+      "sha256": "2eb1a8ea108d3fae942de3e62b91c718328049ca3c30f2e3345b69872fd8d889",
+      "original_sha256": "2eb1a8ea108d3fae942de3e62b91c718328049ca3c30f2e3345b69872fd8d889"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/download-motion-ui-compiler-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/download-motion-ui-compiler-20261207.py",
+      "sha256": "678efce806ee6d39ab76924861422fbe29cff63456b3d803b20b70c5339067ad",
+      "original_sha256": "678efce806ee6d39ab76924861422fbe29cff63456b3d803b20b70c5339067ad"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/download-motion-ui-emulator-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/download-motion-ui-emulator-20261207.py",
+      "sha256": "87094244d3d68d9fdd0e0e339c8e1dd66bceeb5c654fb589116168e29aadf650",
+      "original_sha256": "87094244d3d68d9fdd0e0e339c8e1dd66bceeb5c654fb589116168e29aadf650"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/ext4ro.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/ext4ro.py",
+      "sha256": "9c0cd6977a84d76e0291d5fae36e9702adb66dbbef7695183e223aab1bded91c",
+      "original_sha256": "9c0cd6977a84d76e0291d5fae36e9702adb66dbbef7695183e223aab1bded91c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/Continue-AutoMigration.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/Continue-AutoMigration.ps1",
+      "sha256": "b5a047ec10569ac12b3153fffacb99d7ca67e12c3d9c02e09b150913bbed52e0",
+      "original_sha256": "b5a047ec10569ac12b3153fffacb99d7ca67e12c3d9c02e09b150913bbed52e0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/test-recovery-gates.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/test-recovery-gates.ps1",
+      "sha256": "149e8962cc7a0ea6da61a821d8c2301f89740cae545cdbb75bb38d114e80778c",
+      "original_sha256": "149e8962cc7a0ea6da61a821d8c2301f89740cae545cdbb75bb38d114e80778c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/update-continuation.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/f-recovery-20261207/update-continuation.py",
+      "sha256": "d75484cd330c1fb012200a12a8212623cd417c021555e501df612e4a6d48a851",
+      "original_sha256": "d75484cd330c1fb012200a12a8212623cd417c021555e501df612e4a6d48a851"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/finalize-boot-notes.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/finalize-boot-notes.py",
+      "sha256": "1decd3bc79c74d940bb70cd284ea57b167fe3b90485a5643001d265759c74bec",
+      "original_sha256": "1decd3bc79c74d940bb70cd284ea57b167fe3b90485a5643001d265759c74bec"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/finalize-firpe-staging-manifest-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/finalize-firpe-staging-manifest-20261207.py",
+      "sha256": "495c6990472b8efb57d93867533dc0be885b27b1dc93482725dbf631aa19d1fd",
+      "original_sha256": "495c6990472b8efb57d93867533dc0be885b27b1dc93482725dbf631aa19d1fd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/finalize-liquid-release-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/finalize-liquid-release-20261207.py",
+      "sha256": "02779ba4d372c989512eb56314be6c45dd3cbf5a37d15b3bf742157651ea147e",
+      "original_sha256": "02779ba4d372c989512eb56314be6c45dd3cbf5a37d15b3bf742157651ea147e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/finalize-motion-release-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/finalize-motion-release-20261207.py",
+      "sha256": "e0490ebcfe92597d3eadf924af241dbd9741eb98a2fba12e408e81c1379481c4",
+      "original_sha256": "e0490ebcfe92597d3eadf924af241dbd9741eb98a2fba12e408e81c1379481c4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/finalize-ring-release-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/finalize-ring-release-20261208.py",
+      "sha256": "587ac7abb6e1218886f39aded1dc2b89485864622038d20bc856aa8fea8fc352",
+      "original_sha256": "587ac7abb6e1218886f39aded1dc2b89485864622038d20bc856aa8fea8fc352"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/inspect-current-boot.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/inspect-current-boot.py",
+      "sha256": "951c33895b8bb9a3222714c7ccf1f0508e681b8f54f650e1e14aabd71a17f596",
+      "original_sha256": "951c33895b8bb9a3222714c7ccf1f0508e681b8f54f650e1e14aabd71a17f596"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/inspect-installed-readonly.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/inspect-installed-readonly.py",
+      "sha256": "f891f01dce7d76c7a2f07b8aefa94566e4a0220fe27390a891ddc4cfd638ca1e",
+      "original_sha256": "f891f01dce7d76c7a2f07b8aefa94566e4a0220fe27390a891ddc4cfd638ca1e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/inspect-maintenance-runtime.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/inspect-maintenance-runtime.py",
+      "sha256": "bd189dbc749cd45368b6babcc0277e744783cc18aa9774a315b3788b9af6cf34",
+      "original_sha256": "bd189dbc749cd45368b6babcc0277e744783cc18aa9774a315b3788b9af6cf34"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/migrate.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/migrate.sh",
+      "sha256": "7d3c8641dc85af234e80e01debec3f323b5cebe9619b60188b9c967ce3508d6b",
+      "original_sha256": "7d3c8641dc85af234e80e01debec3f323b5cebe9619b60188b9c967ce3508d6b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/payload/finalize-target.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/payload/finalize-target.sh",
+      "sha256": "fd0452f043005b391d666752a59f042f15ebc065c0ae4abce356e4ac06c30e40",
+      "original_sha256": "fd0452f043005b391d666752a59f042f15ebc065c0ae4abce356e4ac06c30e40"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/payload/firstboot.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/maintenance-stage/payload/firstboot.sh",
+      "sha256": "1fe177d2abbdfe15a7e63dfbf742a66f5b2a121a00dedd081e722ae7dd1758a0",
+      "original_sha256": "1fe177d2abbdfe15a7e63dfbf742a66f5b2a121a00dedd081e722ae7dd1758a0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/make-ring-capture-preview-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/make-ring-capture-preview-20261207.py",
+      "sha256": "7fb4e0f79c98278c2cc6798e5881c2ad31ae00d6675b360c0f9af9dc10ce8f1d",
+      "original_sha256": "7fb4e0f79c98278c2cc6798e5881c2ad31ae00d6675b360c0f9af9dc10ce8f1d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/mark-firpe-qemu-review-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/mark-firpe-qemu-review-20261208.py",
+      "sha256": "b0bfa1ff7db83309b2923b052289757ed964db17e678085e217f44c6e6beb5a2",
+      "original_sha256": "b0bfa1ff7db83309b2923b052289757ed964db17e678085e217f44c6e6beb5a2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/native-desktop-evidence-20261207.sh",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/native-desktop-evidence-20261207.sh",
+      "sha256": "0dba59356eeb9fb178c30bd964241f6386323ed41e36a940500db336685dcf57",
+      "original_sha256": "0dba59356eeb9fb178c30bd964241f6386323ed41e36a940500db336685dcf57"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/native-graphical-root-repair-20261207/README-未应用.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/native-graphical-root-repair-20261207/README-未应用.md",
+      "sha256": "95e23e891ba8d738024175e9c3266d45013ebaae2d729fb7c22cb2f50bf258d6",
+      "original_sha256": "95e23e891ba8d738024175e9c3266d45013ebaae2d729fb7c22cb2f50bf258d6"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/native-graphical-root-repair-20261207/apply-native-root-fix.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/native-graphical-root-repair-20261207/apply-native-root-fix.py",
+      "sha256": "b2e43e61ac26a883626a6a879e18b328aaaa4da8b8a05a2c48535f7a35c451f8",
+      "original_sha256": "b2e43e61ac26a883626a6a879e18b328aaaa4da8b8a05a2c48535f7a35c451f8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-application-retry.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-application-retry.py",
+      "sha256": "bc9122ddcfbbc5107607b5e38d598fc9a08ee2e80fd402eb2e893cf3720944d9",
+      "original_sha256": "bc9122ddcfbbc5107607b5e38d598fc9a08ee2e80fd402eb2e893cf3720944d9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-maintenance-extras.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-maintenance-extras.py",
+      "sha256": "ded74dd44a74cd93e158663f18350f9510c51c1ee01cd727f1ac62bb4bb82430",
+      "original_sha256": "ded74dd44a74cd93e158663f18350f9510c51c1ee01cd727f1ac62bb4bb82430"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-maintenance.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-maintenance.py",
+      "sha256": "b7b6c0294b95126c0b327ddf641fe5cb175703735f1508aeacd016d08a8be085",
+      "original_sha256": "b7b6c0294b95126c0b327ddf641fe5cb175703735f1508aeacd016d08a8be085"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-native-root-repair-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-native-root-repair-20261207.py",
+      "sha256": "e32d86973d4794d52c56c0afa6536b538e85a7b9a0956e20f055912718b78e53",
+      "original_sha256": "e32d86973d4794d52c56c0afa6536b538e85a7b9a0956e20f055912718b78e53"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-retry-migration.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-retry-migration.py",
+      "sha256": "8ff6aeba516191839d9169c880fbc9f3bd83d1043cfc9c901d70e39b80d1f2ac",
+      "original_sha256": "8ff6aeba516191839d9169c880fbc9f3bd83d1043cfc9c901d70e39b80d1f2ac"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-ring-orbit-preview-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-ring-orbit-preview-20261208.py",
+      "sha256": "35e0774c765e13db20abf5101081ac8654003503d58ae8783e5d6ab9878fa4ae",
+      "original_sha256": "35e0774c765e13db20abf5101081ac8654003503d58ae8783e5d6ab9878fa4ae"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/prepare-web-retry.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/prepare-web-retry.py",
+      "sha256": "2388e08fad1bd4a5c813be2d3daaa78933120d1e193402ea823ca1836c468de5",
+      "original_sha256": "2388e08fad1bd4a5c813be2d3daaa78933120d1e193402ea823ca1836c468de5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-native-repair-candidate-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-native-repair-candidate-20261207.py",
+      "sha256": "3934781c4a544075e0c922c040680a3cba7beccd6fd29b9b8c316a2a46db3cf5",
+      "original_sha256": "3934781c4a544075e0c922c040680a3cba7beccd6fd29b9b8c316a2a46db3cf5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-checkpoint-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-checkpoint-20261207.py",
+      "sha256": "616cb1b9c13fd500a5293e21f4caecb5e429dd6a460dcf3482893ab309b22ad8",
+      "original_sha256": "616cb1b9c13fd500a5293e21f4caecb5e429dd6a460dcf3482893ab309b22ad8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-graphical-result-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-graphical-result-20261207.py",
+      "sha256": "a6e4258028aafe477bc90cfe12b273f05fd4d9e7a9669b7112b00cbebfbafcbe",
+      "original_sha256": "a6e4258028aafe477bc90cfe12b273f05fd4d9e7a9669b7112b00cbebfbafcbe"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-liquid-handoff-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-liquid-handoff-20261207.py",
+      "sha256": "341f312f01c6f63e66ffab1d75f28a1139331d96e1eb273551345684e1d13936",
+      "original_sha256": "341f312f01c6f63e66ffab1d75f28a1139331d96e1eb273551345684e1d13936"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-motion-handoff-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-motion-handoff-20261207.py",
+      "sha256": "9ed89d8cba47578c75590bd2578322b660e86ef89760c5cb7fb6cf9edb8d2e77",
+      "original_sha256": "9ed89d8cba47578c75590bd2578322b660e86ef89760c5cb7fb6cf9edb8d2e77"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-visual-v2-handoff-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/publish-usb-visual-v2-handoff-20261207.py",
+      "sha256": "b13dffbbce93e0d02b6623be1a4be57baf742fb89e7dfac140011a441c662b46",
+      "original_sha256": "b13dffbbce93e0d02b6623be1a4be57baf742fb89e7dfac140011a441c662b46"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/read-current-uefi-boot-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/read-current-uefi-boot-20261207.py",
+      "sha256": "d821a0eb27c84dc2a181d61a07832cf4d28cb9bc9c02fbb05d4ad65ce8522951",
+      "original_sha256": "d821a0eb27c84dc2a181d61a07832cf4d28cb9bc9c02fbb05d4ad65ce8522951"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/record-liquid-handoff-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/record-liquid-handoff-20261207.py",
+      "sha256": "999c4631507e7e2f5ea7b4c6f7159622a3cc7a4de4c021788581f4e3d7c32710",
+      "original_sha256": "999c4631507e7e2f5ea7b4c6f7159622a3cc7a4de4c021788581f4e3d7c32710"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/record-native-candidate-handoff-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/record-native-candidate-handoff-20261207.py",
+      "sha256": "8c1042d2a3af25cafcc45f97740936ab10cbb4f70fbf0450fa9c1db7c7363341",
+      "original_sha256": "8c1042d2a3af25cafcc45f97740936ab10cbb4f70fbf0450fa9c1db7c7363341"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/record-ring-postflush-readback-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/record-ring-postflush-readback-20261208.py",
+      "sha256": "bf5a4ae2a265c1c0a31a1d5b3f0ecbfb1e75f81a8d90aa8c5a0dab0845422e2c",
+      "original_sha256": "bf5a4ae2a265c1c0a31a1d5b3f0ecbfb1e75f81a8d90aa8c5a0dab0845422e2c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/record-usb-graphical-repair-pending-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/record-usb-graphical-repair-pending-20261207.py",
+      "sha256": "d9033e95459e20e8178e9fbb6f61cb54caa6982076c3057f699849d88f262808",
+      "original_sha256": "d9033e95459e20e8178e9fbb6f61cb54caa6982076c3057f699849d88f262808"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-20261207.py",
+      "sha256": "64b0e33bd013e9d4be58eb1b019d3d2573fa35e5e0e28922bf0133fec1ab6c45",
+      "original_sha256": "64b0e33bd013e9d4be58eb1b019d3d2573fa35e5e0e28922bf0133fec1ab6c45"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-v2-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-v2-20261207.py",
+      "sha256": "27c7bcdf9d3fddadad4f89b0538bf2ef6f99f75a4de4884ff760a74ed8e9dbe8",
+      "original_sha256": "27c7bcdf9d3fddadad4f89b0538bf2ef6f99f75a4de4884ff760a74ed8e9dbe8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-v3-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/render-liquid-concept-v3-20261207.py",
+      "sha256": "6d5dc77702a9e635fd0251339018720b9be15212324ba525fe0ed2d29a269dbd",
+      "original_sha256": "6d5dc77702a9e635fd0251339018720b9be15212324ba525fe0ed2d29a269dbd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/repair-f-ntfs-20261207.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/repair-f-ntfs-20261207.ps1",
+      "sha256": "527acd1de9bc5b162a529d0fc9af1d274af8d2accd5c17f4a17ffc355812ba33",
+      "original_sha256": "527acd1de9bc5b162a529d0fc9af1d274af8d2accd5c17f4a17ffc355812ba33"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/request-desktop-acceptance.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/request-desktop-acceptance.ps1",
+      "sha256": "7d683a3d8e8a0da9cf590da7b4a9fae874169caebe4b63af9133b97f7f507a55",
+      "original_sha256": "7d683a3d8e8a0da9cf590da7b4a9fae874169caebe4b63af9133b97f7f507a55"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/restore-unified-boot-priority.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/restore-unified-boot-priority.ps1",
+      "sha256": "db9c20ee632428d463cc4ab41e23f4ee1ec0fb7a31b51bc87620e10e16364274",
+      "original_sha256": "db9c20ee632428d463cc4ab41e23f4ee1ec0fb7a31b51bc87620e10e16364274"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/resume-motion-ui-emulator-download-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/resume-motion-ui-emulator-download-20261207.py",
+      "sha256": "a46684313fd71b14c12071865b2778bed7f690996dc457724ff119e8c150f73e",
+      "original_sha256": "a46684313fd71b14c12071865b2778bed7f690996dc457724ff119e8c150f73e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/revise-ring-orbit-candidate-20261208.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/revise-ring-orbit-candidate-20261208.py",
+      "sha256": "2ad2f2ad63998c0402708bd6b8106252d5e832367ffc73fa2a499f357c7da3db",
+      "original_sha256": "2ad2f2ad63998c0402708bd6b8106252d5e832367ffc73fa2a499f357c7da3db"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/stage-usb-graphical-repair-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/stage-usb-graphical-repair-20261207.py",
+      "sha256": "cb638afb1dffe6f238d696e2b28e909137311f1bbc709b876fd5ee788d74bdfb",
+      "original_sha256": "cb638afb1dffe6f238d696e2b28e909137311f1bbc709b876fd5ee788d74bdfb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/stage-usb-motion-ui-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/stage-usb-motion-ui-20261207.py",
+      "sha256": "e8a81d38a76598a1e5032391b53d322d548392dc483d5092fbcd3e70b55c61f5",
+      "original_sha256": "e8a81d38a76598a1e5032391b53d322d548392dc483d5092fbcd3e70b55c61f5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/stage-web-retry.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/stage-web-retry.py",
+      "sha256": "240ba4a91cf478c81442a7720533645c3382e8b6261a818826d5d300e2016e35",
+      "original_sha256": "240ba4a91cf478c81442a7720533645c3382e8b6261a818826d5d300e2016e35"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/update-retry-maintenance.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/update-retry-maintenance.py",
+      "sha256": "293f1cb02956cebd2e679c44388f00251d0b41913b4b8da8fff321d9f22c995e",
+      "original_sha256": "293f1cb02956cebd2e679c44388f00251d0b41913b4b8da8fff321d9f22c995e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/README-已写入待实机.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/README-已写入待实机.md",
+      "sha256": "38154773071fd3f6ad8b195ca270c55b666321e1183610b24fd4c2f5fdfd10cb",
+      "original_sha256": "38154773071fd3f6ad8b195ca270c55b666321e1183610b24fd4c2f5fdfd10cb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/check_renderer.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/check_renderer.c",
+      "sha256": "449b319ff074e5cd6b36cb9eaf8edc0fbe91330ae4e2e2c6f76f551acda03749",
+      "original_sha256": "449b319ff074e5cd6b36cb9eaf8edc0fbe91330ae4e2e2c6f76f551acda03749"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/IMPLEMENTATION-NOTES.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/IMPLEMENTATION-NOTES.md",
+      "sha256": "6254554efe804befcab7a26dd7b364c878f51c8b51b35d4c6bc62d6d41da6926",
+      "original_sha256": "6254554efe804befcab7a26dd7b364c878f51c8b51b35d4c6bc62d6d41da6926"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/efi_min.h",
+      "sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5",
+      "original_sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/motion.h",
+      "sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115",
+      "original_sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/history-20261207-1922-before-deadline/picker.c",
+      "sha256": "bd38e1f0723e202ebbf0aebe7f507053b6d09b5fd99aa2765866dc5c948591d2",
+      "original_sha256": "bd38e1f0723e202ebbf0aebe7f507053b6d09b5fd99aa2765866dc5c948591d2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/picker.s",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/native-dev/picker.s",
+      "sha256": "b17cf29d0a3c077b5110ad6a59bc5e4947e2cc1c8902b46e13894a9f4d2675d3",
+      "original_sha256": "b17cf29d0a3c077b5110ad6a59bc5e4947e2cc1c8902b46e13894a9f4d2675d3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/IMPLEMENTATION-NOTES.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/IMPLEMENTATION-NOTES.md",
+      "sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d",
+      "original_sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/efi_min.h",
+      "sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5",
+      "original_sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/motion.h",
+      "sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115",
+      "original_sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/src/picker.c",
+      "sha256": "10d425c8192f5988388c0a0f924e5ee9d26c8fc05b90113e645ad7e0737d18e3",
+      "original_sha256": "10d425c8192f5988388c0a0f924e5ee9d26c8fc05b90113e645ad7e0737d18e3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/analyze_liquid_frames.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/analyze_liquid_frames.py",
+      "sha256": "998d0b082477a19e20502e36cb3ce82ac645d626b02bc9c65c594df8dbb054d1",
+      "original_sha256": "998d0b082477a19e20502e36cb3ce82ac645d626b02bc9c65c594df8dbb054d1"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/analyze_liquid_performance.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/analyze_liquid_performance.py",
+      "sha256": "a8ce445a48287dedc6a76af70d3aaf1a8b8adf9a174d20c30a53445184b31fce",
+      "original_sha256": "a8ce445a48287dedc6a76af70d3aaf1a8b8adf9a174d20c30a53445184b31fce"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/build_display_fixture.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/build_display_fixture.py",
+      "sha256": "602a1e7fdd0eac3e6218376d16e0bd707e4c21c0d7bddee6cd01a834153bf01f",
+      "original_sha256": "602a1e7fdd0eac3e6218376d16e0bd707e4c21c0d7bddee6cd01a834153bf01f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_check.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_check.py",
+      "sha256": "f06d01aafd8741ba2205f6794d60fc2146a7232af3f81ff86161c22449bad585",
+      "original_sha256": "f06d01aafd8741ba2205f6794d60fc2146a7232af3f81ff86161c22449bad585"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_publication.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_publication.py",
+      "sha256": "c7c00a23b5009d1f52743e723512850f42add5095c703a05b627f723190f2340",
+      "original_sha256": "c7c00a23b5009d1f52743e723512850f42add5095c703a05b627f723190f2340"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_review.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/deployment_review.py",
+      "sha256": "36c3c1b7fdd66638e30bd0bc1fc5121b1ab6c92479668788e53e5dc585a2d4bb",
+      "original_sha256": "36c3c1b7fdd66638e30bd0bc1fc5121b1ab6c92479668788e53e5dc585a2d4bb"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/display_fixture.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/display_fixture.c",
+      "sha256": "1707ba43534aec5e9d4eede8ff83473009f72ad7d31b7ff1aa50884c4d1a5b27",
+      "original_sha256": "1707ba43534aec5e9d4eede8ff83473009f72ad7d31b7ff1aa50884c4d1a5b27"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/native_compositor_checks.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/native_compositor_checks.c",
+      "sha256": "881966bef9e34b791cc94681eef3a8826fe7f1de96f8e8b40792b77ffa5c13b2",
+      "original_sha256": "881966bef9e34b791cc94681eef3a8826fe7f1de96f8e8b40792b77ffa5c13b2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/panel_edid_loader.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/panel_edid_loader.c",
+      "sha256": "36a769ada3969286b5b11ac97f68ce291b71a796efbd35e1e4d45a77d1dd473c",
+      "original_sha256": "36a769ada3969286b5b11ac97f68ce291b71a796efbd35e1e4d45a77d1dd473c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/read_panel_modes.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/read_panel_modes.py",
+      "sha256": "b0a9efbf2bd8be4ebaa3da11428ab13061ea6bcad108918e88de9b115ed3e553",
+      "original_sha256": "b0a9efbf2bd8be4ebaa3da11428ab13061ea6bcad108918e88de9b115ed3e553"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/run_liquid_suite.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/run_liquid_suite.py",
+      "sha256": "b5c6ba9ffb66c2e6b107ff3c9b9176134d7afe22bc4181cd6f6e7cb3b678ea0b",
+      "original_sha256": "b5c6ba9ffb66c2e6b107ff3c9b9176134d7afe22bc4181cd6f6e7cb3b678ea0b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/verify_liquid.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-liquid-ui-20261207/tests/verify_liquid.py",
+      "sha256": "4a235aa4855578b94087c16840ef784a4c62a495bdb596fbf80704e5c681e535",
+      "original_sha256": "4a235aa4855578b94087c16840ef784a4c62a495bdb596fbf80704e5c681e535"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/README-已写入待实机.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/README-已写入待实机.md",
+      "sha256": "ca089960616687011f6d10410a00813adb8d0137ca68f7b263da7acc8fe14ac7",
+      "original_sha256": "ca089960616687011f6d10410a00813adb8d0137ca68f7b263da7acc8fe14ac7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/diagnostics-wrapper-agent-20261207/diagnose_grub_syntax.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/diagnostics-wrapper-agent-20261207/diagnose_grub_syntax.py",
+      "sha256": "59d2fc54330cfd61a27930394008087b36779b4851fc3e1922c0f53b50fa01ba",
+      "original_sha256": "59d2fc54330cfd61a27930394008087b36779b4851fc3e1922c0f53b50fa01ba"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/diagnostics-wrapper-agent-20261207/verify_exact_escape.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/diagnostics-wrapper-agent-20261207/verify_exact_escape.py",
+      "sha256": "951aa004636c13dc71fe3159ce2404db512f914c6e6e2ec2eed747e1f383dedf",
+      "original_sha256": "951aa004636c13dc71fe3159ce2404db512f914c6e6e2ec2eed747e1f383dedf"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/efi_min.h",
+      "sha256": "bd28121574271ce8cda85b19c5f5e9ce750c46df7232d8230cab9eba589a2031",
+      "original_sha256": "bd28121574271ce8cda85b19c5f5e9ce750c46df7232d8230cab9eba589a2031"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/motion.h",
+      "sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115",
+      "original_sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/src/picker.c",
+      "sha256": "59e9867d00c4501e6cb91e766143ba9cb1488e5460847d41a6b0861800e4043d",
+      "original_sha256": "59e9867d00c4501e6cb91e766143ba9cb1488e5460847d41a6b0861800e4043d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/analyze_motion_frames.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/analyze_motion_frames.py",
+      "sha256": "6632eedd2d2d11531fab7314c787ac6bd914d73f2a118cde7549160193d7ecd3",
+      "original_sha256": "6632eedd2d2d11531fab7314c787ac6bd914d73f2a118cde7549160193d7ecd3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/diagnose_tools.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/diagnose_tools.py",
+      "sha256": "a03840cc9f568d897220a90e007ba2118167c6a2231115ed0a27de78f454a8e8",
+      "original_sha256": "a03840cc9f568d897220a90e007ba2118167c6a2231115ed0a27de78f454a8e8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/fat_image.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/fat_image.py",
+      "sha256": "ada9cdec8ba97ac354afc9b950cdf75a82cfed12b071e88d552ba4a35d58cf28",
+      "original_sha256": "ada9cdec8ba97ac354afc9b950cdf75a82cfed12b071e88d552ba4a35d58cf28"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/inspect_qemu_dependencies.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/inspect_qemu_dependencies.py",
+      "sha256": "555142ccf1335bfeb1f030abc7801d56b4e9c12c12371ee65fbb10540ba522ff",
+      "original_sha256": "555142ccf1335bfeb1f030abc7801d56b4e9c12c12371ee65fbb10540ba522ff"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/motion_check.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/motion_check.c",
+      "sha256": "d98054485fe154db6260310aa30bac9b8bdaf7d26a543da7e62a6c40fae4fb28",
+      "original_sha256": "d98054485fe154db6260310aa30bac9b8bdaf7d26a543da7e62a6c40fae4fb28"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/qemu_grub_integration.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/qemu_grub_integration.py",
+      "sha256": "3e1050a78e8a365287caa21bffb4d42576556bbe56a04b4a1280b516280fcdbd",
+      "original_sha256": "3e1050a78e8a365287caa21bffb4d42576556bbe56a04b4a1280b516280fcdbd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/qemu_picker_test.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/qemu_picker_test.py",
+      "sha256": "73872b41dfeb112b6fbb6c55819f00fdd02402713bf0404673e97952a686535f",
+      "original_sha256": "73872b41dfeb112b6fbb6c55819f00fdd02402713bf0404673e97952a686535f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/read_qemu_dialog.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/read_qemu_dialog.py",
+      "sha256": "44300282aabccbc0959e6e6d768d004353404f78c285b4fad8c385cfe5d9b507",
+      "original_sha256": "44300282aabccbc0959e6e6d768d004353404f78c285b4fad8c385cfe5d9b507"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/run_motion_math.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-motion-ui-20261207/tests/run_motion_math.py",
+      "sha256": "434c7253091685312d2a1f8fba849376040cc1e4bad545c87d6aee572b5c83fc",
+      "original_sha256": "434c7253091685312d2a1f8fba849376040cc1e4bad545c87d6aee572b5c83fc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/IMPLEMENTATION-NOTES-L-baseline.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/IMPLEMENTATION-NOTES-L-baseline.md",
+      "sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d",
+      "original_sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/efi_min.h",
+      "sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5",
+      "original_sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/motion.h",
+      "sha256": "92456b7b86362dda90b13904b961b6e2396817e7e06bd4af4937fc4cd92db501",
+      "original_sha256": "92456b7b86362dda90b13904b961b6e2396817e7e06bd4af4937fc4cd92db501"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/orbit_table.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/orbit_table.h",
+      "sha256": "4bbc8d8c1a18dd339a76ba15de23ce2eb8184d50dfe8e5ba2b4e6fcd7e6d2f1e",
+      "original_sha256": "4bbc8d8c1a18dd339a76ba15de23ce2eb8184d50dfe8e5ba2b4e6fcd7e6d2f1e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/src/picker.c",
+      "sha256": "e58eec322c27c441553d5523186609c66396eb872bb5067f09def54753525470",
+      "original_sha256": "e58eec322c27c441553d5523186609c66396eb872bb5067f09def54753525470"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/tests/capture_orbit_preview.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-orbit-preview-20261208/tests/capture_orbit_preview.py",
+      "sha256": "0916ead03dc8e954118da5c0476b01955f46ac07c916f6f1cb64411ea248317d",
+      "original_sha256": "0916ead03dc8e954118da5c0476b01955f46ac07c916f6f1cb64411ea248317d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/discover-official.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/discover-official.py",
+      "sha256": "9a258d8cc8d03c709907aa06d011ef44d5a098913cb74c6e0d210fabf6d2fc46",
+      "original_sha256": "9a258d8cc8d03c709907aa06d011ef44d5a098913cb74c6e0d210fabf6d2fc46"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/notes-20261207.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/notes-20261207.md",
+      "sha256": "30ce0ebc98d7365bec410588ef6bcb9dcea2be89a4dea5684610a10ca142e905",
+      "original_sha256": "30ce0ebc98d7365bec410588ef6bcb9dcea2be89a4dea5684610a10ca142e905"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/official-followup/author-readme.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/official-followup/author-readme.md",
+      "sha256": "bfe78cebe2a391a440a4d751038d0d8ff431fcb6c0dcb5aed4e2ca4310978a31",
+      "original_sha256": "bfe78cebe2a391a440a4d751038d0d8ff431fcb6c0dcb5aed4e2ca4310978a31"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/official-followup/winpebuilder-readme.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/official-followup/winpebuilder-readme.md",
+      "sha256": "62f478641537bae5b011016fae0b51f1a03deb906a1680b7528becb3398872a7",
+      "original_sha256": "62f478641537bae5b011016fae0b51f1a03deb906a1680b7528becb3398872a7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/pin-official-proof.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/firpe-research/pin-official-proof.py",
+      "sha256": "2a0b5bbb64b5699b9dbebe46e19076f1bc9a88f5818f451233a2dba48034dd40",
+      "original_sha256": "2a0b5bbb64b5699b9dbebe46e19076f1bc9a88f5818f451233a2dba48034dd40"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Application/OpenCore/OpenCore.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Application/OpenCore/OpenCore.c",
+      "sha256": "94dabd5fec330783cf4d01b8adfdd9ea53e8e2cbfffef3fc0d23681f140f2765",
+      "original_sha256": "94dabd5fec330783cf4d01b8adfdd9ea53e8e2cbfffef3fc0d23681f140f2765"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Include/Acidanthera/Library/OcBootManagementLib.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Include/Acidanthera/Library/OcBootManagementLib.h",
+      "sha256": "e76227c12e8bc4634dde7cc91d6f87cf21e0f7792cadb23abb06aaf61838f6dc",
+      "original_sha256": "e76227c12e8bc4634dde7cc91d6f87cf21e0f7792cadb23abb06aaf61838f6dc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Include/Acidanthera/Library/OcMainLib.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Include/Acidanthera/Library/OcMainLib.h",
+      "sha256": "8d251d7bae1c9dda9c65773751928385ccb47ed14ea82b6e62f5909df316b7fe",
+      "original_sha256": "8d251d7bae1c9dda9c65773751928385ccb47ed14ea82b6e62f5909df316b7fe"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/BootEntryManagement.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/BootEntryManagement.c",
+      "sha256": "79134a49c26a60b1f9a4688c8688f666b5cc9508bc717ba7a65aef131203de34",
+      "original_sha256": "79134a49c26a60b1f9a4688c8688f666b5cc9508bc717ba7a65aef131203de34"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/BootManagementInternal.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/BootManagementInternal.h",
+      "sha256": "ada04268535d5ae488a4d07f32de0af6dee681186bc9f9552f6951d940d76523",
+      "original_sha256": "ada04268535d5ae488a4d07f32de0af6dee681186bc9f9552f6951d940d76523"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/DefaultEntryChoice.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/DefaultEntryChoice.c",
+      "sha256": "ece2c805ae235cb4a41292420ffa99b9489656c5f0c3fc5a0b044059e25d2925",
+      "original_sha256": "ece2c805ae235cb4a41292420ffa99b9489656c5f0c3fc5a0b044059e25d2925"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/OcBootManagementLib.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/OcBootManagementLib.c",
+      "sha256": "b548f1ae818f57e9afa1530c32f29ff9bd076505ffddfd326d01f2ecc12447bf",
+      "original_sha256": "b548f1ae818f57e9afa1530c32f29ff9bd076505ffddfd326d01f2ecc12447bf"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/PolicyManagement.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/evidence/official/Library/OcBootManagementLib/PolicyManagement.c",
+      "sha256": "4f4e66a116f1e4387593421baeef1e55e47a1983e003745dfb37b1ddc89b4aa7",
+      "original_sha256": "4f4e66a116f1e4387593421baeef1e55e47a1983e003745dfb37b1ddc89b4aa7"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/fetch-official-evidence.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/fetch-official-evidence.py",
+      "sha256": "f998b864798ee7031ee476908a2c0a84844b30b1efb2388ce129ca7ed0eb50a2",
+      "original_sha256": "f998b864798ee7031ee476908a2c0a84844b30b1efb2388ce129ca7ed0eb50a2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/verify-package.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/macos-direct/verify-package.py",
+      "sha256": "870ccf626cb4813a9ca7fcfff008ea382714f8cd4330f21c31872fad63ca6cb6",
+      "original_sha256": "870ccf626cb4813a9ca7fcfff008ea382714f8cd4330f21c31872fad63ca6cb6"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/add-tint-cache.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/add-tint-cache.ps1",
+      "sha256": "062061ed2cb3847425615f23e2a4c866cd86b53d792fdcb3ff3e57b4548640b5",
+      "original_sha256": "062061ed2cb3847425615f23e2a4c866cd86b53d792fdcb3ff3e57b4548640b5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/optimize-live-spans.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/optimize-live-spans.ps1",
+      "sha256": "7de62576220dfec62e9d5ddc1baefed1451c9347d347108a36d8eeff78726099",
+      "original_sha256": "7de62576220dfec62e9d5ddc1baefed1451c9347d347108a36d8eeff78726099"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/renderer-check-zig-global-cache/b/b02eadf89a1fed0fb9477ea15a88b818/builtin.zig",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/renderer-check-zig-global-cache/b/b02eadf89a1fed0fb9477ea15a88b818/builtin.zig",
+      "sha256": "65bad910b36c88f42ba6589b1cf335e86205091b2d97f8794103767adfe3669e",
+      "original_sha256": "65bad910b36c88f42ba6589b1cf335e86205091b2d97f8794103767adfe3669e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/rewrite-ring.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/rewrite-ring.ps1",
+      "sha256": "56bda037f284c672d64eba5eff8797394b375456f11a080fd7d84bc63c7974f0",
+      "original_sha256": "56bda037f284c672d64eba5eff8797394b375456f11a080fd7d84bc63c7974f0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/switch-live-carousel.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/native-dev/switch-live-carousel.ps1",
+      "sha256": "86f770815b822e5c849cd3cf4ddd8ff3f43fb0812b9111f4309797f394491417",
+      "original_sha256": "86f770815b822e5c849cd3cf4ddd8ff3f43fb0812b9111f4309797f394491417"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/IMPLEMENTATION-NOTES-L-baseline.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/IMPLEMENTATION-NOTES-L-baseline.md",
+      "sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d",
+      "original_sha256": "4867e1a135eee7598879c7206bdccd19da06ec56b266f06ced6f8b579870e30d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/efi_min.h",
+      "sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5",
+      "original_sha256": "ca6f054974fc33c599ad811bcd8e1b6db93e933e18be286a89d4f394677e99c5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/motion.h",
+      "sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115",
+      "original_sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/src/picker.c",
+      "sha256": "e42fb01a84ccea8f288cabd784bd3388a57bbba3d56700acfd2707a64ee02224",
+      "original_sha256": "e42fb01a84ccea8f288cabd784bd3388a57bbba3d56700acfd2707a64ee02224"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/analyze_ring_motion.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/analyze_ring_motion.py",
+      "sha256": "1210d6c3c617ed77cc9f245921de2725757220c72202c9862a395e188541e464",
+      "original_sha256": "1210d6c3c617ed77cc9f245921de2725757220c72202c9862a395e188541e464"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/analyze_ring_performance.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/analyze_ring_performance.py",
+      "sha256": "473918da62f3859b2de247091f60eeef4b8dbcf1a47bd66dcfbcce7cf230afa2",
+      "original_sha256": "473918da62f3859b2de247091f60eeef4b8dbcf1a47bd66dcfbcce7cf230afa2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/deployment_ring_review.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/deployment_ring_review.py",
+      "sha256": "4d87689ac1a7c1c782b6335aa2010eb1315f8151ef31a3fed23690fd086e726f",
+      "original_sha256": "4d87689ac1a7c1c782b6335aa2010eb1315f8151ef31a3fed23690fd086e726f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/deployment_ring_review_check.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/deployment_ring_review_check.py",
+      "sha256": "e72c139fee671c6074b17f0600ce23a935057d71cd100ba36d04c8be4d121cc4",
+      "original_sha256": "e72c139fee671c6074b17f0600ce23a935057d71cd100ba36d04c8be4d121cc4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/panel_edid_loader.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/panel_edid_loader.c",
+      "sha256": "53f687853a20a80245356f9e7160d5035442f211523512e0312a2b71a565c5cf",
+      "original_sha256": "53f687853a20a80245356f9e7160d5035442f211523512e0312a2b71a565c5cf"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/verify_firpe.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/verify_firpe.py",
+      "sha256": "39c532cbfca9b0ef3bbcad4135c7585fc0e854c0cf863a82e7213aaa0f23725d",
+      "original_sha256": "39c532cbfca9b0ef3bbcad4135c7585fc0e854c0cf863a82e7213aaa0f23725d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/verify_ring.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261207/tests/verify_ring.py",
+      "sha256": "7ba601d8b0d43b8e19ca8bc6fe10b6dabbe02f067ff6c919643fbb4830b812df",
+      "original_sha256": "7ba601d8b0d43b8e19ca8bc6fe10b6dabbe02f067ff6c919643fbb4830b812df"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/README.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/README.md",
+      "sha256": "dce7a5bb1ca994f5deced1e1542a2fa85656d672fecccd6494f16aae4a014194",
+      "original_sha256": "dce7a5bb1ca994f5deced1e1542a2fa85656d672fecccd6494f16aae4a014194"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/apply-picker-default.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/apply-picker-default.py",
+      "sha256": "e1ae1a5c639f27ff0ee641dc81064cd54614a8b3611c69298e0bc85bce86b21c",
+      "original_sha256": "e1ae1a5c639f27ff0ee641dc81064cd54614a8b3611c69298e0bc85bce86b21c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/build-tools/native-test-cache/global/b/c002c2eb486d1566fa1c94d44b7e63c3/builtin.zig",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/build-tools/native-test-cache/global/b/c002c2eb486d1566fa1c94d44b7e63c3/builtin.zig",
+      "sha256": "9de8c738d83e12a8c49aeb8aa50fb6d446d90d1e5114af9890f2e5378ade7920",
+      "original_sha256": "9de8c738d83e12a8c49aeb8aa50fb6d446d90d1e5114af9890f2e5378ade7920"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/build.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/build.py",
+      "sha256": "c88e3e62c2161e57c3ac4c099d30d7fc6b1a41c77193b664e4e228c5e81bbbda",
+      "original_sha256": "c88e3e62c2161e57c3ac4c099d30d7fc6b1a41c77193b664e4e228c5e81bbbda"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/check_published_preview.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/check_published_preview.py",
+      "sha256": "892ee7a4165426c5ebef9a7554dc9041f76c7db50920ec221572162551df8175",
+      "original_sha256": "892ee7a4165426c5ebef9a7554dc9041f76c7db50920ec221572162551df8175"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_delivery.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_delivery.py",
+      "sha256": "68077ac29514c262f88506d04dd15b84bf35a72e6591d8910ce0cb8dca1cf330",
+      "original_sha256": "68077ac29514c262f88506d04dd15b84bf35a72e6591d8910ce0cb8dca1cf330"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_preview.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_preview.py",
+      "sha256": "b01c627c36847143e33f0b5ae0b86c625ae5404232cec051f3199a66d052ec48",
+      "original_sha256": "b01c627c36847143e33f0b5ae0b86c625ae5404232cec051f3199a66d052ec48"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_revision_preview.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finalize_revision_preview.py",
+      "sha256": "c3d29827b12aff95799b0388b7d8b1772da6bdb50ca3ef3d78295057a81d343d",
+      "original_sha256": "c3d29827b12aff95799b0388b7d8b1772da6bdb50ca3ef3d78295057a81d343d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finish_chinese_ui.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/finish_chinese_ui.py",
+      "sha256": "995c73c2de803f64d1a97c145054b1a02fd8ba64cd9394716a1443cf48758147",
+      "original_sha256": "995c73c2de803f64d1a97c145054b1a02fd8ba64cd9394716a1443cf48758147"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/inspect_preview.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/inspect_preview.py",
+      "sha256": "ccf678bcecf0c597c3a7815f8392137bdf75746022f2e10f34bed0085ec49742",
+      "original_sha256": "ccf678bcecf0c597c3a7815f8392137bdf75746022f2e10f34bed0085ec49742"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/integration-tests/revision/run_wrapper.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/integration-tests/revision/run_wrapper.py",
+      "sha256": "f3302f66b9a2ae6e66b3e5c49208ab87d89458d52c098ea4a898ae6d40814fd5",
+      "original_sha256": "f3302f66b9a2ae6e66b3e5c49208ab87d89458d52c098ea4a898ae6d40814fd5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/integration-tests/run_wrapper.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/integration-tests/run_wrapper.py",
+      "sha256": "e76ea4c0f772d9a29334db50d901a4e294ef2c392b75b0c499f540794e282a55",
+      "original_sha256": "e76ea4c0f772d9a29334db50d901a4e294ef2c392b75b0c499f540794e282a55"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/default_check.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/default_check.c",
+      "sha256": "524b3db61b3332aaebdbdcb0b67e7e2b09798de65a927d62be593944db992a66",
+      "original_sha256": "524b3db61b3332aaebdbdcb0b67e7e2b09798de65a927d62be593944db992a66"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/motion_check.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/motion_check.c",
+      "sha256": "f615eb09bcd7112ebae4f66d2e7e188734722bf492c7cd96b3912485f1f2d113",
+      "original_sha256": "f615eb09bcd7112ebae4f66d2e7e188734722bf492c7cd96b3912485f1f2d113"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/run_default_check.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/run_default_check.py",
+      "sha256": "7d08ecac6ee0855e0136da82aa379b9d596e20c0137847018f0a4f9752dd1d8a",
+      "original_sha256": "7d08ecac6ee0855e0136da82aa379b9d596e20c0137847018f0a4f9752dd1d8a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/run_motion_check.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/native-tests/run_motion_check.py",
+      "sha256": "2baa7c28ed57be4189715774ca0607dc66f849c89ca7e38b1f22fb49c3be9dea",
+      "original_sha256": "2baa7c28ed57be4189715774ca0607dc66f849c89ca7e38b1f22fb49c3be9dea"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/package_candidate.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/package_candidate.py",
+      "sha256": "601af83f133bc21cf93feac4ab5e308cf044f52c9b61b4798445a5ee52fb1739",
+      "original_sha256": "601af83f133bc21cf93feac4ab5e308cf044f52c9b61b4798445a5ee52fb1739"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/prepare_zh_motion.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/prepare_zh_motion.py",
+      "sha256": "2384d70188eda943b1676791809967e39f47ac38486b0d03c64de785eec77049",
+      "original_sha256": "2384d70188eda943b1676791809967e39f47ac38486b0d03c64de785eec77049"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/review_candidate.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/review_candidate.py",
+      "sha256": "03484849e6a8adbe97d6e4a413c7d70222ef357ef645148ec6552ded9ea4f2de",
+      "original_sha256": "03484849e6a8adbe97d6e4a413c7d70222ef357ef645148ec6552ded9ea4f2de"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/README.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/README.md",
+      "sha256": "5021f21c7e0321776b7a8adfd3a6b01715ee35584d6e7ff32c28ddc36e559d21",
+      "original_sha256": "5021f21c7e0321776b7a8adfd3a6b01715ee35584d6e7ff32c28ddc36e559d21"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/finalize_delivery.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/finalize_delivery.py",
+      "sha256": "68077ac29514c262f88506d04dd15b84bf35a72e6591d8910ce0cb8dca1cf330",
+      "original_sha256": "68077ac29514c262f88506d04dd15b84bf35a72e6591d8910ce0cb8dca1cf330"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/native-tests/default_check.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/native-tests/default_check.c",
+      "sha256": "524b3db61b3332aaebdbdcb0b67e7e2b09798de65a927d62be593944db992a66",
+      "original_sha256": "524b3db61b3332aaebdbdcb0b67e7e2b09798de65a927d62be593944db992a66"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/package_candidate.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/package_candidate.py",
+      "sha256": "2c821267a7bff97e879223efacd7876d8990b9411945488d8776322c2ba80252",
+      "original_sha256": "2c821267a7bff97e879223efacd7876d8990b9411945488d8776322c2ba80252"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/choice_env.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/choice_env.h",
+      "sha256": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+      "original_sha256": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/efi_min.h",
+      "sha256": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+      "original_sha256": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/motion.h",
+      "sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115",
+      "original_sha256": "b1e9b8481fdfd5299e343c9aa98e0d549b4318c9c69a0444354419ccd3f60115"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/picker.c",
+      "sha256": "47265bd4bd75d9cce2c5ee8b3a431928a5ba71b28997e5e2190c8548724e4755",
+      "original_sha256": "47265bd4bd75d9cce2c5ee8b3a431928a5ba71b28997e5e2190c8548724e4755"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/ui_text.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/src/ui_text.h",
+      "sha256": "dad7bf19467f259c5c33ef8979f6c9d80e5f8c287f09f7759ac8a79f8fa47957",
+      "original_sha256": "dad7bf19467f259c5c33ef8979f6c9d80e5f8c287f09f7759ac8a79f8fa47957"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/verify_final.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/revisions/english-200ms/verify_final.py",
+      "sha256": "f4cdcbb89b6ac48d714250c3c65a49ac5e840e9694b30d8f1ffe92efae655361",
+      "original_sha256": "f4cdcbb89b6ac48d714250c3c65a49ac5e840e9694b30d8f1ffe92efae655361"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/choice_env.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/choice_env.h",
+      "sha256": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+      "original_sha256": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/efi_min.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/efi_min.h",
+      "sha256": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+      "original_sha256": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/motion.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/motion.h",
+      "sha256": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+      "original_sha256": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/picker.c",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/picker.c",
+      "sha256": "ad2e277a4c4f78718803e8a92d97c19d21259a9d6993b4eeed39fd2c71494ce3",
+      "original_sha256": "ad2e277a4c4f78718803e8a92d97c19d21259a9d6993b4eeed39fd2c71494ce3"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/ui_text.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/ui_text.h",
+      "sha256": "dad7bf19467f259c5c33ef8979f6c9d80e5f8c287f09f7759ac8a79f8fa47957",
+      "original_sha256": "dad7bf19467f259c5c33ef8979f6c9d80e5f8c287f09f7759ac8a79f8fa47957"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/ui_zh.h",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/ui_zh.h",
+      "sha256": "b464b44999b7ac6624d7eccf2786546fd27948bec10e9fe1d8684fabb77af7e8",
+      "original_sha256": "b464b44999b7ac6624d7eccf2786546fd27948bec10e9fe1d8684fabb77af7e8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/README.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/README.md",
+      "sha256": "0f4848d579f753565717b43a6f0475a2e8efe5c902047b61ca1721ff803fa95f",
+      "original_sha256": "0f4848d579f753565717b43a6f0475a2e8efe5c902047b61ca1721ff803fa95f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/candidate_qemu.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/candidate_qemu.py",
+      "sha256": "cc16f374d5a8d868a3b370744965080154586ee108fa52c1ac42cb55d467b3b4",
+      "original_sha256": "cc16f374d5a8d868a3b370744965080154586ee108fa52c1ac42cb55d467b3b4"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/capture_continuous.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/capture_continuous.py",
+      "sha256": "a0ad277c750ab02806f06c622aef8b126813ab3334e3e874ba17ed0bbeead261",
+      "original_sha256": "a0ad277c750ab02806f06c622aef8b126813ab3334e3e874ba17ed0bbeead261"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/isolated_default_test.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/isolated_default_test.py",
+      "sha256": "888187f55e5ab2b1ca5032b2069bc8365d29c7629ccb14b73d11534ecd1d1313",
+      "original_sha256": "888187f55e5ab2b1ca5032b2069bc8365d29c7629ccb14b73d11534ecd1d1313"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/run_candidate_suite.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/run_candidate_suite.py",
+      "sha256": "32d719c72b6a77355ea93be5e036dafed3a992aeaa11047157a454d6343e0298",
+      "original_sha256": "32d719c72b6a77355ea93be5e036dafed3a992aeaa11047157a454d6343e0298"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/run_revision_suite.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/run_revision_suite.py",
+      "sha256": "0df4555e6c86f45c91b62aa1e9812317e8be441822d693b3dc5faee9a2114400",
+      "original_sha256": "0df4555e6c86f45c91b62aa1e9812317e8be441822d693b3dc5faee9a2114400"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/selfcheck_isolation.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/selfcheck_isolation.py",
+      "sha256": "4a756c1444bf304a4141bec981001b42ba227d85160d65dc4bbe06589301162a",
+      "original_sha256": "4a756c1444bf304a4141bec981001b42ba227d85160d65dc4bbe06589301162a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/snapshot_from_test_image.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/snapshot_from_test_image.py",
+      "sha256": "3b4122c0857d9b4435dcc92ba87d9d15d934b8fbce08ea10142dae9ba0ab3b64",
+      "original_sha256": "3b4122c0857d9b4435dcc92ba87d9d15d934b8fbce08ea10142dae9ba0ab3b64"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/verify_final.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/verify_final.py",
+      "sha256": "f4cdcbb89b6ac48d714250c3c65a49ac5e840e9694b30d8f1ffe92efae655361",
+      "original_sha256": "f4cdcbb89b6ac48d714250c3c65a49ac5e840e9694b30d8f1ffe92efae655361"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/usb-visual-v2-20261207/README-已写入待实机.md",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/usb-visual-v2-20261207/README-已写入待实机.md",
+      "sha256": "8a8f2f5a6ae53e542fffd175f12fbaac5fde3d100f29ead77e76faa868d1ebf8",
+      "original_sha256": "8a8f2f5a6ae53e542fffd175f12fbaac5fde3d100f29ead77e76faa868d1ebf8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/validate-migrated-target.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/validate-migrated-target.py",
+      "sha256": "bc95715f7b741276adec23ae3808ae0f51b5d8d47d45f94fd87ed4439f8f086e",
+      "original_sha256": "bc95715f7b741276adec23ae3808ae0f51b5d8d47d45f94fd87ed4439f8f086e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-deployed-usb-triboot-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-deployed-usb-triboot-20261207.py",
+      "sha256": "23a36e1fc7a4132cd5e1fd6955322e7028c3651ef5bb6b332be25585efd1ef43",
+      "original_sha256": "23a36e1fc7a4132cd5e1fd6955322e7028c3651ef5bb6b332be25585efd1ef43"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-final-menu-persistence.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-final-menu-persistence.py",
+      "sha256": "17e8822c94b591e24f66a06f14dc967e589d78e06e44c5b31f6b9145324963c0",
+      "original_sha256": "17e8822c94b591e24f66a06f14dc967e589d78e06e44c5b31f6b9145324963c0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-liquid-postflush-report-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-liquid-postflush-report-20261207.py",
+      "sha256": "d28febd6a6293aa03aaed2384c95389a3c772b2c7f3dc8024872da5e80746134",
+      "original_sha256": "d28febd6a6293aa03aaed2384c95389a3c772b2c7f3dc8024872da5e80746134"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-native-repair-recovery-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-native-repair-recovery-20261207.py",
+      "sha256": "f8740e5f300baf948a3ee9d60487e5e8fc246497b20c885ea312ba93b357a618",
+      "original_sha256": "f8740e5f300baf948a3ee9d60487e5e8fc246497b20c885ea312ba93b357a618"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-retry-backups.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-retry-backups.py",
+      "sha256": "edbc1b12706c4530ed1a253b84109299ab9b941e5cc5157dac9ae1e9d8a1e428",
+      "original_sha256": "edbc1b12706c4530ed1a253b84109299ab9b941e5cc5157dac9ae1e9d8a1e428"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-usb-graphical-repair-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-usb-graphical-repair-20261207.py",
+      "sha256": "dc74f8161e6a05d6c9338244c9ad3818419bf6ae81d3c7aaf141ced5eaad4318",
+      "original_sha256": "dc74f8161e6a05d6c9338244c9ad3818419bf6ae81d3c7aaf141ced5eaad4318"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/verify-usb-installed-media-20261207.py",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/verify-usb-installed-media-20261207.py",
+      "sha256": "eb5a91be1d027120827c0718775d57db14d690744b7a9451f8a4ecc9f4228f3e",
+      "original_sha256": "eb5a91be1d027120827c0718775d57db14d690744b7a9451f8a4ecc9f4228f3e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/postinstall-2033/watch-usb-graphical-repair-20261207.ps1",
+      "source_path": "triple-boot-prep-20261206/postinstall-2033/watch-usb-graphical-repair-20261207.ps1",
+      "sha256": "5ed57a6d2881af34f680483c4ecb9c2da6a14617ecf6e1d6a9a30f3478705344",
+      "original_sha256": "5ed57a6d2881af34f680483c4ecb9c2da6a14617ecf6e1d6a9a30f3478705344"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume-1938/complete-handoff.py",
+      "source_path": "triple-boot-prep-20261206/resume-1938/complete-handoff.py",
+      "sha256": "66c7d23b85c2610daaacba5c9f871c560bb0aef35cadfaae95eb8efe3cd687f0",
+      "original_sha256": "66c7d23b85c2610daaacba5c9f871c560bb0aef35cadfaae95eb8efe3cd687f0"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume-1938/recover-session.cjs",
+      "source_path": "triple-boot-prep-20261206/resume-1938/recover-session.cjs",
+      "sha256": "5588ecd39e8d95e77205323619523cb231161a5b5b00f32b14c269eaf07727a5",
+      "original_sha256": "5588ecd39e8d95e77205323619523cb231161a5b5b00f32b14c269eaf07727a5"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/apply-bootargs-fix.py",
+      "source_path": "triple-boot-prep-20261206/resume/apply-bootargs-fix.py",
+      "sha256": "41c6fc0371cb380821188fb5e88cfdcf6821af0aa3875c446b5a8ceb7611261c",
+      "original_sha256": "41c6fc0371cb380821188fb5e88cfdcf6821af0aa3875c446b5a8ceb7611261c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/audit-apple-blocks.py",
+      "source_path": "triple-boot-prep-20261206/resume/audit-apple-blocks.py",
+      "sha256": "b7a605d12840444573e2eb7d303ebedb1d2862c9ceb3a9de5242bcf96a3aeabc",
+      "original_sha256": "b7a605d12840444573e2eb7d303ebedb1d2862c9ceb3a9de5242bcf96a3aeabc"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/backup-critical.py",
+      "source_path": "triple-boot-prep-20261206/resume/backup-critical.py",
+      "sha256": "1db2c88b3df87ba0c889f133f2fcb0e61b4f1a65226dededa32c56a465c57eb9",
+      "original_sha256": "1db2c88b3df87ba0c889f133f2fcb0e61b4f1a65226dededa32c56a465c57eb9"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/backup-gpt-apfs.py",
+      "source_path": "triple-boot-prep-20261206/resume/backup-gpt-apfs.py",
+      "sha256": "840926da11c3a4efdb7ca9a889dcc141356c8b51e9f34c432e6d2cc07aae220f",
+      "original_sha256": "840926da11c3a4efdb7ca9a889dcc141356c8b51e9f34c432e6d2cc07aae220f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/complete-apple-ranges.py",
+      "source_path": "triple-boot-prep-20261206/resume/complete-apple-ranges.py",
+      "sha256": "97123f84f0d8f7609e10cda5daebba87cb767d0193a6dff3d29ccbd4ef8484b1",
+      "original_sha256": "97123f84f0d8f7609e10cda5daebba87cb767d0193a6dff3d29ccbd4ef8484b1"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/download-installers.py",
+      "source_path": "triple-boot-prep-20261206/resume/download-installers.py",
+      "sha256": "2f5351b45294302870b9351ac7888814a5e717ac0f6fbf3ec1b1d036aa1601a8",
+      "original_sha256": "2f5351b45294302870b9351ac7888814a5e717ac0f6fbf3ec1b1d036aa1601a8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/download-windows.py",
+      "source_path": "triple-boot-prep-20261206/resume/download-windows.py",
+      "sha256": "daec7b1aca389dcab2376f720e0ca2c6608e83655fe5c55ef5aa101f8e05cdc2",
+      "original_sha256": "daec7b1aca389dcab2376f720e0ca2c6608e83655fe5c55ef5aa101f8e05cdc2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/extract-session.cjs",
+      "source_path": "triple-boot-prep-20261206/resume/extract-session.cjs",
+      "sha256": "b5cb7fba3553e8ae09cf9b3a52fc2531a4525e12578ab7c19d9ebefa81a29864",
+      "original_sha256": "b5cb7fba3553e8ae09cf9b3a52fc2531a4525e12578ab7c19d9ebefa81a29864"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/fetch-prep-metadata.py",
+      "source_path": "triple-boot-prep-20261206/resume/fetch-prep-metadata.py",
+      "sha256": "bd89048db4dd749a69983b748821d4e4f47e3db8df57655f4a0d70cea8576131",
+      "original_sha256": "bd89048db4dd749a69983b748821d4e4f47e3db8df57655f4a0d70cea8576131"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/final-package-prep.py",
+      "source_path": "triple-boot-prep-20261206/resume/final-package-prep.py",
+      "sha256": "308934e07f538a5f4f488a8ec0bd28411c42529dc1fbf72d5f946dfc7b60d955",
+      "original_sha256": "308934e07f538a5f4f488a8ec0bd28411c42529dc1fbf72d5f946dfc7b60d955"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/prepare-ubuntu-offline.py",
+      "source_path": "triple-boot-prep-20261206/resume/prepare-ubuntu-offline.py",
+      "sha256": "4182116be74e931ecbac12b5f35d122fcbd5a439b4ef6ceab07ff4f4eea12ead",
+      "original_sha256": "4182116be74e931ecbac12b5f35d122fcbd5a439b4ef6ceab07ff4f4eea12ead"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-cursors-master.tar.gz-WhiteSur-cursors-master_install.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-cursors-master.tar.gz-WhiteSur-cursors-master_install.sh",
+      "sha256": "c9ee676f26ca4331cf4ed24e84686f924e890674dcf83b8068a5ed68c23443d1",
+      "original_sha256": "c9ee676f26ca4331cf4ed24e84686f924e890674dcf83b8068a5ed68c23443d1"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_install.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_install.sh",
+      "sha256": "8781fa09a0f2b6a72fb53c19c6600cbf967f669bbf83672e4d38f0b01961187c",
+      "original_sha256": "8781fa09a0f2b6a72fb53c19c6600cbf967f669bbf83672e4d38f0b01961187c"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_libs_lib-core.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_libs_lib-core.sh",
+      "sha256": "a55edcffbd1da27391784196ded4c496d2620ab6beafee296d9261f208620d3b",
+      "original_sha256": "a55edcffbd1da27391784196ded4c496d2620ab6beafee296d9261f208620d3b"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_libs_lib-install.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_libs_lib-install.sh",
+      "sha256": "77a2aef1fd0056b53e69d36baecf28cb4dbc95904258ef6d570d5acec0da6213",
+      "original_sha256": "77a2aef1fd0056b53e69d36baecf28cb4dbc95904258ef6d570d5acec0da6213"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_other_gdm_install.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-gtk-theme-master.tar.gz-WhiteSur-gtk-theme-master_other_gdm_install.sh",
+      "sha256": "79a8acea49747c16db7a9d6c6b6ce11004f69224dca7e1bb2c154549a2347122",
+      "original_sha256": "79a8acea49747c16db7a9d6c6b6ce11004f69224dca7e1bb2c154549a2347122"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-icon-theme-master.tar.gz-WhiteSur-icon-theme-master_install.sh",
+      "source_path": "triple-boot-prep-20261206/resume/theme-scripts-review/WhiteSur-icon-theme-master.tar.gz-WhiteSur-icon-theme-master_install.sh",
+      "sha256": "295fdee31bead5e6b184b82a1b6341e6096ab3ea59ed5f30416f6c707cc945d1",
+      "original_sha256": "295fdee31bead5e6b184b82a1b6341e6096ab3ea59ed5f30416f6c707cc945d1"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/upstream-macrecovery.py",
+      "source_path": "triple-boot-prep-20261206/resume/upstream-macrecovery.py",
+      "sha256": "3023a9b4ca79a5255d93c00f25ab5df37e6f938b729b797d9ecea56184b17aff",
+      "original_sha256": "3023a9b4ca79a5255d93c00f25ab5df37e6f938b729b797d9ecea56184b17aff"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/verify-apple-xar.py",
+      "source_path": "triple-boot-prep-20261206/resume/verify-apple-xar.py",
+      "sha256": "75100b8364526604f306b28dea5e5285ada74edbcdb71e3d4098edec136e57d2",
+      "original_sha256": "75100b8364526604f306b28dea5e5285ada74edbcdb71e3d4098edec136e57d2"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/verify-ubuntu-signatures.py",
+      "source_path": "triple-boot-prep-20261206/resume/verify-ubuntu-signatures.py",
+      "sha256": "757fa61f118f86e173920804c20095283dd3f6c084b69882e8e9081cd485ab2a",
+      "original_sha256": "757fa61f118f86e173920804c20095283dd3f6c084b69882e8e9081cd485ab2a"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/whitesur-cursors-readme.md",
+      "source_path": "triple-boot-prep-20261206/resume/whitesur-cursors-readme.md",
+      "sha256": "7e9f51ee14645c7282bf4b8ab9941931a33ecd2f46868b456005d0a3116cbac1",
+      "original_sha256": "7e9f51ee14645c7282bf4b8ab9941931a33ecd2f46868b456005d0a3116cbac1"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/whitesur-icons-readme.md",
+      "source_path": "triple-boot-prep-20261206/resume/whitesur-icons-readme.md",
+      "sha256": "afe76a573b81290e57e2c1a3695132bfb615ba8922914b034e0f24c127b3a493",
+      "original_sha256": "afe76a573b81290e57e2c1a3695132bfb615ba8922914b034e0f24c127b3a493"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/whitesur-readme.md",
+      "source_path": "triple-boot-prep-20261206/resume/whitesur-readme.md",
+      "sha256": "1754731f22ede2a80b38f5efb5b97d1f41ff4026408ae5ad7cca57bb0a86c81d",
+      "original_sha256": "1754731f22ede2a80b38f5efb5b97d1f41ff4026408ae5ad7cca57bb0a86c81d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/resume/windows-download.js",
+      "source_path": "triple-boot-prep-20261206/resume/windows-download.js",
+      "sha256": "c1d4db9afe6901968d45425b757ca37a4549075c27411599d99286afb5f52c8f",
+      "original_sha256": "c1d4db9afe6901968d45425b757ca37a4549075c27411599d99286afb5f52c8f"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/fetch-profile-evidence.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/fetch-profile-evidence.py",
+      "sha256": "d057b177faf55257ce75bc052a0b6211b9923cd9bcec92a0a12857be367ccb59",
+      "original_sha256": "d057b177faf55257ce75bc052a0b6211b9923cd9bcec92a0a12857be367ccb59"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/finalize-notes.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/finalize-notes.py",
+      "sha256": "faa67032d32f379dd334b900f9c3b1953499b6c78826e2b56dba7fe4c1d68ef8",
+      "original_sha256": "faa67032d32f379dd334b900f9c3b1953499b6c78826e2b56dba7fe4c1d68ef8"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/finish-offline-prep.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/finish-offline-prep.py",
+      "sha256": "020ab480986f39f915f168cc10ba98cd8e1f2e44a01bec80c61e62acdbc09c97",
+      "original_sha256": "020ab480986f39f915f168cc10ba98cd8e1f2e44a01bec80c61e62acdbc09c97"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/inspect-prepare.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/inspect-prepare.py",
+      "sha256": "674b245b9983c50cd47958ba6a36e9b874bea9dd0472267764b2b6406dc97b1d",
+      "original_sha256": "674b245b9983c50cd47958ba6a36e9b874bea9dd0472267764b2b6406dc97b1d"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/prepare-offline-store.ps1",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/prepare-offline-store.ps1",
+      "sha256": "e656ae291344c6beb24cb1ca1c5bcf90b241ea5e3853031755f325b577b35b68",
+      "original_sha256": "e656ae291344c6beb24cb1ca1c5bcf90b241ea5e3853031755f325b577b35b68"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/verify-clean-offline-install.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/verify-clean-offline-install.py",
+      "sha256": "9704cb7b52509db78ae85d4a65ae0cb3e0df5942fba76d0069f4af16f292c85e",
+      "original_sha256": "9704cb7b52509db78ae85d4a65ae0cb3e0df5942fba76d0069f4af16f292c85e"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/verify-offline-fetch.ps1",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/verify-offline-fetch.ps1",
+      "sha256": "a2a6a2a39c81f2df780f5be72462b9ddfbb153c7a680a00376e9debb943c3ecd",
+      "original_sha256": "a2a6a2a39c81f2df780f5be72462b9ddfbb153c7a680a00376e9debb943c3ecd"
+    },
+    {
+      "path": "triple-boot-prep-20261206/software-dsh-only/write-final-report.py",
+      "source_path": "triple-boot-prep-20261206/software-dsh-only/write-final-report.py",
+      "sha256": "4f468c8407a9035b49935bbbf0b76530805d9440440a3189ba73d241dac425b0",
+      "original_sha256": "4f468c8407a9035b49935bbbf0b76530805d9440440a3189ba73d241dac425b0"
+    }
+  ]
+}

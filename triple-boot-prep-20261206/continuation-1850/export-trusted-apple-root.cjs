@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const tls=require('node:tls');
+const {X509Certificate,createHash}=require('node:crypto');
+const expected='b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024';
+const matches=tls.rootCertificates.map(pem=>({pem,cert:new X509Certificate(pem)})).filter(x=>createHash('sha256').update(x.cert.raw).digest('hex')===expected);
+if(matches.length!==1)throw Error('Expected Apple Root CA absent or duplicated in bundled Mozilla trust roots');
+const {pem,cert}=matches[0];
+const out=path.join(__dirname,'apple-cert-inspection');
+fs.mkdirSync(out,{recursive:true});
+fs.writeFileSync(path.join(out,'Apple-Root-CA-trusted.pem'),pem+'\n',{flag:'wx'});
+const record={source:'Node.js built-in Mozilla CA root bundle (tls.rootCertificates), independently distributed with installed runtime',node:process.version,rootCount:tls.rootCertificates.length,subject:cert.subject,issuer:cert.issuer,sha256:expected,sha1:createHash('sha1').update(cert.raw).digest('hex'),validFrom:cert.validFrom,validTo:cert.validTo,signatureSelfVerified:cert.verify(cert.publicKey)};
+fs.writeFileSync(path.join(out,'trusted-root-provenance.json'),JSON.stringify(record,null,2),{flag:'wx'});
+console.log(JSON.stringify(record,null,2));

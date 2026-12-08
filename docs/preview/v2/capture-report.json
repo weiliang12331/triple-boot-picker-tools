@@ -1,0 +1,1176 @@
+{
+  "source": "artifact-v13-source.html",
+  "artifactId": "7tiie25pun5bumilvltdvoniz4",
+  "artifactVersion": 13,
+  "versionLabel": "第二版 · 高光吸附",
+  "capture": "Authored HTML/SVG/JS preview rendered in headless Edge; virtual time samples, not EFI or hardware FPS.",
+  "frames": 60,
+  "frameStepMs": 50,
+  "illustrationDurationMs": 3000,
+  "stillState": {
+    "version": 2,
+    "position": 1,
+    "target": 1,
+    "moving": false,
+    "ring": {
+      "x": 0,
+      "vx": 0,
+      "sx": 1,
+      "vsx": 0,
+      "sy": 1,
+      "vsy": 0,
+      "glow": 0.38,
+      "vg": 0
+    },
+    "auto": false,
+    "raf": false,
+    "reduced": false
+  },
+  "states": [
+    {
+      "version": 2,
+      "position": 1.0448089849108368,
+      "target": 2,
+      "moving": true,
+      "ring": {
+        "x": 3.597288643195752,
+        "vx": 138.846824271993,
+        "sx": 1.0157381378139816,
+        "vsx": 0.6074548561899648,
+        "sy": 0.9917562135260098,
+        "vsy": -0.31819063895665267,
+        "glow": 0.4354581999159345,
+        "vg": 2.1405552075265595
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 1.5416237997256514,
+      "target": 2,
+      "moving": true,
+      "ring": {
+        "x": 23.603062167733587,
+        "vx": 41.96179255684161,
+        "sx": 1.1032633969838346,
+        "vsx": 0.18358284243617942,
+        "sy": 0.9459096491989438,
+        "vsy": -0.09616244127609185,
+        "glow": 0.7438805417525594,
+        "vg": 0.6469109685846419
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 1.9304934842249657,
+      "target": 2,
+      "moving": true,
+      "ring": {
+        "x": 16.703147812372634,
+        "vx": -143.31034403934865,
+        "sx": 1.07307627167913,
+        "vsx": -0.6269827551721453,
+        "sy": 0.9617219529299795,
+        "vsy": 0.32841953842350385,
+        "glow": 0.6375068621074115,
+        "vg": -2.2093678039399585
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": -0.41955967795471105,
+        "vx": -18.18033128628734,
+        "sx": 0.998164426408948,
+        "vsx": -0.07953894937750239,
+        "sy": 1.0009614909286464,
+        "vsy": 0.04166325919773946,
+        "glow": 0.707170146934471,
+        "vg": 0.3024102445129814
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0.0211508481631179,
+        "vx": 0.5733486223064312,
+        "sx": 1.0000925349607135,
+        "vsx": 0.002508400222590677,
+        "sy": 0.9999515293062929,
+        "vsy": -0.0013139239261180324,
+        "glow": 0.42887826100217197,
+        "vg": -2.084006849098008
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": -0.0004980032560876317,
+        "vx": -0.0625895898567683,
+        "sx": 0.9999978212357546,
+        "vsx": -0.00027382945562354547,
+        "sy": 1.0000011412574619,
+        "vsy": 0.00014343447675508767,
+        "glow": 0.37661370146657264,
+        "vg": 0.11187800833066708
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2,
+      "target": 2,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2.039392704046639,
+      "target": 3,
+      "moving": true,
+      "ring": {
+        "x": 3.12735353791,
+        "vx": 131.60269956479235,
+        "sx": 1.0136821717283562,
+        "vsx": 0.5757618105959678,
+        "sy": 0.9928331481422896,
+        "vsy": -0.301589519835982,
+        "glow": 0.4282133670427791,
+        "vg": 2.028874951623881
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2.3965031292866943,
+      "target": 3,
+      "moving": true,
+      "ring": {
+        "x": 21.14171236219815,
+        "vx": 104.41998104022363,
+        "sx": 1.0924949915846172,
+        "vsx": 0.4568374170509778,
+        "sy": 0.9515502425032959,
+        "vsy": -0.23929578988384542,
+        "glow": 0.7059347322505548,
+        "vg": 1.609808041036781
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 2.8823248028120716,
+      "target": 3,
+      "moving": true,
+      "ring": {
+        "x": 19.31265189052639,
+        "vx": -117.5097838466837,
+        "sx": 1.084492852021053,
+        "vsx": -0.5141053043292461,
+        "sy": 0.9557418394175436,
+        "vsy": 0.2692932546486508,
+        "glow": 0.6777367166456153,
+        "vg": -1.8116091676363768
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0.1394884585363916,
+        "vx": -53.44496859630949,
+        "sx": 1.0006102620060968,
+        "vsx": -0.23382173760885405,
+        "sy": 0.9996803389491874,
+        "vsy": 0.12247805303321271,
+        "glow": 0.6945023333916848,
+        "vg": 1.826266193226135
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": -0.03995684323688195,
+        "vx": 3.8286937840700466,
+        "sx": 0.9998251888108385,
+        "vsx": 0.016750535305309622,
+        "sy": 1.0000915677657514,
+        "vsy": -0.008774089921828546,
+        "glow": 0.5040952014568564,
+        "vg": -2.574576295289899
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0.0012039931040469967,
+        "vx": -0.1508120973678232,
+        "sx": 1.0000052674698303,
+        "vsx": -0.0006598029259856643,
+        "sy": 0.9999972408491365,
+        "vsy": 0.00034561105647012654,
+        "glow": 0.3749378564400842,
+        "vg": 0.11651911035948613
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3,
+      "target": 3,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3.0505354509602194,
+      "target": 4,
+      "moving": true,
+      "ring": {
+        "x": 4.083369367431225,
+        "vx": 145.4688459418771,
+        "sx": 1.0178647409825115,
+        "vsx": 0.6364262009957132,
+        "sy": 0.99064227853297,
+        "vsy": -0.33336610528346716,
+        "glow": 0.44295194441456476,
+        "vg": 2.2426447082706042
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3.4875011574074075,
+      "target": 4,
+      "moving": true,
+      "ring": {
+        "x": 22.952121607905266,
+        "vx": 65.65972518910398,
+        "sx": 1.1004155320345854,
+        "vsx": 0.2872612977023321,
+        "sy": 0.9474013879818838,
+        "vsy": -0.1504702035583636,
+        "glow": 0.7338452081218729,
+        "vg": 1.0122540966653517
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 3.9673344907407406,
+      "target": 4,
+      "moving": true,
+      "ring": {
+        "x": 13.649513553494948,
+        "vx": -165.82635091463462,
+        "sx": 1.0597166217965401,
+        "vsx": -0.7254902852515184,
+        "sy": 0.9687198647732406,
+        "vsy": 0.3800187208460412,
+        "glow": 0.5904300006163805,
+        "vg": -2.556489576600619
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": -0.44008613670738955,
+        "vx": 7.252756879506913,
+        "sx": 0.9980746231519052,
+        "vsx": 0.031730811347839616,
+        "sy": 1.0010085307299545,
+        "vsy": -0.016620901182204943,
+        "glow": 0.6710475419297006,
+        "vg": -1.9027029961323982
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0.012239079559095634,
+        "vx": -0.38244867145127653,
+        "sx": 1.0000535459730708,
+        "vsx": -0.0016732129375971604,
+        "sy": 0.9999719521093438,
+        "vsy": 0.0008764448720767075,
+        "glow": 0.3762158117879799,
+        "vg": -0.3768691520005881
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4,
+      "target": 4,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4.08850925925926,
+      "target": 5,
+      "moving": true,
+      "ring": {
+        "x": 6.915768758144896,
+        "vx": 174.3139721459609,
+        "sx": 1.0302564883168839,
+        "vsx": 0.7626236281385772,
+        "sy": 0.9841513632625847,
+        "vsy": -0.39946951950115905,
+        "glow": 0.48661810168806724,
+        "vg": 2.687340403916895
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4.5582157064471875,
+      "target": 5,
+      "moving": true,
+      "ring": {
+        "x": 23.73936432850369,
+        "vx": 34.59685020522585,
+        "sx": 1.1038597189372037,
+        "vsx": 0.15136121964786228,
+        "sy": 0.9455972900805123,
+        "vsy": -0.07928444838697485,
+        "glow": 0.7459818667310985,
+        "vg": 0.5333681073305643
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 4.989252743484225,
+      "target": 5,
+      "moving": true,
+      "ring": {
+        "x": 10.589973780975994,
+        "vx": -181.64010383086097,
+        "sx": 1.04633113529177,
+        "vsx": -0.7946754542600106,
+        "sy": 0.9757313100852634,
+        "vsy": 0.41625857127905486,
+        "glow": 0.5432620957900466,
+        "vg": -2.800284934059105
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": -0.30042775202229816,
+        "vx": 8.803243659952656,
+        "sx": 0.9986856285849025,
+        "vsx": 0.03851419101228959,
+        "sy": 1.000688480265051,
+        "vsy": -0.020174100054056503,
+        "glow": 0.6322289411548795,
+        "vg": -2.3782482049167264
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0.006561404565804131,
+        "vx": -0.3122565025518311,
+        "sx": 1.0000287061449753,
+        "vsx": -0.0013661221986603566,
+        "sy": 0.99998496344787,
+        "vsy": 0.0007155878183491957,
+        "glow": 0.3730756547607039,
+        "vg": -0.07769136800295148
+      },
+      "auto": true,
+      "raf": true,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    },
+    {
+      "version": 2,
+      "position": 5,
+      "target": 5,
+      "moving": false,
+      "ring": {
+        "x": 0,
+        "vx": 0,
+        "sx": 1,
+        "vsx": 0,
+        "sy": 1,
+        "vsy": 0,
+        "glow": 0.38,
+        "vg": 0
+      },
+      "auto": true,
+      "raf": false,
+      "reduced": false
+    }
+  ],
+  "pageErrors": [],
+  "efiModified": false,
+  "physicalBootTested": false,
+  "playback_note": "Frames encoded at 50 ms per sample for illustration; browser screenshot overhead is not a measured physical/EFI frame clock.",
+  "encoded_frames": 42
+}

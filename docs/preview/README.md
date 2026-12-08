@@ -1,4 +1,26 @@
-# 三系统中文候选预览来源
+# 三系统预览：第二版与第一版来源
+
+首页主图为 **第二版 · 高光吸附**，来自此前已发布的“三系统 吸附预览”第 13 个页面版本。`v2/` 保存该页面原始 HTML/SVG/JS、浏览器截图和演示动画；导出不含网页服务注入的运行时或连接凭据。
+
+| 第二版文件 | 内容 |
+| --- | --- |
+| [v2/index.html](v2/index.html) | 原页面源码，默认选中第二版；图片内嵌，可作为离线审查副本 |
+| [v2/v2-desktop-page.png](v2/v2-desktop-page.png) | 含“第二版 · 高光吸附”选中按钮的完整页面截图，首页主图 |
+| [v2/v2-highlight-snap.png](v2/v2-highlight-snap.png) | 第二版场景区域截图 |
+| [v2/v2-highlight-motion.webp](v2/v2-highlight-motion.webp) | 原页面的浏览器录制采样演示 |
+| [v2/v2-mobile-page.png](v2/v2-mobile-page.png) | 原页面此前保留的移动端截图 |
+| [v2/source.json](v2/source.json) | 原页面版本、源码/文件哈希与来源 |
+| [v2/capture-report.json](v2/capture-report.json) | 浏览器录制状态与检查记录 |
+
+第二版表现为图标居中轮转、高光圈迎接、回弹、贴合；支持点按、左右键和触屏滑动。录制采用固定步长取样并按 50 ms/帧重编码作演示，截图耗时并非物理或 EFI 帧时钟。它是网页交互效果预览，**尚未写入 EFI 或真实 U 盘**，没有持久保存默认项或启动操作系统的实现。
+
+[原第二版交互页面](https://usemagpie.ai/a/jqigajnhmzjxh3em)仍保持原地址；本次没有修改或重新分享该页面。GitHub 只展示图像/源码，交互可在原页面体验。
+
+---
+
+下面保留第一版实际 EFI 候选的原始来源说明。候选 ZIP 名字中的 `v2-final` 是内部修订名，不能据此把它的图像作为第二版“高光吸附”效果。
+
+# 第一版 EFI 候选预览来源
 
 这组图片来自本项目 `v2026.12.08` 发布附件 `TriBoot-CtrlEnter-20261208-v2-final.zip` 的 `preview/` 目录。复制时核对 ZIP、图片和其中实际 EFI 的 SHA-256；没有重绘或重新采集，原发布候选程序保持不变。
 

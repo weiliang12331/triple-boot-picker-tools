@@ -1,0 +1,45 @@
+{
+  "artifact_id": "7tiie25pun5bumilvltdvoniz4",
+  "artifact_version": 13,
+  "version_name": "第二版 · 高光吸附",
+  "source_page": "http://127.0.0.1:3425/a/7tiie25pun5bumilvltdvoniz4/",
+  "existing_shared_page": "https://usemagpie.ai/a/jqigajnhmzjxh3em",
+  "authored_source_sha256": "d4a5507d38a5bec423676b501fdca606fd367cd3cbeb54fcefc3531988dfbba6",
+  "source_excludes_injected_runtime": true,
+  "kind": "Interactive HTML/SVG/JS visual prototype; not EFI footage",
+  "efi_updated": false,
+  "physical_boot_tested": false,
+  "captured_at": "2026-12-08T14:57:25.372536+00:00",
+  "files": [
+    {
+      "path": "capture-report.json",
+      "bytes": 24767,
+      "sha256": "5edf10d658b2f69c4b22a5b749c01704e18547fade2615972ed4fb06027ccc06"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1220151,
+      "sha256": "d4a5507d38a5bec423676b501fdca606fd367cd3cbeb54fcefc3531988dfbba6"
+    },
+    {
+      "path": "v2-desktop-page.png",
+      "bytes": 264558,
+      "sha256": "bd679f50a8075bbc2203acaecec85ebdb8dc9550e984682ceba229f4e2cb63a7"
+    },
+    {
+      "path": "v2-highlight-motion.webp",
+      "bytes": 1011820,
+      "sha256": "774a7c85cef8cda4ecaa152ceae4ce1587c358319667c4fe2c52b4cf8a47b00d"
+    },
+    {
+      "path": "v2-highlight-snap.png",
+      "bytes": 129132,
+      "sha256": "b6e841d8fe119ba0532adb6a1151b3c9963e4590d337289c693354330b369886"
+    },
+    {
+      "path": "v2-mobile-page.png",
+      "bytes": 98470,
+      "sha256": "e3dcb0511510fc93aa3a4cb8a19c7c4d37b8702de33b70053eda7dce932440af"
+    }
+  ]
+}

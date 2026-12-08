@@ -1,27 +1,35 @@
 # 三系统引导与图形菜单工具
 
-面向 **Windows、macOS（OpenCore）和已安装 Ubuntu** 的 UEFI 图形系统选择器，以及围绕它保存的介质检查、菜单本地化、隔离测试和恢复辅助源码。当前重点交付是 **Ctrl+Enter 持久默认项 · 中文动效 v2-final 候选版**。
+面向 **Windows、macOS（OpenCore）和已安装 Ubuntu** 的三系统引导与图形菜单项目，同时保存介质检查、本地化、隔离测试及恢复辅助源码。当前首页主预览采用 **第二版 · 高光吸附**：保持图标居中轮转，高光圈轻微迎接、回弹，再贴合落位，支持点按、左右切换和触屏滑动。
 
-它用三个圆形系统卡片显示选择，左右切换带 360 ms smoothstep 起停动画，下方用中文显示当前默认系统和保存结果。**普通 Enter 管本次启动，Ctrl+Enter 管以后的默认项**；两者各自保存，不会把一次临时选择误记为永久默认。
+第二版目前是 HTML/SVG/JavaScript 交互效果预览，**尚未写入 EFI 或真实 U 盘**。仓库另有 Ctrl+Enter 持久默认项的实际 EFI 候选及测试记录；其文件名中的 `v2-final` 是该候选内部修订名，不能等同于这里的“第二版 · 高光吸附”。
 
-当前状态：已构建并有原生函数、QEMU/OVMF 和 GRUB 包装层隔离测试记录；该候选**尚未写入真实 U 盘，尚未完成实体机三系统启动验收**。发布包不是完整 USB 镜像，也不包含 Windows/macOS/Ubuntu 安装镜像。
+## 界面预览：第二版 · 高光吸附
 
-## 界面预览
+下图从原第二版交互页面导出，页面中明确选中“第二版 · 高光吸附”。它是浏览器效果预览截图，不是固件或实体机画面。
 
-下面是本发布候选在隔离 QEMU/OVMF 中运行实际 EFI 后取得的 2560 × 1600 截图：选中 macOS，按 Ctrl+Enter 后仍留在菜单，底部显示保存成功。
+![第二版高光吸附：原交互页面截图](docs/preview/v2/v2-desktop-page.png)
 
-![三系统中文图形菜单：macOS 已设为默认](docs/preview/saved-default.png)
+![第二版高光圈迎接、回弹与贴合动效](docs/preview/v2/v2-highlight-motion.webp)
 
-[打开连续采样动效 WebP](docs/preview/candidate-carousel.webp) · [查看中文状态原图](docs/preview/saved-default-status.png) · [预览来源和验证记录](docs/preview/README.md)
+[打开原第二版交互预览](https://usemagpie.ai/a/jqigajnhmzjxh3em) · [查看第二版原页面源码](docs/preview/v2/index.html) · [第二版来源与录制说明](docs/preview/README.md)
+
+第二版可点击系统图标、使用左右键/按钮切换，也支持左右滑动。动画取自原页面在浏览器中的录制采样，按固定时长重编码作演示，不用于推断 EFI 或物理显示帧率。
 
 <details>
-<summary>展开查看切换动效（约 9.9 MB）</summary>
+<summary>第一版 EFI 候选的实际截图与采样（历史保留）</summary>
 
-![三系统圆形卡片切换连续采样动画](docs/preview/candidate-carousel.webp)
+![第一版 EFI 候选：macOS 已设为默认](docs/preview/saved-default.png)
+
+[第一版实际 EFI 采样动画](docs/preview/candidate-carousel.webp) · [中文保存状态图](docs/preview/saved-default-status.png) · [原始证据](docs/preview/evidence.json)
+
+这些文件逐字节保留自 `TriBoot-CtrlEnter-20261208-v2-final.zip`，对应的是第一版实际 EFI 候选。该候选未完成实体机三系统启动验收，其隔离测试结果不适用于第二版高光吸附预览。
 
 </details>
 
-截图和 WebP 逐字节取自 `TriBoot-CtrlEnter-20261208-v2-final.zip`，没有重新绘制界面，也没有把较早英文版 GIF 混入中文候选。动画是实际 EFI 画面的采样，QMP 可能漏采 GOP 帧；它不证明完整帧覆盖、物理刷新率或真实系统加载成功。
+## 现有 EFI 候选的功能与使用
+
+以下保存默认项、构建及测试章节描述现有 EFI 候选。第二版交互预览只演示视觉和选择操作，不会实际启动系统或保存固件默认项。
 
 ## 项目能做什么
 
@@ -58,14 +66,15 @@
 
 | 附件 | 内容与用途 |
 | --- | --- |
-| `TriBoot-CtrlEnter-20261208-v2-final.zip` | 已核对的原始候选交付包：包含候选 stage、源码、报告与实际预览，保留原哈希 |
+| `TriBoot-CtrlEnter-20261208-v2-final.zip` | 第一版实际 EFI 候选的内部 v2-final 修订；包含 stage、源码、报告，保留原哈希，不含第二版高光吸附实现 |
 | `triple-boot-picker-tools-v2026.12.08-final.zip` | 多阶段完整源码合集，新增本中文说明与首页预览；适合阅读历史、审查和继续开发 |
 | `Project-Guide.zh-CN.md` | 可单独下载的本项目中文使用说明 |
-| `TriBoot-Preview.png` | 原尺寸中文静态预览，可单独下载 |
-| `TriBoot-Motion.webp` | 本中文候选的无损连续采样动画，可单独下载 |
+| `TriBoot-Preview.png` | 第二版“高光吸附”交互页面截图，可单独下载 |
+| `TriBoot-Motion.webp` | 第二版网页高光吸附录制演示，不是 EFI 实测动画 |
+| `TriBoot-V2-Preview.zip` | 第二版原页面源码、截图、动效和来源记录；与 EFI 候选包分开 |
 | `SHA256SUMS.txt` | 以上附件的 SHA-256 清单 |
 
-GitHub 自动生成的 “Source code” 是标签处的源码快照，不能代替上面人工整理的候选 ZIP。发布页补充说明和预览不改变原 v2-final 的程序；新文档和预览也包含在完整源码 ZIP 内。
+GitHub 自动生成的 “Source code” 是标签处的源码快照，不能代替上面人工整理的候选 ZIP。第二版网页预览及新增说明包含在完整源码 ZIP 和独立预览 ZIP 内；原 EFI 候选程序及原候选 ZIP 不变。
 
 下载后可在 PowerShell 核对单个附件：
 
@@ -85,7 +94,7 @@ Linux 在下载目录执行 `sha256sum -c SHA256SUMS.txt`；应同时下载校�
 
 ```text
 README.md                         详细中文说明与预览入口
-docs/preview/                     与发布候选一致的截图、动画和来源证据
+docs/preview/                     第二版网页预览（v2/）及第一版EFI历史证据
 SOURCE_SNAPSHOT.json              分仓时的原路径与 SHA-256
 finish_graphical_boot.py          历史图形菜单收尾脚本
 localize_boot_menu_zh.py           历史中文菜单与图像生成辅助

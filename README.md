@@ -1,60 +1,179 @@
 # 三系统引导与图形菜单工具
 
-这是围绕 Windows、macOS（OpenCore）与 Ubuntu 的三系统准备和引导界面源码合集。内容包括安装介质与签名检查、EFI 候选比较、图形系统选择器、中文状态文案、持久默认项和隔离验证脚本。项目按历史阶段保存，不把不同候选混写成同一个已经实机部署的版本。
+面向 **Windows、macOS（OpenCore）和已安装 Ubuntu** 的 UEFI 图形系统选择器，以及围绕它保存的介质检查、菜单本地化、隔离测试和恢复辅助源码。当前重点交付是 **Ctrl+Enter 持久默认项 · 中文动效 v2-final 候选版**。
 
-## 项目里的五个图形选择器
+它用三个圆形系统卡片显示选择，左右切换带 360 ms smoothstep 起停动画，下方用中文显示当前默认系统和保存结果。**普通 Enter 管本次启动，Ctrl+Enter 管以后的默认项**；两者各自保存，不会把一次临时选择误记为永久默认。
 
-| 阶段目录 | 用途 |
+当前状态：已构建并有原生函数、QEMU/OVMF 和 GRUB 包装层隔离测试记录；该候选**尚未写入真实 U 盘，尚未完成实体机三系统启动验收**。发布包不是完整 USB 镜像，也不包含 Windows/macOS/Ubuntu 安装镜像。
+
+## 界面预览
+
+下面是本发布候选在隔离 QEMU/OVMF 中运行实际 EFI 后取得的 2560 × 1600 截图：选中 macOS，按 Ctrl+Enter 后仍留在菜单，底部显示保存成功。
+
+![三系统中文图形菜单：macOS 已设为默认](docs/preview/saved-default.png)
+
+[打开连续采样动效 WebP](docs/preview/candidate-carousel.webp) · [查看中文状态原图](docs/preview/saved-default-status.png) · [预览来源和验证记录](docs/preview/README.md)
+
+<details>
+<summary>展开查看切换动效（约 9.9 MB）</summary>
+
+![三系统圆形卡片切换连续采样动画](docs/preview/candidate-carousel.webp)
+
+</details>
+
+截图和 WebP 逐字节取自 `TriBoot-CtrlEnter-20261208-v2-final.zip`，没有重新绘制界面，也没有把较早英文版 GIF 混入中文候选。动画是实际 EFI 画面的采样，QMP 可能漏采 GOP 帧；它不证明完整帧覆盖、物理刷新率或真实系统加载成功。
+
+## 项目能做什么
+
+| 能力 | 具体行为 | 生效条件 |
+| --- | --- | --- |
+| 三系统选择 | 主页面轮转 Windows、macOS、Ubuntu，中心卡片高亮 | 已有 UEFI/GRUB 和对应系统加载链 |
+| 单次选择 | Enter 写入 `triboot_choice`，返回 GRUB 进行分发 | 既有环境块可写、GRUB 配置匹配 |
+| 持久默认 | Ctrl+Enter 写入 `triboot_default`，提示成功后停留菜单 | 固件支持 Simple Text Input Ex，写后读回成功 |
+| 无人操作启动 | 首次焦点及 15 秒倒计时使用已保存默认项，无有效项时回退 Windows | 没有键盘操作取消倒计时 |
+| 工具页 | 提供安装器、安全图形安装器、FirPE 等既有入口 | 相应工具和配置已存在于目标介质 |
+| 中文状态 | 显示默认系统、已保存、保存失败、组合键不可用等状态 | 配套的字模/资源与 EFI 一致 |
+| 故障处理研究 | 保存原生函数故障用例、环境块异常和 GRUB 包装层检查 | 在独立文件镜像中运行测试 |
+
+选择器本身负责界面和环境值，**真正的系统加载由后续 GRUB/OpenCore/Windows Boot Manager 等链路完成**。测试使用系统分发标记替代真实 OS 加载，因此不能据菜单可见就判断三套系统都能启动。
+
+## 键盘怎么用
+
+| 按键 | 主页面效果 |
 | --- | --- |
-| `usb-motion-ui-20261207` | 早期动画选择器和输入/分发检查 |
-| `usb-liquid-ui-20261207` | 液态动画方案与本地验证工具 |
-| `usb-ring-ui-20261207` | Ring 图形菜单与相关检查 |
-| `usb-ring-orbit-preview-20261208` | 轨道效果独立预览候选 |
-| `usb-ring-ui-20261208-default-candidate` | Ctrl+Enter 持久默认项与中文状态候选 |
+| 左 / 右 | 切换系统卡片；任意有效按键会取消无人操作倒计时 |
+| Enter | 只启动本次选中系统，保留已保存的默认系统 |
+| 左或右 Ctrl + Enter | 保存当前系统为以后默认项；成功后留在菜单 |
+| 下 / Tab | 将焦点移到齿轮等工具入口；具体焦点行为见生产 C 源码 |
+| 上 / Tab | 从工具入口返回系统焦点 |
+| Esc | 从工具页返回主页面；在主页面退出选择器回到 GRUB 文字菜单 |
 
-上述目录都位于 `triple-boot-prep-20261206/postinstall-2033/`。各自的 `src/`、本地头文件、`tests/` 和构建辅助代码按原路径保存，便于阅读版本差异。
+工具页的安装器、安全图形安装器、FirPE 和齿轮不能设为持久默认项。返回主页面时重新选中保存的默认系统。固件没有 Simple Text Input Ex 时会提示“当前固件不支持组合键”，普通导航和 Enter 仍可用。
 
-## Ctrl+Enter 候选的交互
+例如：原默认 Windows → 左右键选 macOS → Ctrl+Enter → 出现“已设为默认 · macOS”，仍停留菜单 → 再临时选 Windows 按 Enter，本次启动 Windows，下次进入菜单仍默认 macOS。保存失败时只按界面提示处理，不能把按下组合键等同于已写入。
 
-左右键选择 Windows、macOS 或已安装 Ubuntu。普通 Enter 只决定本次启动；Ctrl+Enter 尝试保存以后默认系统，保存后留在菜单。主菜单焦点和无人操作倒计时读取持久默认项。工具页入口不允许设为默认；固件若不支持 Simple Text Input Ex，状态栏会提示组合键不可用。
+## 下载哪一份
 
-持久值写入同一映像设备上已有的 `choice.env`，保持原环境块大小并保留其他有效记录。这个实现是否能在目标固件与真实 U 盘工作，仍需分别验收。
+[打开本项目 Releases 发布区](https://github.com/weiliang12331/triple-boot-picker-tools/releases/tag/v2026.12.08)。附件名称与用途如下：
 
-## 主要目录
-
-| 路径 | 内容 |
+| 附件 | 内容与用途 |
 | --- | --- |
-| `triple-boot-prep-20261206/agent-efi/` | EFI、设备配置与来源交叉检查 |
-| `triple-boot-prep-20261206/agent-ubuntu/` | Ubuntu 引导、介质和签名核查 |
-| `triple-boot-prep-20261206/continuation-1850/` | 后续材料检查、打包及辅助脚本 |
-| `triple-boot-prep-20261206/postinstall-2033/` | 图形选择器、恢复和隔离测试源码 |
-| `finish_graphical_boot.py` | 图形菜单收尾脚本 |
-| `localize_boot_menu_zh.py` | 中文菜单与图像资源生成辅助 |
+| `TriBoot-CtrlEnter-20261208-v2-final.zip` | 已核对的原始候选交付包：包含候选 stage、源码、报告与实际预览，保留原哈希 |
+| `triple-boot-picker-tools-v2026.12.08-final.zip` | 多阶段完整源码合集，新增本中文说明与首页预览；适合阅读历史、审查和继续开发 |
+| `Project-Guide.zh-CN.md` | 可单独下载的本项目中文使用说明 |
+| `TriBoot-Preview.png` | 原尺寸中文静态预览，可单独下载 |
+| `TriBoot-Motion.webp` | 本中文候选的无损连续采样动画，可单独下载 |
+| `SHA256SUMS.txt` | 以上附件的 SHA-256 清单 |
 
-保留原相对路径，是为了避免拆分时悄悄改变脚本所期待的文件结构。部分历史脚本仍带原机器的绝对路径或设备标识，运行前需要阅读并替换，不能直接在另一台电脑执行。
+GitHub 自动生成的 “Source code” 是标签处的源码快照，不能代替上面人工整理的候选 ZIP。发布页补充说明和预览不改变原 v2-final 的程序；新文档和预览也包含在完整源码 ZIP 内。
 
-## 构建与依赖
+下载后可在 PowerShell 核对单个附件：
 
-EFI C 候选的原构建使用 Zig 0.14.1，目标为 x86_64 UEFI。部分资源脚本使用 Python 与 Pillow；隔离固件验证需要独立 QEMU/OVMF 环境。仓库不包含工具安装器、操作系统镜像、包缓存和大体积生成资源。需要按对应构建脚本重新准备工具、字体和资源输入。
+```powershell
+Get-FileHash '.\TriBoot-CtrlEnter-20261208-v2-final.zip' -Algorithm SHA256
+```
 
-这里保存的是开发源码快照，不是开箱即用的 USB 磁盘镜像。请先阅读相应候选目录的说明和构建入口，不要把某一候选 `Picker.efi` 当作完整可启动介质。
+原候选 ZIP 的 SHA-256：
 
-## 验证与当前状态
+```text
+39645e6b52e7c5e2e2d0dc80eb326e722dfbb3391538c1e9bdd9fee3124e2b51
+```
 
-历史项目包含原生函数 fixture、隔离 QEMU/EFI/GRUB 测试和候选复核，但本次分仓没有重新运行系统启动或硬件测试。源说明里的“已写入”与“未部署候选”对应不同目录和时间，不能相互替代。Ctrl+Enter 候选的原说明明确尚未写入真实 U 盘，不能据其他版本的历史记录认定它已部署。
+Linux 在下载目录执行 `sha256sum -c SHA256SUMS.txt`；应同时下载校验表所列全部附件，或者只对自己下载的附件比对对应行。检查通过只说明文件完整，不会安装系统或更改启动项。
 
-## 数据和操作边界
+## 仓库结构与阅读顺序
 
-系统迁移备份、测试盘镜像、固件变量文件、账号和个人交易资料未纳入仓库。部分维护脚本具有磁盘或引导写入能力，应先审查其目标设备、备份与恢复逻辑；本次仓库整理没有运行这些脚本或改动真实启动配置。
+```text
+README.md                         详细中文说明与预览入口
+docs/preview/                     与发布候选一致的截图、动画和来源证据
+SOURCE_SNAPSHOT.json              分仓时的原路径与 SHA-256
+finish_graphical_boot.py          历史图形菜单收尾脚本
+localize_boot_menu_zh.py           历史中文菜单与图像生成辅助
+triple-boot-prep-20261206/
+  agent-efi/                      EFI、硬件配置与来源交叉检查
+  agent-ubuntu/                   Ubuntu 引导、介质、签名核查
+  continuation-1850/              继续核查和辅助软件准备源码
+  postinstall-2033/               多阶段选择器、恢复与隔离测试
+```
+
+推荐从候选目录的[说明](triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/README.md)开始，再读 [src/picker.c](triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/picker.c)、[环境块实现](triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/src/choice_env.h)、[构建入口](triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/build.py)和 [QEMU 测试说明](triple-boot-prep-20261206/postinstall-2033/usb-ring-ui-20261208-default-candidate/tests/README.md)。
+
+各阶段均在 `triple-boot-prep-20261206/postinstall-2033/`，用途不同：
+
+| 阶段目录 | 用途与关系 |
+| --- | --- |
+| `usb-motion-ui-20261207` | 早期动画选择器、工具链路径和输入/分发检查来源 |
+| `usb-liquid-ui-20261207` | 液态视觉方案及本地验证工具 |
+| `usb-ring-ui-20261207` | 原 Ring 方案；有自己的历史 USB 写入记录 |
+| `usb-ring-orbit-preview-20261208` | 轨道效果独立候选，不能替代本发布候选 |
+| `usb-ring-ui-20261208-default-candidate` | 本次重点：中文状态、360 ms 动效、Ctrl+Enter 持久默认 |
+
+保留层级是为了追踪历史相对路径。历史目录的“已写入”只描述当时版本，不能转用到本页展示的未部署候选上。
+
+## 默认项保存在哪里
+
+程序只打开 **同一 EFI 映像设备上已经存在**的 `EFI/TribootRing/choice.env`，不搜索其他磁盘、不创建文件、不调整文件大小。该文件是固定 **1024 字节 GRUB 环境块**，不能用普通文本编辑器随意另存。
+
+- `triboot_default=windows|macos|ubuntu`：以后默认系统。
+- `triboot_choice`：本次分发值。GRUB 使用前后重置，防止复用上次选择。
+- 更新保留其他有效环境记录；写入、Flush、关闭后重新读取比较，确认一致才报告保存成功。
+- 兼容旧式只有 `triboot_choice` 的合法环境块；畸形、错误尺寸或只读文件会被相应用例检查。
+
+本机制不把默认项写入主板 NVRAM；其持久性来自目标介质中的环境块。因此换 U 盘、换文件、恢复旧备份都会影响默认值。`choice.env`、EFI 程序与 GRUB 包装配置需要作为一组审查。
+
+## 阅读源码、重建和隔离测试
+
+开发依赖包括 **Windows、Python 3、Zig 0.14.1（x86_64 UEFI）**；图像资源脚本还需要 Pillow、字体和原资源输入。QEMU 验证需要匹配的 QEMU/OVMF 和受审查的 FAT 镜像辅助代码。源码合集不包含这些工具安装器、完整依赖缓存或系统镜像；历史源码快照保留少量生成的 Zig 缓存源码文件。
+
+构建入口使用 `-target x86_64-uefi -std=c11 -O2 -Wall -Wextra -Werror`，输出无 CRT、无外部导入的 EFI 应用，并检查 PE 架构和子系统。输出是候选 `build/Picker.efi`、stage 以及构建报告，不是整盘镜像。
+
+**`build.py` 和部分原生/历史辅助脚本绑定原工作区绝对路径**；`tests/candidate_qemu.py` 则从自身位置按相对目录查找 stage、QEMU/OVMF 和 FAT 辅助模块。克隆后直接执行 `python build.py` 会因根目录检查失败退出；需要先审查 `EXPECTED_ROOT`、`TOOLCHAIN` 及所用测试的路径和依赖，准备缺失输入后在隔离开发副本中适配。不能只改一个盘符就推断所有运行条件已满足。`apply-picker-default.py` 等属于一次性历史源码变换，也不是安装器，不应在成品源码上反复运行。
+
+在路径和依赖已由开发者核对的隔离副本中，测试入口示例如下（在候选目录执行）：
+
+```powershell
+python -B .\tests\candidate_qemu.py --case ctrl-enter --choice macos --ctrl right
+python -B .\tests\candidate_qemu.py --case plain-enter --choice macos
+python -B .\tests\candidate_qemu.py --case reboot-timeout --choice macos
+python -B .\tests\candidate_qemu.py --case malformed
+python -B .\tests\candidate_qemu.py --case readonly
+```
+
+测试为每个 guest 创建可丢弃的 FAT32 文件镜像和独立 OVMF 变量文件，并写入报告、环境块读回和截图。不要把真实磁盘、USB、主机 ESP 或网络设备接入此测试来“复现”隔离用例。完整测试参数及依赖见候选测试说明；失败用例保留证据，先看报告中的版本和断言再判断。
+
+## 已有验证覆盖到哪一层
+
+下表是与中文 v2-final 对应的历史证据摘要；此次文档更新只做来源、内容和哈希核对，没有重新启动虚拟机或实体机。
+
+| 层级 | 历史结果 | 能说明什么 |
+| --- | --- | --- |
+| 生产 C 原生函数 | 49 项行为与故障用例通过 | 环境块解析、输入、写入失败与状态处理等函数行为 |
+| 动画原生专项 | 22 项、2,381,384 次检查 | 细步单调、反向、周期环绕、末帧脏区、中文字模等逻辑 |
+| 直接 EFI 隔离运行 | 13/13 用例通过 | QEMU 中组合键保存、普通 Enter、重启默认、工具拒绝、异常输入等 |
+| 实际 GRUB 包装层 | 3/3 用例通过 | 环境值传递、一次启动与持久默认分离、超时路径；OS 分发仍为替身 |
+| 动效采样 | 296 次捕获、约 4.123 秒 | 有真实连续像素状态，不能据此推导物理显示 FPS |
+| 实机 USB / 三系统启动 | 未完成 | 不宣称实体机加载、键盘兼容、磁盘识别和系统稳定性通过 |
+
+[预览来源证据](docs/preview/evidence.json)保留旧版本失败尝试的索引；这些历史失败和最终通过报告分开记录，不能跨二进制版本合并统计。
+
+## 常见问题与后续验收
+
+| 现象 | 应先检查什么 |
+| --- | --- |
+| 只有源码，没有可直接启动的镜像 | 下载原候选 ZIP；stage 仍依赖既有 GRUB、主题和各系统加载器，不是完整介质 |
+| 按 Ctrl+Enter 没有保存 | 确认焦点是主页面系统、固件有 Input Ex、环境块存在且可写，并看中文状态 |
+| 普通 Enter 后默认项没变 | 这是预期行为；Enter 只决定本次启动 |
+| 下次仍回到 Windows | 查看默认项是否保存、环境块是否被恢复或损坏、GRUB 与 EFI 是否为配套版本 |
+| 动效与录制帧率不一致 | 固件 GOP、分辨率和采样都会影响观察；预览没有测量真实硬件帧率 |
+| 构建提示路径不允许 | 原脚本锁定原 Windows 目录，先做开发路径适配和依赖审查 |
+| 图形菜单能显示但系统进不去 | 分别检查 GRUB 分发、Windows Boot Manager、OpenCore 或 Ubuntu 加载链；界面成功不等于系统成功 |
+
+实体机下一步应在可恢复的外置测试介质上逐项验收：图形显示、左右 Ctrl、保存读回、重启默认、普通 Enter、Esc 回退和每套系统的真实加载。此前先备份原有 EFI/GRUB/环境块，并保留原固件启动入口；本仓库文档不提供直接覆盖内置 ESP 的一键步骤。
 
 ## 保存范围与版本追踪
 
-本仓库从本人私有汇总仓库的已核对提交 `0d6fbbcd7dd97fd75306e52fe96c92b1d28b3e6f` 拆分，保持私有；没有把当前工作区里后续变化的文件悄悄混入。每个文件的原路径和 SHA-256 见 `SOURCE_SNAPSHOT.json`。源码不包含账号令牌、真实会话档案、个人账单、系统镜像或依赖缓存。只有明确属于项目的必要资源随源码保存。
+本仓库由私有汇总仓库已核对的提交 `0d6fbbcd7dd97fd75306e52fe96c92b1d28b3e6f` 拆分。[SOURCE_SNAPSHOT.json](SOURCE_SNAPSHOT.json)描述分仓时的原路径与哈希；后来新增的中文文档和预览由独立 Git 提交及预览来源记录追踪，不把它们冒充为原快照文件。
 
-GitHub 仓库名采用便于命令行使用的英文标识，首页标题和仓库简介使用中文。访问私有仓库需要在浏览器登录 `weiliang12331`；其他账户可能看到 404。
+账号、真实会话、系统镜像、固件变量文件、测试盘镜像、个人资料和完整依赖缓存不在本仓库；历史快照保留少量生成的 Zig 缓存源码文件。部分历史脚本能写引导或磁盘，且包含原设备标识；运行前必须读清目标与恢复逻辑。本次文档与预览整理没有执行这些维护脚本，也没有修改真实启动配置。
 
-## 最终成品与下载
-
-[打开本项目 Releases 发布区](https://github.com/weiliang12331/triple-boot-picker-tools/releases/tag/v2026.12.08)。每个附件提供 SHA-256 校验值和中文发布说明。
-
-发布现有 v2-final 候选成品和完整源码合集；未部署到真实 U 盘、未通过实体机启动验收。
+仓库和发布区保持 Private，需在浏览器登录 `weiliang12331` 访问；其他登录状态可能看到 404。

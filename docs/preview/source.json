@@ -1,0 +1,33 @@
+{
+  "source_archive": "TriBoot-CtrlEnter-20261208-v2-final.zip",
+  "source_archive_sha256": "39645e6b52e7c5e2e2d0dc80eb326e722dfbb3391538c1e9bdd9fee3124e2b51",
+  "release": "https://github.com/weiliang12331/triple-boot-picker-tools/releases/tag/v2026.12.08",
+  "candidate_binary_sha256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+  "capture": "Actual EFI running in isolated QEMU/OVMF; no physical USB/OS boot validation.",
+  "files": [
+    {
+      "path": "saved-default.png",
+      "bytes": 331061,
+      "sha256": "6ba68e6f2ddec29e542be05a8935b7123415f8f3195461d539069dee4d1085d3",
+      "archive_member": "preview/saved-default.png"
+    },
+    {
+      "path": "saved-default-status.png",
+      "bytes": 12774,
+      "sha256": "b87fd425e4c701d3ec9faa38e6d4210581b504b0a5fa5bb775db369a0d5b86fc",
+      "archive_member": "preview/saved-default-status.png"
+    },
+    {
+      "path": "candidate-carousel.webp",
+      "bytes": 9881444,
+      "sha256": "43bf50ef35474ec3c83ba46285964f41721c2c9fb2e88cae38e8149b91db5c65",
+      "archive_member": "preview/candidate-carousel.webp"
+    },
+    {
+      "path": "evidence.json",
+      "bytes": 17162,
+      "sha256": "0ac77702653776673df9d9a1401f1aaaffc850df79a2d39b328e3d52f087eaed",
+      "archive_member": "preview/evidence.json"
+    }
+  ]
+}

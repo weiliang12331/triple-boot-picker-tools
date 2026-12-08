@@ -1,0 +1,338 @@
+{
+  "finalizedAt": "2026-12-08T13:01:41.223682+08:00",
+  "finalized": true,
+  "binarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+  "buildReportSHA256": "3f0cda545c04411b6131963395043c5ff64336ce0adb931ad8ab2b3cc91cc5bc",
+  "motionReport": "test-results/cc-6f74e20038/report.json",
+  "motionReportSHA256": "735dbe85fde7713b8e77d98b0b92b6a34b65e19df0f87af1ec0bde48b831f65f",
+  "directSuite": "test-results/20261208-122640-revision-suite/report.json",
+  "directCasesPassed": 13,
+  "grubSummary": "integration-tests/revision/summary.json",
+  "grubCasesPassed": 3,
+  "nativeCasesPassed": 49,
+  "motionNativeCasesPassed": 22,
+  "motionNativeChecks": 2381384,
+  "framesCaptured": 296,
+  "distinctPixelStates": 179,
+  "consecutivePixelSegments": 191,
+  "sampledDurationMs": 4123.1963,
+  "losslessWebp": true,
+  "fullPixelFrameCoverage": false,
+  "serialRenderFrames": 212,
+  "serialRenderDropped": 0,
+  "rapidKeyGapsMs": [
+    90.302,
+    90.194
+  ],
+  "savedDefaultReadback": {
+    "bytes": 1024,
+    "sha256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+    "header": true,
+    "choice": "none",
+    "default": "macos",
+    "trailingPadding": true,
+    "strictShape": true
+  },
+  "savedScreenshotSHA256": "6ba68e6f2ddec29e542be05a8935b7123415f8f3195461d539069dee4d1085d3",
+  "statusCropSHA256": "b87fd425e4c701d3ec9faa38e6d4210581b504b0a5fa5bb775db369a0d5b86fc",
+  "animationSHA256": "43bf50ef35474ec3c83ba46285964f41721c2c9fb2e88cae38e8149b91db5c65",
+  "previewFiles": {
+    "ring-default-preview.html": "65e93f548bc75022ed8c234bf824e6653969d3464cab732a24428163e8de4637",
+    "candidate-carousel.webp": "43bf50ef35474ec3c83ba46285964f41721c2c9fb2e88cae38e8149b91db5c65",
+    "saved-default.png": "6ba68e6f2ddec29e542be05a8935b7123415f8f3195461d539069dee4d1085d3",
+    "saved-default-status.png": "b87fd425e4c701d3ec9faa38e6d4210581b504b0a5fa5bb775db369a0d5b86fc"
+  },
+  "previewInventoryExcludesEvidenceAndHistoricalAssets": true,
+  "actualReports": [
+    {
+      "path": "test-results/20261208-104432-ctrl-enter-macos-left-3aeec2ec/report.json",
+      "status": "CANDIDATE_QEMU_CASE_FAILED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "9d02083915657395ef3cffa323a3c0ad1ff8dda7b8319df413b6f4a14d9d9d24"
+    },
+    {
+      "path": "test-results/20261208-104758-ctrl-enter-macos-left-c2e92333/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "099bfb0c0535ceef3a7122cc5f22a7b0a1931f07010b3b02b52b8bb728ed3fef"
+    },
+    {
+      "path": "test-results/20261208-105439-ctrl-enter-windows-left-41f7d9f2/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "9d398f03f93414fcad245160b797abb44a38184062772fbe00324295d6402bca"
+    },
+    {
+      "path": "test-results/20261208-105445-ctrl-enter-windows-right-c330feb7/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "d269365a93c6cdfee285799bfb7d1cfd47841ec8a86c91f815809f0bac5d9958"
+    },
+    {
+      "path": "test-results/20261208-105450-ctrl-enter-macos-left-94550bae/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "ed851d5ec7adf42ceed66fdc127147b0b602b2366f0abcc3c8426ba456ef8e97"
+    },
+    {
+      "path": "test-results/20261208-105456-ctrl-enter-macos-right-ea24577f/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "7e3729bd0e64259907d6d61d52a24710f3e3f006b319b2f8342e8484f957aa12"
+    },
+    {
+      "path": "test-results/20261208-105502-ctrl-enter-ubuntu-left-86346d96/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "13bda59cd60def47cd17c6a42a41fec29656e18f253241b5d3122d113a600216"
+    },
+    {
+      "path": "test-results/20261208-105508-ctrl-enter-ubuntu-right-bc6badb3/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "7a93ed5d60e2e5c9e1810f9523732c2000514451ee058d951fb0ae4f354a965b"
+    },
+    {
+      "path": "test-results/20261208-105514-plain-enter-macos-left-17762145/report.json",
+      "status": "CANDIDATE_PLAIN_ENTER_PRESERVED_DEFAULT_PASSED",
+      "case": "plain-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "039dc2f3406ff7c6e3cfacc43d943a7ea741251c826c045814a0bc0a84f768cc"
+    },
+    {
+      "path": "test-results/20261208-105519-reboot-timeout-macos-right-4447e3c9/report.json",
+      "status": "CANDIDATE_REBOOT_DEFAULT_TIMEOUT_PASSED",
+      "case": "reboot-timeout",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "a89f0d05557b2336fe8713c1530e3d6ff5a537b002b90a044dbedcc036c5f528"
+    },
+    {
+      "path": "test-results/20261208-105543-tools-ctrl-enter-macos-left-df87acd8/report.json",
+      "status": "CANDIDATE_TOOLS_CTRL_ENTER_REJECTED_PASSED",
+      "case": "tools-ctrl-enter",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "6d3cf6c087a3b26e85f706bebaac313dde5fcacbdfc228765597a1c1f1650c2a"
+    },
+    {
+      "path": "test-results/20261208-105550-fallback-windows-left-5d406184/report.json",
+      "status": "CANDIDATE_DEFAULT_FALLBACK_WINDOWS_PASSED",
+      "case": "fallback",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "cb36db6095d6e0979952d442a8d42b2a214d6e317d1a36819a1e0e141abf2af2"
+    },
+    {
+      "path": "test-results/20261208-105554-fallback-windows-left-928cc97b/report.json",
+      "status": "CANDIDATE_DEFAULT_FALLBACK_WINDOWS_PASSED",
+      "case": "fallback",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "407f5c73c1f6f7260936d5ca69ee1f0072596822eb4f3df1980f62f7c969adf4"
+    },
+    {
+      "path": "test-results/20261208-105559-malformed-macos-left-a1ba4f25/report.json",
+      "status": "CANDIDATE_INVALID_INPUT_REJECTED_PASSED",
+      "case": "malformed",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "660791af4eef38e34465b9e75d6e87543bc18d0bae53b2d87196aad5f03bd862"
+    },
+    {
+      "path": "test-results/20261208-105603-readonly-macos-left-e8730e6a/report.json",
+      "status": "CANDIDATE_INVALID_INPUT_REJECTED_PASSED",
+      "case": "readonly",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "7bc7719d7fbde8c378cc635fcd78a86fa191ae7eaf058215e300eeeaf9ddd100"
+    },
+    {
+      "path": "test-results/20261208-105608-motion-gif-macos-left-ebac0d5c/report.json",
+      "status": "CANDIDATE_QEMU_CAROUSEL_GIF_CAPTURED_NOT_PHYSICAL",
+      "case": "motion-gif",
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "917cb64f4f68c1186ba09fc38ebc4dc05f3c4c228e76bd05f324ecbb5e123077"
+    },
+    {
+      "path": "test-results/20261208-105701-suite-all-17fcfcc1/report.json",
+      "status": "CANDIDATE_DIRECT_QEMU_SUITE_PASSED",
+      "case": null,
+      "candidateBinarySHA256": "f4c71cc7fe6568e5b257e5f7a3c9ffb5d38771f1791cf1a120aac7ae1de72a45",
+      "sha256": "79d9cc7544a077b03e456b27380033b47f85731e58af0436051784c59150bfad"
+    },
+    {
+      "path": "test-results/20261208-122455-ctrl-enter-windows-left-3ae22ddb/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "54bf5166cc406a141c8a924e3594e92c334055823fc728fd8055545c1f6a6ad6"
+    },
+    {
+      "path": "test-results/20261208-122501-ctrl-enter-windows-right-83d74863/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "fbab7a9e6ae0cc458f48e4bf7d9b6b7ab82b172710e464c9349ffef51f6df2e3"
+    },
+    {
+      "path": "test-results/20261208-122508-ctrl-enter-macos-left-0e129ede/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "091836c96a906eaac1af1802f44add45bb4e793d78adb46651b4e8ff75781ecd"
+    },
+    {
+      "path": "test-results/20261208-122516-ctrl-enter-macos-right-52d8e9cb/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "290e18f615d2ff1f0a0288dc237b959b176af1c913c8da4dd992d3ec4488614b"
+    },
+    {
+      "path": "test-results/20261208-122523-ctrl-enter-ubuntu-left-0ece763f/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "ffc334c3e5b67599df44c1d39ee79d47b3d390205fa630d4f89a0b546d637f0c"
+    },
+    {
+      "path": "test-results/20261208-122531-ctrl-enter-ubuntu-right-a7aab177/report.json",
+      "status": "CANDIDATE_CTRL_ENTER_CASE_PASSED",
+      "case": "ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "372ef6cf6921c1e013dd328ea919582df1c8d1d43f4e4e4b09826f4a3351af62"
+    },
+    {
+      "path": "test-results/20261208-122538-plain-enter-macos-left-2db76c58/report.json",
+      "status": "CANDIDATE_PLAIN_ENTER_PRESERVED_DEFAULT_PASSED",
+      "case": "plain-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "7117b6fd8d9dd9763d6a40e6f6a49ef224386fa97c2fd46280ad8cba8939d18b"
+    },
+    {
+      "path": "test-results/20261208-122544-reboot-timeout-macos-right-71532a54/report.json",
+      "status": "CANDIDATE_REBOOT_DEFAULT_TIMEOUT_PASSED",
+      "case": "reboot-timeout",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "6f254f03f83d51a7c66de55b55fbbd05d97887f6ad3287f186c93a594c7de620"
+    },
+    {
+      "path": "test-results/20261208-122609-tools-ctrl-enter-macos-left-d103712f/report.json",
+      "status": "CANDIDATE_TOOLS_CTRL_ENTER_REJECTED_PASSED",
+      "case": "tools-ctrl-enter",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "1ad33cc2cc8f987044945f22405b13c43d459a767a0c24b31f340298cce1c3b8"
+    },
+    {
+      "path": "test-results/20261208-122617-fallback-windows-left-70205cc8/report.json",
+      "status": "CANDIDATE_DEFAULT_FALLBACK_WINDOWS_PASSED",
+      "case": "fallback",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "2236d7d43b671786b049d1b22a238b129f01dcfdea3eb8ee7ca3a0144b7966bb"
+    },
+    {
+      "path": "test-results/20261208-122623-fallback-windows-left-83fdc0f2/report.json",
+      "status": "CANDIDATE_DEFAULT_FALLBACK_WINDOWS_PASSED",
+      "case": "fallback",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "763280e08ebe7cd304b285448190e6671c57829c0bcef47d66bbea0232420ed0"
+    },
+    {
+      "path": "test-results/20261208-122629-malformed-macos-left-7b1824e0/report.json",
+      "status": "CANDIDATE_INVALID_INPUT_REJECTED_PASSED",
+      "case": "malformed",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "dc746b4d91fa7f9e44a81939324ef5d2e936219783f41797fefc0963e70d0e6f"
+    },
+    {
+      "path": "test-results/20261208-122634-readonly-macos-left-ab618ec4/report.json",
+      "status": "CANDIDATE_INVALID_INPUT_REJECTED_PASSED",
+      "case": "readonly",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "43eed30bbbdddf8969fbe175ce99623cc27fb6f0891fe7b95bdb614d6c325d89"
+    },
+    {
+      "path": "test-results/20261208-122640-revision-suite/report.json",
+      "status": "PASSED",
+      "case": null,
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "34770837833ed527f11733f22a0113d673dc1a65125caebea15e336d0645529c"
+    },
+    {
+      "path": "test-results/cc-6f74e20038/report.json",
+      "status": "CANDIDATE_QEMU_CONTINUOUS_CAPTURE_NOT_PHYSICAL",
+      "case": "motion-continuous",
+      "candidateBinarySHA256": "b7bcb334fdb5edba2d78c9f9b51243d4b773ac7251f06ec6b6f66ce6c23c7381",
+      "sha256": "735dbe85fde7713b8e77d98b0b92b6a34b65e19df0f87af1ec0bde48b831f65f"
+    },
+    {
+      "path": "integration-tests/revision/runs/20261208-124551-grub-ce-d9d65839/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "ctrl-enter-then-escape",
+      "candidateBinarySHA256": null,
+      "sha256": "6358e5a4b89c5fed83e0882bdcf0e6432d9c15ffca7accc0df4b9493a3d42f3a"
+    },
+    {
+      "path": "integration-tests/revision/runs/20261208-124601-grub-enter-ac5af2f7/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "enter-windows-keeps-macos-default",
+      "candidateBinarySHA256": null,
+      "sha256": "01a49a625e7b02698ff47771f860f755bd8648a85f11ed1e50b73a23d7181c5d"
+    },
+    {
+      "path": "integration-tests/revision/runs/20261208-124609-grub-timeout-bb4f3fe6/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "timeout-boots-macos",
+      "candidateBinarySHA256": null,
+      "sha256": "ac1373581b3d0897a1272bc09fa770395fb8004870e049ecda72646996a82e0d"
+    },
+    {
+      "path": "integration-tests/runs/20261208-110559-grub-ctrl-enter-then-escape-37cbcd5a/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "ctrl-enter-then-escape",
+      "candidateBinarySHA256": null,
+      "sha256": "5682f592c40849ce106dcec02f01fbcb940e827e502b541384076b82990dc1a7"
+    },
+    {
+      "path": "integration-tests/runs/20261208-110608-grub-enter-windows-keeps-macos-default-3c104c00/report.json",
+      "status": "FAILED",
+      "case": "enter-windows-keeps-macos-default",
+      "candidateBinarySHA256": null,
+      "sha256": "9b47ad999ab0d77861cb70c6c795c7ae317c3743b2dec54edf25c13f0a4ddeb8"
+    },
+    {
+      "path": "integration-tests/runs/20261208-110612-grub-timeout-boots-macos-b52d2e15/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "timeout-boots-macos",
+      "candidateBinarySHA256": null,
+      "sha256": "42b7041b5d1a4f245f58dda7c699d25c34144076787296a7cd456b3fcdf84c8a"
+    },
+    {
+      "path": "integration-tests/runs/20261208-111041-grub-enter-2c3d4b72/report.json",
+      "status": "PASSED_ISOLATED_ACTUAL_GRUB_WRAPPER",
+      "case": "enter-windows-keeps-macos-default",
+      "candidateBinarySHA256": null,
+      "sha256": "d4816e0ca45f224b7ac14222aa6a71070e53569b2644ea9ea5febe7fc3bdc12a"
+    }
+  ],
+  "summary": {
+    "EFI": "13/13 actual isolated direct-EFI cases passed; OS dispatch stubbed.",
+    "GRUB": "3/3 actual isolated GRUB-wrapper cases passed; OS dispatch stubbed."
+  },
+  "retimedForIllustration": false,
+  "physicalHardwareFPSMeasured": false,
+  "physicalUSBSystemBootTested": false,
+  "wholeAcceptancePassed": false,
+  "USBWritten": false,
+  "hostRebooted": false,
+  "internalDiskModified": false,
+  "NVRAMModified": false,
+  "notes": [
+    "QMP screenshots can miss GOP presents; frame coverage is not complete.",
+    "Raw PPMs and detailed logs remain in the candidate workspace test-results/cc-6f74e20038 directory.",
+    "The delivered ZIP contains the WebP, native-size save screenshot, status crop, and reports; it omits the large raw PPM set."
+  ]
+}

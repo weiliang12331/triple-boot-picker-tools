@@ -1,0 +1,338 @@
+--- usb-snap-smooth-20261208/src/picker.c
++++ usb-snap-menu-20261209/src/picker.c
+@@ -7,6 +7,7 @@
+ #include "snap.h"
+ #include "choice_env.h"
+ #include "ui_zh.h"
++#include "ui_text.h"
+ 
+ #ifndef TRIBOOT_TIMEOUT_SECONDS
+ #define TRIBOOT_TIMEOUT_SECONDS 15
+@@ -21,11 +22,13 @@
+ #define FP TBUI_FP_ONE
+ #define BY_PROTOCOL 2U
+ #define CAROUSEL_SPACING 240
+-#define CAROUSEL_PERIOD (3 * CAROUSEL_SPACING)
++#define CAROUSEL_PERIOD (5 * CAROUSEL_SPACING) /* main-page period; tools page is dynamic */
+ #define SIDE_OPACITY 80U
+ #define CENTER_OPACITY 255U
+ #define EDGE_FADE 120
+-#define TILE_COUNT 3U
++#define MAIN_TILE_COUNT 5U
++#define TOOLS_TILE_COUNT 3U
++#define MAX_TILE_COUNT MAIN_TILE_COUNT
+ #define TINT_LEVELS 32U
+ #define SNAP_SHAPES 49U
+ 
+@@ -59,9 +62,9 @@
+     UINTN AssetLength;
+     ASSET Assets[17];
+     SURFACE Background, Frame, Saved;
+-    SURFACE CarouselTile[2][TILE_COUNT];
+-    SURFACE Tint[2][TILE_COUNT][TINT_LEVELS];
+-    TILE_ROW *TileRows[2][TILE_COUNT];
++    SURFACE CarouselTile[2][MAX_TILE_COUNT];
++    SURFACE Tint[2][MAX_TILE_COUNT][TINT_LEVELS];
++    TILE_ROW *TileRows[2][MAX_TILE_COUNT];
+     SURFACE Glass, MiniGlass, Tool, Glyphs[12], Status[TBUI_STATUS_COUNT];
+     SURFACE SnapShape[SNAP_SHAPES];
+     TBUI_SNAP Snap;
+@@ -469,7 +472,8 @@
+ }
+ static EFI_STATUS setup_display(APP *a)
+ {
+-    UINT32 widths[5]={1280,1920,1920,2560,0}, heights[5]={800,1080,1200,1600,0};
++    /* Prefer the attached display's validated EDID timing, then the widest supported mode. */
++    UINT32 widths[5]={0,2560,1920,1920,1280}, heights[5]={0,1600,1200,1080,800};
+     UINT32 candidates[5]={~0U,~0U,~0U,~0U,~0U};
+     UINT32 mode,p,w,h;
+     UINTN size;
+@@ -483,7 +487,7 @@
+     if(EFI_ERROR(status)) return status;
+     status=a->Gop->Blt(a->Gop,a->Saved.Pixels,EFI_BLT_VIDEO_TO_BUFFER,0,0,0,0,w,h,(UINTN)w*4);
+     if(EFI_ERROR(status)) return status;
+-    device_hints(a); widths[4]=a->NativeW; heights[4]=a->NativeH;
++    device_hints(a); widths[0]=a->NativeW; heights[0]=a->NativeH;
+     if(!a->Gop->Mode->MaxMode || a->Gop->Mode->MaxMode>1024) return EFI_UNSUPPORTED;
+     for(mode=0;mode<a->Gop->Mode->MaxMode;++mode) {
+         info=EFI_NULL; size=0;
+@@ -520,7 +524,8 @@
+     a->Row=logical_rect(a,183,275,914,226);
+     a->RingRect=logical_rect(a,550,270,180,256);
+     a->SnapBounds=logical_rect(a,508,248,264,224);
+-    a->CounterRect=logical_rect(a,608,710,64,20);
++    /* Large digits remain near 1:2 source-to-output scaling for crisp strokes. */
++    a->CounterRect=logical_rect(a,595,700,90,76);
+     a->ToolRect.W=scaled(a,32); a->ToolRect.H=scaled(a,37);
+     a->ToolRect.X=(INT32)w-scaled(a,60)-a->ToolRect.W/2;
+     a->ToolRect.Y=(INT32)h-scaled(a,60)-a->ToolRect.H/2;
+@@ -737,9 +742,13 @@
+     remain=edge+fade-distance;
+     return remain>0?(UINT32)(remain*255/fade):0;
+ }
+-static INT64 periodic(INT64 value)
+-{
+-    const INT64 period=(INT64)CAROUSEL_PERIOD*FP;
++static UINT32 page_tile_count(const APP *a)
++{ return a->Tools?TOOLS_TILE_COUNT:MAIN_TILE_COUNT; }
++static INT64 page_period(const APP *a)
++{ return (INT64)page_tile_count(a)*CAROUSEL_SPACING*FP; }
++static INT64 periodic(const APP *a,INT64 value)
++{
++    INT64 period=page_period(a);
+     value%=period; if(value<0) value+=period;
+     return value;
+ }
+@@ -801,8 +810,62 @@
+     }
+     return EFI_SUCCESS;
+ }
++static void gear_tile_under(PIXEL *front,PIXEL background)
++{
++    UINT32 inverse=255U-front->Reserved;
++    front->Blue=(UINT8)(front->Blue+div255((UINT32)background.Blue*inverse));
++    front->Green=(UINT8)(front->Green+div255((UINT32)background.Green*inverse));
++    front->Red=(UINT8)(front->Red+div255((UINT32)background.Red*inverse));
++    front->Reserved=(UINT8)(front->Reserved+div255((UINT32)background.Reserved*inverse));
++}
++/* The supplied gear artwork is a small floating glyph, unlike the four
++ * circular system tiles. Build a matching medallion and label in the RAM cache
++ * so the gear reads as the fifth carousel choice rather than a corner widget. */
++static void style_gear_tile(APP *a,SURFACE *tile)
++{
++    static const char label[]="TOOLS";
++    const PIXEL field={50,33,21,235};       /* premultiplied #172436 */
++    const PIXEL edge={120,98,80,190};       /* premultiplied cool slate */
++    const PIXEL ink={208,216,230,255};
++    INT32 shift=scaled(a,18),cx=(INT32)tile->Width/2,cy=scaled(a,94);
++    INT32 radius=scaled(a,64),stroke=maximum(1,scaled(a,2));
++    INT32 text_size=maximum(1,scaled(a,2)),start_x,label_y;
++    INT64 outer2=(INT64)radius*radius,inner=(INT64)maximum(0,radius-stroke),inner2=inner*inner;
++    INT32 x,y;
++    UINT32 i;
++    if(shift>0 && shift<(INT32)tile->Height) {
++        UINTN kept=(UINTN)(tile->Height-shift)*tile->Width*sizeof(PIXEL);
++        UINTN cleared=(UINTN)shift*tile->Width*sizeof(PIXEL);
++        memmove(tile->Pixels,tile->Pixels+(UINTN)shift*tile->Width,kept);
++        memset(tile->Pixels+(UINTN)(tile->Height-shift)*tile->Width,0,cleared);
++    }
++    for(y=maximum(0,cy-radius);y<minimum((INT32)tile->Height,cy+radius+1);++y)
++        for(x=maximum(0,cx-radius);x<minimum((INT32)tile->Width,cx+radius+1);++x) {
++            INT64 dx=x-cx,dy=y-cy,distance=dx*dx+dy*dy;
++            if(distance<=outer2) gear_tile_under(tile->Pixels+(UINTN)y*tile->Width+x,
++                distance>=inner2?edge:field);
++        }
++    start_x=((INT32)tile->Width-(INT32)(5U*6U*(UINT32)text_size))/2;
++    label_y=scaled(a,169);
++    for(i=0;i<5;++i) {
++        UINT32 row,col;
++        for(row=0;row<7;++row) {
++            UINT8 bits=tbui_glyph_row(label[i],row);
++            for(col=0;col<5;++col) if(bits&(1U<<(4U-col))) {
++                INT32 px=start_x+(INT32)(i*6U+col)*(INT32)text_size;
++                INT32 py=label_y+(INT32)row*text_size,bx,by;
++                for(by=0;by<text_size;++by) for(bx=0;bx<text_size;++bx) {
++                    INT32 tx=px+bx,ty=py+by;
++                    if(tx>=0 && ty>=0 && tx<(INT32)tile->Width && ty<(INT32)tile->Height)
++                        tile->Pixels[(UINTN)ty*tile->Width+tx]=ink;
++                }
++            }
++        }
++    }
++}
+ static EFI_STATUS build_caches(APP *a)
+ {
++    static const UINT32 tile_assets[2][MAX_TILE_COUNT]={{10,11,12,16,13},{14,15,16,0,0}};
+     SURFACE wallpaper={0};
+     UINT32 x,y,page,i;
+     EFI_STATUS status;
+@@ -836,21 +899,24 @@
+         if(EFI_ERROR(status)) return status;
+         a->CacheBytes+=(UINTN)w*h*4;
+     }
+-    status=resample(a,&a->MiniGlass,&a->Assets[2],0,0,360,512,(UINT32)a->MiniRect.W,(UINT32)a->MiniRect.H);
+-    if(EFI_ERROR(status)) return status;
+-    status=resample(a,&a->Tool,&a->Assets[13],0,0,384,448,(UINT32)a->ToolRect.W,(UINT32)a->ToolRect.H);
+-    if(EFI_ERROR(status)) return status;
+     for(i=0;i<12;++i) {
+-        status=resample(a,&a->Glyphs[i],&a->Assets[3],i*64,0,64,64,(UINT32)scaled(a,16),(UINT32)scaled(a,16));
++        /* The atlas cell is 64x64 with ink only at x=21..42,y=6..34.
++         * Crop its transparent margin before scaling so the countdown is
++         * about 28 logical pixels tall instead of the old 7px glyph. */
++        INT32 glyph_w=i==10?16:32, glyph_h=i==10?18:36;
++        status=resample(a,&a->Glyphs[i],&a->Assets[3],i*64+16,2,32,36,
++            (UINT32)scaled(a,glyph_w),(UINT32)scaled(a,glyph_h));
+         if(EFI_ERROR(status)) return status;
+     }
+     status=build_status_cache(a); if(EFI_ERROR(status)) return status;
+     a->CircleBand=(RECT){a->Row.X,screen_y(a,426),a->Row.W,0};
+     a->LabelBand=(RECT){a->Row.X,screen_y(a,500),a->Row.W,0};
+-    for(page=0;page<2;++page) for(i=0;i<TILE_COUNT;++i) {
+-        status=resample(a,&a->CarouselTile[page][i],&a->Assets[(page?14:10)+i],0,0,384,448,
++    for(page=0;page<2;++page) for(i=0;i<(page?TOOLS_TILE_COUNT:MAIN_TILE_COUNT);++i) {
++        UINT32 id=tile_assets[page][i];
++        status=resample(a,&a->CarouselTile[page][i],&a->Assets[id],0,0,384,448,
+             (UINT32)scaled(a,192),(UINT32)scaled(a,224));
+         if(EFI_ERROR(status)) return status;
++        if(!page && i==4U) style_gear_tile(a,&a->CarouselTile[page][i]);
+         status=index_tile_rows(a,page,i);
+         if(EFI_ERROR(status)) return status;
+         status=build_tints(a,page,i);
+@@ -952,28 +1018,27 @@
+ }
+ static void draw_region(APP *a,RECT clip)
+ {
+-    INT64 offset=periodic(active_motion(a)->Current);
++    INT64 offset=periodic(a,active_motion(a)->Current);
+     UINT32 i;
+     RECT row=intersection(a->Row,clip);
+     copy_rect(&a->Frame,&a->Background,clip);
+-    if(nonempty(row)) for(i=0;i<TILE_COUNT;++i) {
++    if(nonempty(row)) for(i=0;i<page_tile_count(a);++i) {
+         INT32 copy;
+         for(copy=-1;copy<=2;++copy) {
+-            INT64 dx=((INT64)i*CAROUSEL_SPACING+(INT64)copy*CAROUSEL_PERIOD)*FP-offset;
++            INT64 dx=((INT64)i*CAROUSEL_SPACING+(INT64)copy*(INT32)page_tile_count(a)*CAROUSEL_SPACING)*FP-offset;
+             UINT32 level=tint_level(dx),opacity=edge_opacity(dx);
+             if(opacity) composite_tile(a,a->Tools?1:0,i,level,
+                 carousel_center(a,dx)-scaled(a,96),screen_y(a,276),opacity,row);
+         }
+     }
+     draw_snap(a,clip);
+-    composite(&a->Frame,&a->MiniGlass,a->MiniRect.X,a->MiniRect.Y,(UINT32)(a->ToolWeight.Current*255/FP),clip);
+-    composite(&a->Frame,&a->Tool,a->ToolRect.X,a->ToolRect.Y,a->Tools?80:255,clip);
+ }
+ static INT32 selected_center(APP *a)
+ {
+-    INT64 dx=(INT64)a->Selection*CAROUSEL_SPACING*FP-periodic(active_motion(a)->Current);
+-    while(dx>CAROUSEL_PERIOD*FP/2) dx-=CAROUSEL_PERIOD*FP;
+-    while(dx<-(CAROUSEL_PERIOD*FP/2)) dx+=CAROUSEL_PERIOD*FP;
++    INT64 period=page_period(a);
++    INT64 dx=(INT64)a->Selection*CAROUSEL_SPACING*FP-periodic(a,active_motion(a)->Current);
++    while(dx>period/2) dx-=period;
++    while(dx<-(period/2)) dx+=period;
+     return carousel_center(a,dx);
+ }
+ /* The only footer line is a small antialiased Chinese default/save status. */
+@@ -990,11 +1055,11 @@
+ }
+ static void draw_counter(APP *a,INT32 seconds,RECT clip)
+ {
+-    INT32 start=screen_x(a,616),y=screen_y(a,712);
++    INT32 start=screen_x(a,595),y=screen_y(a,700);
+     if(seconds>=0) {
+-        composite(&a->Frame,&a->Glyphs[(UINT32)seconds/10],start,y,220,clip);
+-        composite(&a->Frame,&a->Glyphs[(UINT32)seconds%10],start+scaled(a,16),y,220,clip);
+-        composite(&a->Frame,&a->Glyphs[10],start+scaled(a,32),y,190,clip);
++        composite(&a->Frame,&a->Glyphs[(UINT32)seconds/10],start,y,255,clip);
++        composite(&a->Frame,&a->Glyphs[(UINT32)seconds%10],start+scaled(a,36),y,255,clip);
++        composite(&a->Frame,&a->Glyphs[10],start+scaled(a,72),y+scaled(a,18),220,clip);
+     }
+ }
+ 
+@@ -1026,7 +1091,7 @@
+         if(a->StatCount<DIAG_CAPACITY) {
+             FRAME_STAT *s=diagnostic_frames+a->StatCount++;
+             s->Timestamp=start; s->DrawUs=(UINT32)(draw_end-start); s->PresentUs=(UINT32)(end-draw_end); s->Pixels=pixels;
+-            s->FocusX=(!a->Tools && a->Selection==3)?a->ToolRect.X+a->ToolRect.W/2:selected_center(a);
++            s->FocusX=selected_center(a);
+             s->Episode=a->Episode; s->CarouselIndex=a->Selection;
+         } else ++a->StatDropped;
+     }
+@@ -1035,25 +1100,45 @@
+ static void rotate_selection(APP *a,INT32 direction,UINT64 now)
+ {
+     TBUI_MOTION *motion=active_motion(a);
++    UINT32 count=page_tile_count(a);
+     INT64 target;
+-    if(!a->Tools && a->Selection==3) return;
+-    a->Selection=(a->Selection+(direction>0?1:2))%3;
+-    /* Keep an unwrapped target so Windows->macOS always flows left. Sampling
+-     * before retarget gives continuous position during rapid reversal. */
++    a->Selection=(a->Selection+(direction>0?1:count-1))%count;
++    /* Keep an unwrapped target so every step advances one tile continuously. */
+     target=motion->To+(INT64)direction*CAROUSEL_SPACING*FP;
+     tbui_motion_retarget(motion,target,now);
+     a->Snap.Direction=direction>0?1:-1; a->Snap.Active=EFI_TRUE;
+ }
++static INT64 closest_slot_target(APP *a,UINT32 slot)
++{
++    INT64 period=(INT64)MAIN_TILE_COUNT*CAROUSEL_SPACING*FP;
++    INT64 unit=(INT64)CAROUSEL_SPACING*FP;
++    INT64 base=a->MainX.To/period;
++    INT64 target=(INT64)slot*unit+base*period;
++    INT64 best=target,distance=target-a->MainX.To;
++    INT32 k;
++    if(distance<0) distance=-distance;
++    for(k=-1;k<=1;++k) {
++        INT64 candidate=(INT64)slot*unit+(base+k)*period;
++        INT64 d=candidate-a->MainX.To;
++        if(d<0) d=-d;
++        if(d<distance) { best=candidate; distance=d; }
++    }
++    return best;
++}
+ static void focus_gear(APP *a,BOOLEAN gear,UINT64 now)
+ {
++    UINT32 slot;
++    INT64 target;
+     if(a->Tools) return;
+-    if(gear) a->Selection=3;
+-    else {
+-        INT64 position=a->MainX.To/(CAROUSEL_SPACING*FP);
+-        position%=3; if(position<0) position+=3;
+-        a->Selection=(UINT32)position;
+-    }
+-    tbui_motion_retarget(&a->ToolWeight,gear?FP:0,now);
++    if(!gear && a->Selection!=4U) return;
++    slot=gear?4U:(a->DefaultSelection<3?a->DefaultSelection:0U);
++    target=closest_slot_target(a,slot);
++    a->Selection=slot;
++    {
++        INT64 from=a->MainX.Current;
++        tbui_motion_retarget(&a->MainX,target,now);
++        a->Snap.Direction=target>=from?1:-1; a->Snap.Active=EFI_TRUE;
++    }
+ }
+ static void change_page(APP *a,BOOLEAN tools,UINT64 now)
+ {
+@@ -1068,9 +1153,10 @@
+ }
+ static const char *selection_value(APP *a)
+ {
+-    static const char *main_values[3]={"windows","macos","ubuntu"};
++    static const char *main_values[5]={"windows","macos","ubuntu","firpe",0};
+     static const char *tools_values[3]={"install","safe","firpe"};
+-    return a->Tools?tools_values[a->Selection]:main_values[a->Selection];
++    return a->Tools?(a->Selection<TOOLS_TILE_COUNT?tools_values[a->Selection]:0):
++        (a->Selection<MAIN_TILE_COUNT?main_values[a->Selection]:0);
+ }
+ static EFI_STATUS wait_active_frame(APP *a)
+ {
+@@ -1140,7 +1226,7 @@
+     else if(key.ScanCode==1) focus_gear(a,EFI_FALSE,now);
+     else if(key.UnicodeChar==9) {
+         if(a->Tools) change_page(a,EFI_FALSE,now);
+-        else focus_gear(a,a->Selection!=3,now);
++        else focus_gear(a,a->Selection!=4,now);
+     } else if(key.ScanCode==23 || key.UnicodeChar==27) {
+         if(!a->Tools) return EFI_ABORTED;
+         change_page(a,EFI_FALSE,now);
+@@ -1152,7 +1238,7 @@
+                 if(EFI_ERROR(status)) a->Notice=2;
+                 else { a->DefaultSelection=a->Selection; a->DefaultSaved=EFI_TRUE; a->Notice=1; }
+             }
+-        } else if(!a->Tools && a->Selection==3) change_page(a,EFI_TRUE,now);
++        } else if(!a->Tools && a->Selection==4) change_page(a,EFI_TRUE,now);
+         else { *choice=selection_value(a); return EFI_SUCCESS; }
+     }
+     return EFI_NOT_READY;
+@@ -1279,7 +1365,7 @@
+     if(a->Root) status=keep_error(status,a->Root->Close(a->Root));
+     for(i=0;i<2;++i) {
+         UINT32 j;
+-        for(j=0;j<TILE_COUNT;++j) {
++        for(j=0;j<MAX_TILE_COUNT;++j) {
+             UINT32 level;
+             status=free_surface(a,&a->CarouselTile[i][j],status);
+             for(level=0;level<TINT_LEVELS;++level) status=free_surface(a,&a->Tint[i][j][level],status);

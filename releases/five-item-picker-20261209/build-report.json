@@ -1,0 +1,40 @@
+{
+  "builtAt": "2026-12-09T13:08:38.301016+08:00",
+  "status": "COMPILED",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "0d51d36a5cd40d7ba2c091738d035baa0a2604aeb02a3e3c082963b2600f9581",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "dad7bf19467f259c5c33ef8979f6c9d80e5f8c287f09f7759ac8a79f8fa47957",
+    "ui_zh.h": "b464b44999b7ac6624d7eccf2786546fd27948bec10e9fe1d8684fabb77af7e8"
+  },
+  "binarySHA256": "daa163d317903cf406620c96f7d02cca9e9fc496548139b983dfa5b94990bd50",
+  "binaryBytes": 388096,
+  "command": [
+    "D:\\DSH\\triboot-menu-build-20261209\\zig.exe",
+    "cc",
+    "-target",
+    "x86_64-uefi",
+    "-std=c11",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-mno-red-zone",
+    "-fshort-wchar",
+    "-mno-stack-arg-probe",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-nostdlib",
+    "-Wl,--entry,efi_main",
+    "D:\\DSH\\triboot-menu-build-20261209\\picker.c",
+    "-o",
+    "D:\\DSH\\triboot-menu-build-20261209\\Picker.efi"
+  ],
+  "originalInputsUnchanged": true,
+  "usbWritten": false,
+  "physicalUEFITest": false
+}

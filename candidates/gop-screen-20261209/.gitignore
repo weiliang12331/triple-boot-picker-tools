@@ -1,0 +1,13 @@
+# Local validation inputs, executables and large captures
+/stage/
+/usb-readback/
+/usb-g1-backup/
+/usb-g1-plan.json
+/usb-g1-receipt.json
+/usb-g1-journal.jsonl
+/__pycache__/
+*.efi
+*.exe
+*.img
+*.zip
+*.log

@@ -1,0 +1,166 @@
+{
+  "status": "DIAGNOSTIC_CANDIDATE_VERIFIED_NOT_FLICKER_FIXED",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "c557bbd3c157f1b20b2d743604e8b6bf1c902ecb3b0f599d93ce857c2d822f40",
+    "screen_debug.h": "ef6bd61e75edb7b351ded82c574471b0a43cb75a52d6f01ac8d386e3436fadb1",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b464b44999b7ac6624d7eccf2786546fd27948bec10e9fe1d8684fabb77af7e8"
+  },
+  "binarySHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+  "binaryBytes": 400384,
+  "disabledExecutableMatchesBaseline": true,
+  "normalizedExecutableSHA256": {
+    "baseline": "09687bcf6a2899fbfc66fa3cd8a19eb2429508a1a847fd67e3afdf3e7e3551a3",
+    "disabled": "09687bcf6a2899fbfc66fa3cd8a19eb2429508a1a847fd67e3afdf3e7e3551a3",
+    "diagnostic": "581ea0a83b04a344e34283561bb2dfe2b8dea264d4257cfee82aacedc71a41e0"
+  },
+  "nativeTests": [
+    {
+      "name": "screen_check",
+      "stdout": "PASS 35 metadata, input isolation and guarded rendering cases\n",
+      "testSHA256": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5",
+      "passed": true
+    },
+    {
+      "name": "default_check",
+      "stdout": "PASS 54 native behavior and failure cases\n",
+      "testSHA256": "cefa69b88041ddd7ab9b679cfb6850c77aacbf70c7aec535ea1b6dae552eb200",
+      "passed": true
+    },
+    {
+      "name": "motion_check",
+      "stdout": "CASE init_idle_and_exact_endpoints PASS failures=0\nCASE zero_duration_and_large_timestamp PASS failures=0\nCASE equal_step_8333us_forward PASS failures=0\nCASE equal_step_8333us_reverse PASS failures=0\nCASE equal_step_1000us_forward PASS failures=0\nCASE equal_step_1us_forward PASS failures=0\nCASE equal_step_1us_reverse PASS failures=0\nCASE equal_step_1us_tool_weight PASS failures=0\nCASE backward_before_start_no_unsigned_wrap PASS failures=0\nCASE picker_clock_clamps_backward_time PASS failures=0\nCASE retarget_samples_identically_at_all_phases PASS failures=0\nCASE rapid_reversal_position_continuity PASS failures=0\nOBS queued_reverse current_q16=1599349 target_q16=15728640\nCASE queued_reverse_keeps_selected_target_without_jump PASS failures=0\nCASE same_timestamp_repeat_has_no_position_jump PASS failures=0\nCASE main_firpe_gear_focus_unwrapped_5_period PASS failures=0\nCASE main_1000_settled_forward_5_item_wraps PASS failures=0\nCASE main_1000_settled_reverse_5_item_wraps PASS failures=0\nCASE tools_1000_settled_forward_3_item_wraps PASS failures=0\nCASE tools_1000_settled_reverse_3_item_wraps PASS failures=0\nCASE main_rapid_5_item_wraps PASS failures=0\nCASE tools_rapid_3_item_wraps PASS failures=0\nCASE main_and_tools_periodic_visibility_and_dirty_envelope PASS failures=0\nCASE actual_draw_main5_tools3_periodic_equivalence_and_no_blank_row PASS failures=0\nCASE tool_weight_compatibility_state_remains_idle PASS failures=0\nCASE chinese_rle_counts_and_declared_sizes PASS failures=0\nCASE actual_chinese_cache_decode_and_resample PASS failures=0\nOBS max_monotonic_rollback_q16=0\nRESULT cases=26 passed=26 failed=0 checks=2780875 failed_checks=0\n",
+      "testSHA256": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+      "passed": true
+    },
+    {
+      "name": "render_check",
+      "stdout": "MATRIX 1280x800 frames=661 failures=0\nMATRIX 1920x1080 frames=661 failures=0\nMATRIX 1024x768 frames=661 failures=0\nMATRIX 2560x1600 frames=661 failures=0\nRESULT {\"assertions\":47658,\"failures\":0,\"frames\":2644,\"blt_calls\":2956,\"pixel_comparisons\":15824403456,\"skipped_frames\":352,\"snap_only_frames\":656,\"changed_tail_frames\":216,\"carousel_terminals\":88,\"snap_terminals\":36,\"first_blt_checks\":2652,\"disjoint_frames\":156,\"peak_pool_bytes\":268226264}\n",
+      "testSHA256": "ef8cb15011862d9c431dcb978e704261485d4f5e952b91ce24eaa532ba5d913c",
+      "passed": true
+    }
+  ],
+  "isolatedQemu": {
+    "status": "QEMU_DIAGNOSTIC_AND_SAVE_PASSED",
+    "binarySHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+    "screen": [
+      3,
+      1,
+      286331444,
+      384,
+      4
+    ],
+    "default": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "animationObserved": true,
+    "diagnosticHeldSeconds": 16,
+    "diagnosticIgnoresLaunchAndSaveKeys": true,
+    "envSHA256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196"
+  },
+  "isolatedGrub": {
+    "status": "PASSED",
+    "caseCount": 5,
+    "passedCases": 5,
+    "pickerSHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+    "sourceConfigSHA256": "e42cb8a44a1b3cdde121a041335bbe0af138f7786ae669597aa0c5d7c1a66cda",
+    "OSDispatchUsesStubs": true,
+    "physicalUEFITest": false,
+    "cases": [
+      {
+        "case": "save-escape",
+        "status": "PASSED",
+        "inputDefault": "windows",
+        "envAfter": {
+          "bytes": 1024,
+          "sha256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+          "header": true,
+          "choice": "none",
+          "default": "macos",
+          "trailingPadding": true,
+          "strictShape": true
+        },
+        "qemuStopped": true
+      },
+      {
+        "case": "enter-windows",
+        "status": "PASSED",
+        "inputDefault": "macos",
+        "envAfter": {
+          "bytes": 1024,
+          "sha256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+          "header": true,
+          "choice": "none",
+          "default": "macos",
+          "trailingPadding": true,
+          "strictShape": true
+        },
+        "qemuStopped": true
+      },
+      {
+        "case": "timeout-ubuntu",
+        "status": "PASSED",
+        "inputDefault": "ubuntu",
+        "envAfter": {
+          "bytes": 1024,
+          "sha256": "aed01696d19b2d19e458e2da525bee564a9f3ed03415130811f1846901f89de0",
+          "header": true,
+          "choice": "none",
+          "default": "ubuntu",
+          "trailingPadding": true,
+          "strictShape": true
+        },
+        "qemuStopped": true
+      },
+      {
+        "case": "tools-firpe",
+        "status": "PASSED",
+        "inputDefault": "windows",
+        "envAfter": {
+          "bytes": 1024,
+          "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+          "header": true,
+          "choice": "none",
+          "default": "windows",
+          "trailingPadding": true,
+          "strictShape": true
+        },
+        "qemuStopped": true
+      },
+      {
+        "case": "main-firpe",
+        "status": "PASSED",
+        "inputDefault": "windows",
+        "envAfter": {
+          "bytes": 1024,
+          "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+          "header": true,
+          "choice": "none",
+          "default": "windows",
+          "trailingPadding": true,
+          "strictShape": true
+        },
+        "qemuStopped": true
+      }
+    ]
+  },
+  "evidenceFileSHA256": {
+    "build-report.json": "80c03220e14502508f3848f05b63caa1184c679b2d3717bc1b371e33f2467bf5",
+    "native-report.json": "b7480b60e23a00ffb229594439cb7f8dd1bcd4dc9fb4a6586555817a22b97c3d",
+    "qemu-report.json": "c63693a9ad77e10c1256d418efe5d00bd2d65a67346611a2aebd470b0181ce21",
+    "grub-report.json": "5de66cd25c24bb5bcf31b7736d56d28b8ad24f82ea19a3833ba954ef156d8bdc",
+    "diagnostic.png": "68df4b75cbd62d6b70ea8818c06c0dd39b5d72783b9e2eec5f556526d9450b2e"
+  },
+  "physicalUEFITest": false,
+  "vsyncImplemented": false,
+  "gpuRegistersAccessed": false,
+  "usbWritten": false
+}

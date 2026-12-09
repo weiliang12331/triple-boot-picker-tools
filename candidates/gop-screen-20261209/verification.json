@@ -157,10 +157,40 @@
     "native-report.json": "b7480b60e23a00ffb229594439cb7f8dd1bcd4dc9fb4a6586555817a22b97c3d",
     "qemu-report.json": "c63693a9ad77e10c1256d418efe5d00bd2d65a67346611a2aebd470b0181ce21",
     "grub-report.json": "5de66cd25c24bb5bcf31b7736d56d28b8ad24f82ea19a3833ba954ef156d8bdc",
-    "diagnostic.png": "68df4b75cbd62d6b70ea8818c06c0dd39b5d72783b9e2eec5f556526d9450b2e"
+    "diagnostic.png": "68df4b75cbd62d6b70ea8818c06c0dd39b5d72783b9e2eec5f556526d9450b2e",
+    "usb-deployment-receipt.json": "71bdd9d52a6d8fca2f067fc84ac555f68b55f63867f21523dbe836191d1c206e",
+    "usb-readback-grub-report.json": "4702cad7e95b6f73098d99030c113a70bd8bd3fb693fc1752381ff7d42e5200d"
   },
   "physicalUEFITest": false,
   "vsyncImplemented": false,
   "gpuRegistersAccessed": false,
-  "usbWritten": false
+  "usbWritten": true,
+  "usbDeployment": {
+    "status": "G1_USB_WRITTEN_UNBUFFERED_READBACK_VERIFIED",
+    "finishedAt": "2026-12-10T01:13:05.703624+08:00",
+    "preDeploymentVerificationSHA256": "dcd851477e9aba6be956d29e0b7bd8a5570a218db7f97b506ddef3d7be8485ca",
+    "binarySHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+    "binaryBytes": 400384,
+    "protectedCount": 831,
+    "protectedFilesUnchangedExceptPicker": 830,
+    "choiceEnvSHA256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+    "savedDefault": "windows",
+    "unbufferedReadback": true,
+    "oldPickerSHA256": "daa163d317903cf406620c96f7d02cca9e9fc496548139b983dfa5b94990bd50",
+    "USBBackup": "triboot-backup-g1-20261210/Picker.efi.before-G1",
+    "hostRebooted": false,
+    "internalDiskWritten": false,
+    "BCDChanged": false,
+    "NVRAMChanged": false,
+    "bootOrderChanged": false,
+    "physicalUEFITest": false,
+    "vsyncImplemented": false,
+    "readbackGrub": {
+      "status": "PASSED",
+      "caseCount": 5,
+      "passedCases": 5,
+      "OSDispatchUsesStubs": true,
+      "physicalUEFITest": false
+    }
+  }
 }

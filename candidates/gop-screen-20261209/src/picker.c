@@ -77,7 +77,11 @@ typedef struct {
     SURFACE CarouselTile[2][MAX_TILE_COUNT];
     SURFACE Tint[2][MAX_TILE_COUNT][TINT_LEVELS];
     TILE_ROW *TileRows[2][MAX_TILE_COUNT];
-    SURFACE Glass, MiniGlass, Tool, Glyphs[12], Status[TBUI_STATUS_COUNT];
+    SURFACE Glass, MiniGlass, Tool, Glyphs[10], Status[TBUI_STATUS_COUNT];
+    SURFACE Labels[TBUI_LABEL_COUNT];
+#if TRIBOOT_SCREEN_DIAGNOSTICS
+    SURFACE DebugText[TBUI_DEBUG_COUNT];
+#endif
     SURFACE SnapShape[SNAP_SHAPES];
     TBUI_SNAP Snap;
     RECT SnapBounds;
@@ -86,7 +90,9 @@ typedef struct {
     void *OwnedPools[1024];
     UINTN OwnedSizes[1024];
     BOOLEAN LastTools, NeedsRedraw;
-    RECT Row, CircleBand, LabelBand, RingRect, ToolRect, MiniRect, CounterRect;
+    RECT Row, CircleBand, LabelBand, MotionRect, RingRect, ToolRect, MiniRect, CounterRect;
+    DIRTY PendingDirty;
+    BOOLEAN PendingAnimation;
     UINT32 Scale;
     INT32 OriginX, OriginY;
     UINT32 OriginalMode;
@@ -107,7 +113,8 @@ typedef struct {
     BOOLEAN Diagnostic;
     UINT32 StatCount, StatDropped, Episode;
 #if TRIBOOT_SCREEN_DIAGNOSTICS
-    BOOLEAN ScreenDebug, DebugRedraw, ProbeDone, ProbePciKnown, ProbeLocationKnown;
+    BOOLEAN ScreenDebug, DebugRedraw, PendingStatsExcluded;
+    BOOLEAN ProbeDone, ProbePciKnown, ProbeLocationKnown;
     UINT32 ProbePciId, ProbeClassRevision, ProbeAssociation;
     UINTN ProbeSegment, ProbeBus, ProbeDevice, ProbeFunction;
     EFI_STATUS ProbeStatus;
@@ -229,6 +236,18 @@ static void dirty_add(APP *a, DIRTY *d, RECT r)
         } else ++i;
     }
     if (d->Count < 10) d->R[d->Count++]=r;
+    else {
+        /* Preserve every dirty request when the fixed list is saturated. */
+        RECT hull=r;
+        for (i=0; i<d->Count; ++i) {
+            RECT p=d->R[i];
+            INT32 right=maximum(hull.X+hull.W,p.X+p.W);
+            INT32 bottom=maximum(hull.Y+hull.H,p.Y+p.H);
+            hull.X=minimum(hull.X,p.X); hull.Y=minimum(hull.Y,p.Y);
+            hull.W=right-hull.X; hull.H=bottom-hull.Y;
+        }
+        d->R[0]=hull; d->Count=1;
+    }
 }
 
 static EFI_STATUS get_file_size(APP *a, EFI_FILE_PROTOCOL *f, UINT64 *size)
@@ -494,11 +513,11 @@ static void framebuffer_setup(APP *a)
 }
 static EFI_STATUS setup_display(APP *a)
 {
-    /* Prefer the attached display's validated EDID timing, then the widest supported mode. */
+    /* Prefer the attached display's native timing, without resetting an
+     * already active mode or blanking it before a redundant SetMode. */
     UINT32 widths[5]={0,2560,1920,1920,1280}, heights[5]={0,1600,1200,1080,800};
     UINT32 candidates[5]={~0U,~0U,~0U,~0U,~0U};
-    UINT32 mode,p,w,h;
-    UINTN size;
+    UINT32 mode,p,w,h; UINTN size;
     EFI_GRAPHICS_OUTPUT_MODE_INFORMATION *info;
     EFI_STATUS status=find_gop(a);
     BOOLEAN selected=EFI_FALSE;
@@ -514,28 +533,35 @@ static EFI_STATUS setup_display(APP *a)
     for(mode=0;mode<a->Gop->Mode->MaxMode;++mode) {
         info=EFI_NULL; size=0;
         status=a->Gop->QueryMode(a->Gop,mode,&size,&info);
-        if(!EFI_ERROR(status) && info && size>=sizeof(*info) && info->PixelFormat<=3) {
+        if(!EFI_ERROR(status) && info && size>=sizeof(*info) && info->PixelFormat<=3)
             for(p=0;p<5;++p) if(widths[p] && info->HorizontalResolution==widths[p] &&
-                info->VerticalResolution==heights[p] && candidates[p]==~0U) candidates[p]=mode;
-        }
-        /* QueryMode buffers are firmware pool allocations, even on odd error paths. */
+                info->VerticalResolution==heights[p] &&
+                (candidates[p]==~0U || mode==a->OriginalMode)) candidates[p]=mode;
         if(info) { status=app_free(a,info); if(EFI_ERROR(status)) return status; }
     }
     for(p=0;p<5;++p) {
+        UINT32 prior;
+        BOOLEAN duplicate=EFI_FALSE;
         if(candidates[p]==~0U) continue;
-        a->ModeChanged=EFI_TRUE; a->DisplayTouched=EFI_TRUE;
-        status=a->Gop->SetMode(a->Gop,candidates[p]);
-        if(!EFI_ERROR(status) && valid_gop(a->Gop) &&
-           a->Gop->Mode->Info->HorizontalResolution==widths[p] &&
+        for(prior=0;prior<p;++prior) if(candidates[prior]==candidates[p]) {
+            duplicate=EFI_TRUE; break;
+        }
+        if(duplicate) continue;
+        if(a->Gop->Mode->Mode!=candidates[p]) {
+            a->ModeChanged=EFI_TRUE; a->DisplayTouched=EFI_TRUE;
+            status=a->Gop->SetMode(a->Gop,candidates[p]);
+            if(EFI_ERROR(status)) continue;
+        }
+        if(valid_gop(a->Gop) && a->Gop->Mode->Info->HorizontalResolution==widths[p] &&
            a->Gop->Mode->Info->VerticalResolution==heights[p]) { selected=EFI_TRUE; break; }
     }
-    if(!selected) {
-        /* Last-resort current mode permits smaller firmware/QEMU displays. */
+    if(!selected && (!valid_gop(a->Gop) || a->Gop->Mode->Mode!=a->OriginalMode)) {
         a->ModeChanged=EFI_TRUE; a->DisplayTouched=EFI_TRUE;
         status=a->Gop->SetMode(a->Gop,a->OriginalMode);
         if(EFI_ERROR(status)) return status;
         if(!valid_gop(a->Gop)) return EFI_DEVICE_ERROR;
     }
+    a->ModeChanged=a->Gop->Mode->Mode!=a->OriginalMode;
     w=a->Gop->Mode->Info->HorizontalResolution; h=a->Gop->Mode->Info->VerticalResolution;
     if(w<640 || h<400) return EFI_UNSUPPORTED;
     status=allocate_surface(a,&a->Background,w,h); if(EFI_ERROR(status)) return status;
@@ -546,8 +572,16 @@ static EFI_STATUS setup_display(APP *a)
     a->Row=logical_rect(a,183,275,914,226);
     a->RingRect=logical_rect(a,550,270,180,256);
     a->SnapBounds=logical_rect(a,508,248,264,224);
-    /* Large digits remain near 1:2 source-to-output scaling for crisp strokes. */
-    a->CounterRect=logical_rect(a,595,700,90,76);
+    a->MotionRect=a->Row;
+    {
+        INT32 right=maximum(a->MotionRect.X+a->MotionRect.W,a->SnapBounds.X+a->SnapBounds.W);
+        INT32 bottom=maximum(a->MotionRect.Y+a->MotionRect.H,a->SnapBounds.Y+a->SnapBounds.H);
+        a->MotionRect.X=minimum(a->MotionRect.X,a->SnapBounds.X);
+        a->MotionRect.Y=minimum(a->MotionRect.Y,a->SnapBounds.Y);
+        a->MotionRect.W=right-a->MotionRect.X; a->MotionRect.H=bottom-a->MotionRect.Y;
+    }
+    /* Covers the compact countdown caption, digits, and Chinese unit. */
+    a->CounterRect=logical_rect(a,520,688,240,58);
     a->ToolRect.W=scaled(a,32); a->ToolRect.H=scaled(a,37);
     a->ToolRect.X=(INT32)w-scaled(a,60)-a->ToolRect.W/2;
     a->ToolRect.Y=(INT32)h-scaled(a,60)-a->ToolRect.H/2;
@@ -798,40 +832,64 @@ static EFI_STATUS build_tints(APP *a,UINT32 page,UINT32 index)
     return EFI_SUCCESS;
 }
 /* Decode trusted bounded RLE masks once, then reuse scaled premultiplied surfaces. */
+static EFI_STATUS build_mask_surface(APP *a,const TBUI_STATUS_MASK *mask,SURFACE *out,PIXEL color)
+{
+    SURFACE raw={0}; ASSET source;
+    UINTN pixels=(UINTN)mask->Width*mask->Height,position=0;
+    UINT32 run; EFI_STATUS status=allocate_surface(a,&raw,mask->Width,mask->Height);
+    if(EFI_ERROR(status)) return status;
+    if(mask->RunBytes&1U) status=EFI_COMPROMISED_DATA;
+    for(run=0;!EFI_ERROR(status) && run<mask->RunBytes;run+=2) {
+        UINT32 count=mask->Runs[run],alpha=mask->Runs[run+1],j; PIXEL value;
+        if(!count || count>pixels-position) { status=EFI_COMPROMISED_DATA; break; }
+        value.Blue=(UINT8)div255((UINT32)color.Blue*alpha);
+        value.Green=(UINT8)div255((UINT32)color.Green*alpha);
+        value.Red=(UINT8)div255((UINT32)color.Red*alpha);
+        value.Reserved=(UINT8)alpha;
+        for(j=0;j<count;++j) raw.Pixels[position++]=value;
+    }
+    if(!EFI_ERROR(status) && position!=pixels) status=EFI_COMPROMISED_DATA;
+    source=(ASSET){raw.Width,raw.Height,raw.Pixels};
+    if(!EFI_ERROR(status)) status=resample(a,out,&source,0,0,raw.Width,raw.Height,
+        (UINT32)scaled(a,(INT32)raw.Width/2),(UINT32)scaled(a,(INT32)raw.Height/2));
+    status=keep_error(status,app_free(a,raw.Pixels));
+    if(!EFI_ERROR(status)) a->CacheBytes+=(UINTN)out->Width*out->Height*4;
+    return status;
+}
 static EFI_STATUS build_status_cache(APP *a)
 {
     UINT32 i;
     for(i=0;i<TBUI_STATUS_COUNT;++i) {
-        const TBUI_STATUS_MASK *mask=&tbui_status_masks[i];
-        SURFACE raw={0};
-        ASSET source;
-        UINTN pixels=(UINTN)mask->Width*mask->Height,position=0;
-        UINT32 run;
         PIXEL color=i<3?(PIXEL){177,174,167,255}:
             (i<6?(PIXEL){154,221,161,255}:(PIXEL){122,176,241,255});
-        EFI_STATUS status=allocate_surface(a,&raw,mask->Width,mask->Height);
+        EFI_STATUS status=build_mask_surface(a,&tbui_status[i],&a->Status[i],color);
         if(EFI_ERROR(status)) return status;
-        if(mask->RunBytes&1U) status=EFI_COMPROMISED_DATA;
-        for(run=0;!EFI_ERROR(status) && run<mask->RunBytes;run+=2) {
-            UINT32 count=mask->Runs[run],alpha=mask->Runs[run+1],j;
-            PIXEL value;
-            if(!count || count>pixels-position) { status=EFI_COMPROMISED_DATA; break; }
-            value.Blue=(UINT8)div255((UINT32)color.Blue*alpha);
-            value.Green=(UINT8)div255((UINT32)color.Green*alpha);
-            value.Red=(UINT8)div255((UINT32)color.Red*alpha);
-            value.Reserved=(UINT8)alpha;
-            for(j=0;j<count;++j) raw.Pixels[position++]=value;
-        }
-        if(!EFI_ERROR(status) && position!=pixels) status=EFI_COMPROMISED_DATA;
-        source=(ASSET){raw.Width,raw.Height,raw.Pixels};
-        if(!EFI_ERROR(status)) status=resample(a,&a->Status[i],&source,0,0,raw.Width,raw.Height,
-            (UINT32)scaled(a,(INT32)raw.Width/2),(UINT32)scaled(a,(INT32)raw.Height/2));
-        status=keep_error(status,app_free(a,raw.Pixels));
-        if(EFI_ERROR(status)) return status;
-        a->CacheBytes+=(UINTN)a->Status[i].Width*a->Status[i].Height*4;
     }
     return EFI_SUCCESS;
 }
+static EFI_STATUS build_label_cache(APP *a)
+{
+    UINT32 i;
+    const PIXEL color={198,207,222,255};
+    for(i=0;i<TBUI_LABEL_COUNT;++i) {
+        EFI_STATUS status=build_mask_surface(a,&tbui_label[i],&a->Labels[i],color);
+        if(EFI_ERROR(status)) return status;
+    }
+    return EFI_SUCCESS;
+}
+
+#if TRIBOOT_SCREEN_DIAGNOSTICS
+static EFI_STATUS build_debug_cache(APP *a)
+{
+    UINT32 i;
+    const PIXEL color={226,231,238,255};
+    for(i=0;i<TBUI_DEBUG_COUNT;++i) {
+        EFI_STATUS status=build_mask_surface(a,&tbui_debug[i],&a->DebugText[i],color);
+        if(EFI_ERROR(status)) return status;
+    }
+    return EFI_SUCCESS;
+}
+#endif
 static void gear_tile_under(PIXEL *front,PIXEL background)
 {
     UINT32 inverse=255U-front->Reserved;
@@ -845,16 +903,12 @@ static void gear_tile_under(PIXEL *front,PIXEL background)
  * so the gear reads as the fifth carousel choice rather than a corner widget. */
 static void style_gear_tile(APP *a,SURFACE *tile)
 {
-    static const char label[]="TOOLS";
-    const PIXEL field={50,33,21,235};       /* premultiplied #172436 */
-    const PIXEL edge={120,98,80,190};       /* premultiplied cool slate */
-    const PIXEL ink={208,216,230,255};
+    const PIXEL field={50,33,21,235};
+    const PIXEL edge={120,98,80,190};
     INT32 shift=scaled(a,18),cx=(INT32)tile->Width/2,cy=scaled(a,94);
     INT32 radius=scaled(a,64),stroke=maximum(1,scaled(a,2));
-    INT32 text_size=maximum(1,scaled(a,2)),start_x,label_y;
     INT64 outer2=(INT64)radius*radius,inner=(INT64)maximum(0,radius-stroke),inner2=inner*inner;
     INT32 x,y;
-    UINT32 i;
     if(shift>0 && shift<(INT32)tile->Height) {
         UINTN kept=(UINTN)(tile->Height-shift)*tile->Width*sizeof(PIXEL);
         UINTN cleared=(UINTN)shift*tile->Width*sizeof(PIXEL);
@@ -867,23 +921,16 @@ static void style_gear_tile(APP *a,SURFACE *tile)
             if(distance<=outer2) gear_tile_under(tile->Pixels+(UINTN)y*tile->Width+x,
                 distance>=inner2?edge:field);
         }
-    start_x=((INT32)tile->Width-(INT32)(5U*6U*(UINT32)text_size))/2;
-    label_y=scaled(a,169);
-    for(i=0;i<5;++i) {
-        UINT32 row,col;
-        for(row=0;row<7;++row) {
-            UINT8 bits=tbui_glyph_row(label[i],row);
-            for(col=0;col<5;++col) if(bits&(1U<<(4U-col))) {
-                INT32 px=start_x+(INT32)(i*6U+col)*(INT32)text_size;
-                INT32 py=label_y+(INT32)row*text_size,bx,by;
-                for(by=0;by<text_size;++by) for(bx=0;bx<text_size;++bx) {
-                    INT32 tx=px+bx,ty=py+by;
-                    if(tx>=0 && ty>=0 && tx<(INT32)tile->Width && ty<(INT32)tile->Height)
-                        tile->Pixels[(UINTN)ty*tile->Width+tx]=ink;
-                }
-            }
-        }
-    }
+}
+/* Replace the embedded label only. Brand logos and their original artwork remain. */
+static void label_tile(APP *a,SURFACE *tile,UINT32 label)
+{
+    INT32 x,y,top=maximum(0,scaled(a,157)),bottom=minimum((INT32)tile->Height,scaled(a,191));
+    RECT full={0,0,(INT32)tile->Width,(INT32)tile->Height};
+    const SURFACE *text=&a->Labels[label];
+    for(y=top;y<bottom;++y) for(x=0;x<(INT32)tile->Width;++x)
+        tile->Pixels[(UINTN)y*tile->Width+x]=(PIXEL){0,0,0,0};
+    composite(tile,text,((INT32)tile->Width-(INT32)text->Width)/2,scaled(a,164),255,full);
 }
 static EFI_STATUS build_caches(APP *a)
 {
@@ -921,16 +968,15 @@ static EFI_STATUS build_caches(APP *a)
         if(EFI_ERROR(status)) return status;
         a->CacheBytes+=(UINTN)w*h*4;
     }
-    for(i=0;i<12;++i) {
-        /* The atlas cell is 64x64 with ink only at x=21..42,y=6..34.
-         * Crop its transparent margin before scaling so the countdown is
-         * about 28 logical pixels tall instead of the old 7px glyph. */
-        INT32 glyph_w=i==10?16:32, glyph_h=i==10?18:36;
-        status=resample(a,&a->Glyphs[i],&a->Assets[3],i*64+16,2,32,36,
-            (UINT32)scaled(a,glyph_w),(UINT32)scaled(a,glyph_h));
+    for(i=0;i<10;++i) {
+        status=build_mask_surface(a,&tbui_counter[i],&a->Glyphs[i],(PIXEL){210,220,234,255});
         if(EFI_ERROR(status)) return status;
     }
     status=build_status_cache(a); if(EFI_ERROR(status)) return status;
+    status=build_label_cache(a); if(EFI_ERROR(status)) return status;
+#if TRIBOOT_SCREEN_DIAGNOSTICS
+    status=build_debug_cache(a); if(EFI_ERROR(status)) return status;
+#endif
     a->CircleBand=(RECT){a->Row.X,screen_y(a,426),a->Row.W,0};
     a->LabelBand=(RECT){a->Row.X,screen_y(a,500),a->Row.W,0};
     for(page=0;page<2;++page) for(i=0;i<(page?TOOLS_TILE_COUNT:MAIN_TILE_COUNT);++i) {
@@ -939,6 +985,7 @@ static EFI_STATUS build_caches(APP *a)
             (UINT32)scaled(a,192),(UINT32)scaled(a,224));
         if(EFI_ERROR(status)) return status;
         if(!page && i==4U) style_gear_tile(a,&a->CarouselTile[page][i]);
+        label_tile(a,&a->CarouselTile[page][i],page?(i==0?5U:(i==1?6U:3U)):i);
         status=index_tile_rows(a,page,i);
         if(EFI_ERROR(status)) return status;
         status=build_tints(a,page,i);
@@ -999,24 +1046,13 @@ static void add_motion_dirty(APP *a,DIRTY *dirty,BOOLEAN was_carousel_moving,
                              BOOLEAN was_snap_moving,BOOLEAN was_tool_moving,UINT64 now)
 {
     BOOLEAN carousel_now=active_motion(a)->Active;
-    BOOLEAN carousel_frame=((was_carousel_moving || carousel_now) &&
-                            (now>=a->NextFrameStart || !carousel_now)) ||
-                           a->Tools!=a->LastTools || a->NeedsRedraw;
-    if(carousel_frame) {
-        dirty_add(a,dirty,a->CircleBand); dirty_add(a,dirty,a->LabelBand);
-        dirty_add(a,dirty,a->SnapBounds);
-    } else if((was_snap_moving || a->Snap.Active) &&
-              (now>=a->NextFrameStart || !a->Snap.Active)) {
-        /* The icon is settled. Recompose its bounded ring envelope only. */
-        dirty_add(a,dirty,a->SnapBounds);
-    }
-    if(((was_tool_moving || a->ToolWeight.Active) &&
-        (now>=a->NextFrameStart || !a->ToolWeight.Active)) || a->NeedsRedraw)
-        dirty_add(a,dirty,a->MiniRect);
-    if(a->NeedsRedraw) {
-        dirty_add(a,dirty,a->ToolRect);
-        dirty_add(a,dirty,logical_rect(a,180,630,920,60));
-    }
+    (void)was_tool_moving; (void)now;
+    /* All parts of a moving carousel share one transfer. Scheduling belongs
+     * to render_frame, so keyboard auto-repeat cannot bypass the budget. */
+    if(was_carousel_moving || carousel_now || a->Tools!=a->LastTools || a->NeedsRedraw)
+        dirty_add(a,dirty,a->MotionRect);
+    else if(was_snap_moving || a->Snap.Active) dirty_add(a,dirty,a->SnapBounds);
+    if(a->NeedsRedraw) dirty_add(a,dirty,logical_rect(a,180,630,920,42));
 }
 static INT32 carousel_center(APP *a,INT64 dx)
 {
@@ -1077,12 +1113,20 @@ static void draw_status(APP *a,RECT clip)
 }
 static void draw_counter(APP *a,INT32 seconds,RECT clip)
 {
-    INT32 start=screen_x(a,595),y=screen_y(a,700);
-    if(seconds>=0) {
-        composite(&a->Frame,&a->Glyphs[(UINT32)seconds/10],start,y,255,clip);
-        composite(&a->Frame,&a->Glyphs[(UINT32)seconds%10],start+scaled(a,36),y,255,clip);
-        composite(&a->Frame,&a->Glyphs[10],start+scaled(a,72),y+scaled(a,18),220,clip);
+    const SURFACE *suffix=&a->Labels[8];
+    UINT32 tens,ones; INT32 gap=scaled(a,2),space=scaled(a,8),width,start,y=screen_y(a,700);
+    if(seconds<0 || seconds>99) return;
+    tens=(UINT32)seconds/10; ones=(UINT32)seconds%10;
+    width=(INT32)a->Glyphs[ones].Width+space+(INT32)suffix->Width;
+    if(tens) width+=(INT32)a->Glyphs[tens].Width+gap;
+    start=screen_x(a,640)-width/2;
+    if(tens) {
+        composite(&a->Frame,&a->Glyphs[tens],start,y,255,clip);
+        start+=(INT32)a->Glyphs[tens].Width+gap;
     }
+    composite(&a->Frame,&a->Glyphs[ones],start,y,255,clip);
+    start+=(INT32)a->Glyphs[ones].Width+space;
+    composite(&a->Frame,suffix,start,y+scaled(a,4),235,clip);
 }
 
 #include "screen_debug.h"
@@ -1095,49 +1139,64 @@ static EFI_STATUS present_region(APP *a,RECT r)
 }
 static EFI_STATUS render_frame(APP *a,DIRTY *dirty,INT32 seconds,BOOLEAN animation)
 {
-    UINT32 i,pixels=0;
+    UINT32 i,pixels;
     UINT64 start,draw_end,end;
-    EFI_STATUS status=EFI_SUCCESS;
-    if(!dirty->Count) return status;
+    RECT update;
+    EFI_STATUS status;
+    BOOLEAN record_animation;
+    for(i=0;i<dirty->Count;++i) dirty_add(a,&a->PendingDirty,dirty->R[i]);
+    if(dirty->Count && animation) a->PendingAnimation=EFI_TRUE;
+    if(!a->PendingDirty.Count) return EFI_SUCCESS;
     start=clock_us(a);
-    a->NextFrameStart=start>~0ULL-FRAME_INTERVAL_US?~0ULL:start+FRAME_INTERVAL_US;
-    for(i=0;i<dirty->Count;++i) {
+    if(start<a->NextFrameStart) return EFI_SUCCESS;
+    update=a->PendingDirty.R[0];
+    for(i=1;i<a->PendingDirty.Count;++i) {
+        RECT other=a->PendingDirty.R[i];
+        INT32 right=maximum(update.X+update.W,other.X+other.W);
+        INT32 bottom=maximum(update.Y+update.H,other.Y+other.H);
+        update.X=minimum(update.X,other.X); update.Y=minimum(update.Y,other.Y);
+        update.W=right-update.X; update.H=bottom-update.Y;
+    }
 #if TRIBOOT_SCREEN_DIAGNOSTICS
-        if(a->ScreenDebug) draw_screen_debug(a,dirty->R[i]);
-        else {
+    if(a->ScreenDebug) draw_screen_debug(a,update);
+    else
 #endif
-            draw_region(a,dirty->R[i]); draw_counter(a,seconds,dirty->R[i]); draw_status(a,dirty->R[i]);
-#if TRIBOOT_SCREEN_DIAGNOSTICS
-            debug_text(a,dirty->R[i],56,774,"F2: DISPLAY DIAGNOSTIC / G1");
-        }
-#endif
+    {
+        draw_region(a,update); draw_counter(a,seconds,update); draw_status(a,update);
     }
     draw_end=clock_us(a);
-    for(i=0;i<dirty->Count;++i) {
-        pixels+=(UINT32)dirty->R[i].W*(UINT32)dirty->R[i].H;
-        status=present_region(a,dirty->R[i]); if(EFI_ERROR(status)) break;
-    }
+    pixels=(UINT32)update.W*(UINT32)update.H;
+    status=present_region(a,update);
+    if(EFI_ERROR(status)) return status;
     end=clock_us(a);
+    a->NextFrameStart=start>~0ULL-FRAME_INTERVAL_US?~0ULL:start+FRAME_INTERVAL_US;
+    record_animation=a->PendingAnimation;
 #if TRIBOOT_SCREEN_DIAGNOSTICS
-    if(animation && !a->ScreenDebug) {
+    /* A deferred page switch remains excluded until its upload succeeds. */
+    record_animation=record_animation && !a->ScreenDebug && !a->PendingStatsExcluded;
+    if(record_animation) {
         ++a->AnimationFrames;
         a->LastDrawUs=draw_end-start; a->LastPresentUs=end-draw_end;
         a->DrawTotalUs+=a->LastDrawUs; a->PresentTotalUs+=a->LastPresentUs;
         if(a->LastDrawUs>a->MaxDrawUs) a->MaxDrawUs=a->LastDrawUs;
         if(a->LastPresentUs>a->MaxPresentUs) a->MaxPresentUs=a->LastPresentUs;
-        a->LastRects=dirty->Count; a->LastPixels=pixels;
-        if(dirty->Count>a->MaxRects) a->MaxRects=dirty->Count;
+        a->LastRects=1; a->LastPixels=pixels;
+        if(a->MaxRects<1) a->MaxRects=1;
     }
 #endif
-    if(a->Diagnostic && animation) {
+    if(a->Diagnostic && record_animation) {
         if(a->StatCount<DIAG_CAPACITY) {
-            FRAME_STAT *s=diagnostic_frames+a->StatCount++;
-            s->Timestamp=start; s->DrawUs=(UINT32)(draw_end-start); s->PresentUs=(UINT32)(end-draw_end); s->Pixels=pixels;
-            s->FocusX=selected_center(a);
-            s->Episode=a->Episode; s->CarouselIndex=a->Selection;
+            FRAME_STAT *stat=diagnostic_frames+a->StatCount++;
+            stat->Timestamp=start; stat->DrawUs=(UINT32)(draw_end-start);
+            stat->PresentUs=(UINT32)(end-draw_end); stat->Pixels=pixels;
+            stat->FocusX=selected_center(a); stat->Episode=a->Episode; stat->CarouselIndex=a->Selection;
         } else ++a->StatDropped;
     }
-    return status;
+    a->PendingDirty.Count=0; a->PendingAnimation=EFI_FALSE;
+#if TRIBOOT_SCREEN_DIAGNOSTICS
+    a->PendingStatsExcluded=EFI_FALSE;
+#endif
+    return EFI_SUCCESS;
 }
 static void rotate_selection(APP *a,INT32 direction,UINT64 now)
 {
@@ -1265,6 +1324,7 @@ static EFI_STATUS handle_key(APP *a,const EFI_KEY_DATA *data,UINT64 now,const ch
 #if TRIBOOT_SCREEN_DIAGNOSTICS
     if(key.ScanCode==SCREEN_DEBUG_SCAN_CODE || (a->ScreenDebug && (key.ScanCode==23 || key.UnicodeChar==27))) {
         a->ScreenDebug=!a->ScreenDebug; a->DebugRedraw=EFI_TRUE;
+        a->PendingStatsExcluded=EFI_TRUE;
         a->Countdown=EFI_FALSE; a->Notice=0; a->NeedsRedraw=EFI_TRUE;
         if(a->ScreenDebug) probe_gop_identity(a);
         return EFI_NOT_READY;
@@ -1311,6 +1371,7 @@ static EFI_STATUS run_picker(APP *a,const char **choice)
     tbui_snap_init(&a->Snap,clock_us(a));
     a->Tools=EFI_FALSE; a->Countdown=EFI_TRUE;
     a->LastCounter=TRIBOOT_TIMEOUT_SECONDS;
+    a->NextFrameStart=0; a->PendingDirty.Count=0; a->PendingAnimation=EFI_FALSE;
     dirty_add(a,&dirty,full); status=render_frame(a,&dirty,a->LastCounter,EFI_FALSE);
     if(EFI_ERROR(status)) return status;
     a->FirstPresentUs=a->StartupUs+clock_us(a);
@@ -1334,6 +1395,13 @@ static EFI_STATUS run_picker(APP *a,const char **choice)
                 dirty_add(a,&dirty,full); status=render_frame(a,&dirty,-1,EFI_FALSE);
                 if(EFI_ERROR(status)) return status;
                 a->DebugRedraw=EFI_FALSE;
+            } else if(a->PendingDirty.Count) {
+                status=render_frame(a,&dirty,-1,EFI_FALSE);
+                if(EFI_ERROR(status)) return status;
+            }
+            if(a->PendingDirty.Count) {
+                status=wait_active_frame(a); if(EFI_ERROR(status)) return status;
+                continue;
             }
             status=a->Boot->WaitForEvent(2,events,&event_index);
             if(EFI_ERROR(status)) return status;
@@ -1361,7 +1429,7 @@ static EFI_STATUS run_picker(APP *a,const char **choice)
 #endif
         if(EFI_ERROR(status)) return status;
         a->LastCounter=seconds; a->LastTools=a->Tools; a->NeedsRedraw=EFI_FALSE;
-        if(moving(a)) {
+        if(moving(a) || a->PendingDirty.Count) {
             status=wait_active_frame(a); if(EFI_ERROR(status)) return status;
         } else if(!got_key) {
             status=a->Boot->WaitForEvent(2,events,&event_index);
@@ -1448,7 +1516,11 @@ static EFI_STATUS cleanup(APP *a,EFI_STATUS status)
         }
 
     }
-    for(i=0;i<12;++i) status=free_surface(a,&a->Glyphs[i],status);
+    for(i=0;i<10;++i) status=free_surface(a,&a->Glyphs[i],status);
+    for(i=0;i<TBUI_LABEL_COUNT;++i) status=free_surface(a,&a->Labels[i],status);
+#if TRIBOOT_SCREEN_DIAGNOSTICS
+    for(i=0;i<TBUI_DEBUG_COUNT;++i) status=free_surface(a,&a->DebugText[i],status);
+#endif
     for(i=0;i<TBUI_STATUS_COUNT;++i) status=free_surface(a,&a->Status[i],status);
     for(i=0;i<SNAP_SHAPES;++i) status=free_surface(a,&a->SnapShape[i],status);
     status=free_surface(a,&a->Glass,status); status=free_surface(a,&a->MiniGlass,status); status=free_surface(a,&a->Tool,status);

@@ -61,8 +61,12 @@ def build():
         binaries[label]={'sha256':sha(binary),'bytes':len(b),'path':str(binary)}
     assert before=={p.name:sha(p) for p in sorted((ROOT/'src').iterdir()) if p.is_file()}
     normalized={label:hashlib.sha256(executable_bytes(Path(info['path']).read_bytes())).hexdigest() for label,info in binaries.items()}
-    assert normalized['baseline']==normalized['disabled'],'Compile-disabled executable contents differ'
-    report={'status':'COMPILED_ISOLATED','builtAt':datetime.now().astimezone().isoformat(),'sourcesSHA256':before,'compilerSHA256':sha(compiler),'binaries':binaries,'executableSHA256WithoutLinkDebugMetadata':normalized,'disabledExecutableMatchesBaseline':True,'usbWritten':False,'physicalUEFITest':False,'gpuRegistersAccessed':False}
+    # R2 intentionally changes both variants. These identity checks supplement
+    # the PE checks; behavioral validation uses tests/run_native_r2.py and the
+    # isolated QEMU/GRUB suite. Use build_r2.py for versioned source snapshots.
+    assert normalized['baseline']!=normalized['disabled'],'Candidate unexpectedly matches the older baseline'
+    assert normalized['disabled']!=normalized['diagnostic'],'Diagnostics build did not include the optional probe'
+    report={'status':'COMPILED_ISOLATED','builtAt':datetime.now().astimezone().isoformat(),'sourcesSHA256':before,'compilerSHA256':sha(compiler),'binaries':binaries,'executableSHA256WithoutLinkDebugMetadata':normalized,'baselineDiffersFromUpdatedCandidate':True,'diagnosticBuildDiffersFromDisabledCandidate':True,'usbWritten':False,'physicalUEFITest':False,'gpuRegistersAccessed':False}
     (out/'build-report.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(report,indent=2),flush=True)
 if __name__=='__main__': build()

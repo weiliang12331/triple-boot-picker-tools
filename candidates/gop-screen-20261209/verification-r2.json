@@ -1,0 +1,161 @@
+{
+  "status": "R2_ISOLATED_CANDIDATE_VERIFIED_NOT_PHYSICAL_UEFI_TESTED",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "diagnosticBinarySHA256": "3015a8c00f581b53b78a649306beb6d284fac3f39057609a0eafbab9242c98fe",
+  "diagnosticBinaryBytes": 570368,
+  "disabledBinarySHA256": "d4232efce031b100ae7d1ca1e1ba3d4832d64d045a6bc177e77c3c7ee63c2b4c",
+  "disabledBinaryBytes": 414208,
+  "buildStatus": "EFI_R2_COMPILED_AND_PE_CHECKED",
+  "nativeStatus": "NATIVE_R2_CHECKS_PASSED",
+  "nativeTests": [
+    {
+      "name": "screen_check",
+      "passed": true,
+      "testSHA256": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5",
+      "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\screen_check.execute.stdout.txt"
+    },
+    {
+      "name": "default_check",
+      "passed": true,
+      "testSHA256": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714",
+      "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\default_check.execute.stdout.txt"
+    },
+    {
+      "name": "motion_check",
+      "passed": true,
+      "testSHA256": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+      "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\motion_check.execute.stdout.txt"
+    },
+    {
+      "name": "render_check",
+      "passed": true,
+      "testSHA256": "595de7a1ac828f51c52ae8d8c32b6562eae44a5469e4ade9ac72fd4328d9d82e",
+      "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\render_check.execute.stdout.txt"
+    }
+  ],
+  "nativeScreenshotCount": 20,
+  "nativeScreenshotSHA256": {
+    "countdown_10_1024x768.png": "89a7f1dceab489d7eb07d4a8136af9803ac83dc0d0b56ba8dbeccdf94aead87d",
+    "countdown_10_1280x800.png": "4bba848b8b50044d8b00ba68b8d8a9d6764e13693c40eafdcc095b5e0034dcb4",
+    "countdown_10_1920x1080.png": "01102c33fbee10dddf187b83925391744aae576ba6f4ea16a7da14afdd8e952c",
+    "countdown_10_2560x1600.png": "a8ba8cb294c0ff057e2673b6825fbb649cfaf29e64f036726162c01d4bc1c776",
+    "countdown_15_1024x768.png": "011f0ef886067e0b5e668b63da3643c8d882bcee1fed0bd788894fb53e2adc57",
+    "countdown_15_1280x800.png": "cd7d71cb089d7cb26e4f120d8521d74756bc2792a3cf42c6c7e64d465a4599e4",
+    "countdown_15_1920x1080.png": "4556f8c8559abaa4523e0bc8463e8420078d78eec50dddae7fb39111f49acc35",
+    "countdown_15_2560x1600.png": "a5e34a26f9d7773a65a4ef12a4bd0c278df613416ca602f0fe2e118015a989cf",
+    "countdown_1_1024x768.png": "836ef8490165e5d3394f5caca9490925aa8d62ea997508aba700ea162021309e",
+    "countdown_1_1280x800.png": "0d18d1b49ea5ae13d954bf16f455d3ea8fdacdd91d817af1e6f689c9a6d44494",
+    "countdown_1_1920x1080.png": "88c641ce46042be42830b69f446f548c8ba4242da3764c6a98b1ed25b17dfa0e",
+    "countdown_1_2560x1600.png": "f9913fd34653f260a3c9a653c197c9ae06d8a61d2ca5086127f3838b51cab0a1",
+    "countdown_9_1024x768.png": "32c7015367056215c785b691eb98b657c7aa7a8b476a9776b369168b89381634",
+    "countdown_9_1280x800.png": "34082facf3f23fb402708b11a73524881c2b67766ff09f2f0bd1be1b7f17529d",
+    "countdown_9_1920x1080.png": "29efc2b919311d843a149ec9088f1927623ffceaa6f1bdb2fea8dd97b62c944c",
+    "countdown_9_2560x1600.png": "f59115525c419f484ba07665fd515c38bb19de7d2e65f6938926942522bf54f3",
+    "countdown_cancelled_1024x768.png": "6c6c7ee2eef6621c2814b28db38c62f3bf9ba9482b00d3410ac8ede18f037e1a",
+    "countdown_cancelled_1280x800.png": "f638d6601c559bf28f5ee1eec7225dc45e8a32698368a623974a36390a2977c1",
+    "countdown_cancelled_1920x1080.png": "a4b3ba6cfbdc611f7386da8241759431ae31589588b39597408b37496b5c1853",
+    "countdown_cancelled_2560x1600.png": "f08d41f86e066ad2eb6b323c88b49a005bc66112976935bebe0a6b351b05074a"
+  },
+  "qemuStatus": "QEMU_DIAGNOSTIC_AND_SAVE_PASSED",
+  "qemuBinarySHA256": "3015a8c00f581b53b78a649306beb6d284fac3f39057609a0eafbab9242c98fe",
+  "grubStatus": "PASSED",
+  "grubCases": [
+    {
+      "case": "save-escape",
+      "status": "PASSED"
+    },
+    {
+      "case": "enter-windows",
+      "status": "PASSED"
+    },
+    {
+      "case": "timeout-ubuntu",
+      "status": "PASSED"
+    },
+    {
+      "case": "tools-firpe",
+      "status": "PASSED"
+    },
+    {
+      "case": "main-firpe",
+      "status": "PASSED"
+    }
+  ],
+  "evidenceFileSHA256": {
+    "build-report.json": "abb03df7a31d8459b2c63e9529fde16a62acfe4d8303aae593c8a7e002f2cd37",
+    "native-report.json": "29039c7c74ee35aedd1f25485ea3584de651063532dca588570cb7a3a3b3dbe9",
+    "qemu-report.json": "bfa85324bfde60eb4a91956f33d9230b70266530a8165fcdba8b21ff6a5b763f",
+    "grub-report.json": "a711aea909fa6bbadf6aa681f53c61c7b2db3a2325b2c5911131f48ec25db4f6"
+  },
+  "usbWritten": false,
+  "physicalUEFITest": false,
+  "vsyncImplemented": false,
+  "gpuRegistersAccessed": false,
+  "internalDiskWritten": false,
+  "BCDChanged": false,
+  "NVRAMChanged": false,
+  "bootOrderChanged": false,
+  "limitations": [
+    "本报告只证明RAM原生回归与隔离QEMU/GRUB行为，不证明本机实体UEFI画面或面板刷新行为。",
+    "GOP Blt不提供垂直同步保证；未访问GPU寄存器或测量扫描线。",
+    "没有写入实体U盘；任何实体部署或启动仍须遵循有效授权及保留回滚的操作流程。"
+  ],
+  "deliverableFilesSHA256": {
+    "evidence/build-report.json": "abb03df7a31d8459b2c63e9529fde16a62acfe4d8303aae593c8a7e002f2cd37",
+    "evidence/grub-report.json": "a711aea909fa6bbadf6aa681f53c61c7b2db3a2325b2c5911131f48ec25db4f6",
+    "evidence/native-logs/default_check.compile.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/default_check.compile.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/default_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/default_check.execute.stdout.txt": "1a9ed60ea915d3efdea02373d04cb417dcfc8a2f3dd2886800cf5cf45acdc83f",
+    "evidence/native-logs/motion_check.compile.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/motion_check.compile.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/motion_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/motion_check.execute.stdout.txt": "c5eba7788b8f1a7da5e3d682cc86d53c68fcab29cbf31769dd3a538d382618c3",
+    "evidence/native-logs/render_check.compile.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/render_check.compile.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/render_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/render_check.execute.stdout.txt": "74e9ef953dab3bd52b57f273702f2f85296a2845919613bba34fb7a808296e9f",
+    "evidence/native-logs/screen_check.compile.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/screen_check.compile.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/screen_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evidence/native-logs/screen_check.execute.stdout.txt": "6a62ba992dad9693a90247d4388c3060c2935426d860a2e354e2006f67f27f94",
+    "evidence/native-report.json": "29039c7c74ee35aedd1f25485ea3584de651063532dca588570cb7a3a3b3dbe9",
+    "evidence/qemu-report.json": "bfa85324bfde60eb4a91956f33d9230b70266530a8165fcdba8b21ff6a5b763f",
+    "Picker-R2.efi": "3015a8c00f581b53b78a649306beb6d284fac3f39057609a0eafbab9242c98fe",
+    "README.md": "3a4df563826de8553f493880b123682ab04a86e23505c67f5a130539d3d9293a",
+    "screenshots/after-save.png": "83c8103a4bec5cec972b052c687ce2b977528c9adc7521074526176a56908399",
+    "screenshots/countdown_10_1024x768.png": "89a7f1dceab489d7eb07d4a8136af9803ac83dc0d0b56ba8dbeccdf94aead87d",
+    "screenshots/countdown_10_1280x800.png": "4bba848b8b50044d8b00ba68b8d8a9d6764e13693c40eafdcc095b5e0034dcb4",
+    "screenshots/countdown_10_1920x1080.png": "01102c33fbee10dddf187b83925391744aae576ba6f4ea16a7da14afdd8e952c",
+    "screenshots/countdown_10_2560x1600.png": "a8ba8cb294c0ff057e2673b6825fbb649cfaf29e64f036726162c01d4bc1c776",
+    "screenshots/countdown_15_1024x768.png": "011f0ef886067e0b5e668b63da3643c8d882bcee1fed0bd788894fb53e2adc57",
+    "screenshots/countdown_15_1280x800.png": "cd7d71cb089d7cb26e4f120d8521d74756bc2792a3cf42c6c7e64d465a4599e4",
+    "screenshots/countdown_15_1920x1080.png": "4556f8c8559abaa4523e0bc8463e8420078d78eec50dddae7fb39111f49acc35",
+    "screenshots/countdown_15_2560x1600.png": "a5e34a26f9d7773a65a4ef12a4bd0c278df613416ca602f0fe2e118015a989cf",
+    "screenshots/countdown_1_1024x768.png": "836ef8490165e5d3394f5caca9490925aa8d62ea997508aba700ea162021309e",
+    "screenshots/countdown_1_1280x800.png": "0d18d1b49ea5ae13d954bf16f455d3ea8fdacdd91d817af1e6f689c9a6d44494",
+    "screenshots/countdown_1_1920x1080.png": "88c641ce46042be42830b69f446f548c8ba4242da3764c6a98b1ed25b17dfa0e",
+    "screenshots/countdown_1_2560x1600.png": "f9913fd34653f260a3c9a653c197c9ae06d8a61d2ca5086127f3838b51cab0a1",
+    "screenshots/countdown_9_1024x768.png": "32c7015367056215c785b691eb98b657c7aa7a8b476a9776b369168b89381634",
+    "screenshots/countdown_9_1280x800.png": "34082facf3f23fb402708b11a73524881c2b67766ff09f2f0bd1be1b7f17529d",
+    "screenshots/countdown_9_1920x1080.png": "29efc2b919311d843a149ec9088f1927623ffceaa6f1bdb2fea8dd97b62c944c",
+    "screenshots/countdown_9_2560x1600.png": "f59115525c419f484ba07665fd515c38bb19de7d2e65f6938926942522bf54f3",
+    "screenshots/countdown_cancelled_1024x768.png": "6c6c7ee2eef6621c2814b28db38c62f3bf9ba9482b00d3410ac8ede18f037e1a",
+    "screenshots/countdown_cancelled_1280x800.png": "f638d6601c559bf28f5ee1eec7225dc45e8a32698368a623974a36390a2977c1",
+    "screenshots/countdown_cancelled_1920x1080.png": "a4b3ba6cfbdc611f7386da8241759431ae31589588b39597408b37496b5c1853",
+    "screenshots/countdown_cancelled_2560x1600.png": "f08d41f86e066ad2eb6b323c88b49a005bc66112976935bebe0a6b351b05074a",
+    "screenshots/main-firpe-focus.png": "622148a63b550bd16aaea4e3dd4f947431e8e8c79d7e3fe9fbc68138a1ded701",
+    "screenshots/qemu-diagnostic.png": "a993ab7925cc2171c2c36ab3b0e70856f245c29dc3411dbac0e65834825815ee",
+    "screenshots/tools-firpe-index-2.png": "dd2e0d70dda7d7d221faf0bf7c65df991d668395941ebb6d7f7ffda3e34c1be5"
+  }
+}

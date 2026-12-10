@@ -1,0 +1,4 @@
+# Source, test snapshots and evidence use raw-byte SHA256 on Windows.
+# Preserve their exact bytes; accept CRLF as a valid line ending in diff checks.
+* -text whitespace=cr-at-eol
+*.png binary

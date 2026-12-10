@@ -1,48 +1,50 @@
-# GOP 屏幕诊断候选 G1
+# 三系统图形菜单 R2
 
-这是定位三系统菜单实机切换闪动的诊断候选，不是已证明消除撕裂的同步修复。发布基线位于 `releases/five-item-picker-20261209`。2026-12-10 已将 G1 写入授权 SanDisk 的 `EFI/TribootSnap/Picker.efi` 并通过无缓冲读回；保留旧程序备份，尚未执行实机 UEFI 画面验证。
+R2 修正主菜单文字、倒计时和帧提交调度，保留五项轮播、三项工具菜单、Ctrl+Enter 保存默认系统与 F2 诊断页。该版本已通过原生回归、两个 EFI 变体的隔离编译、QEMU 诊断与保存测试，以及 GRUB 五项集成验证；结果由 `verification-r2.json` 及其原始证据给出。R2 尚无本机实体 UEFI 画面证据，不能据此宣称实机闪动已经消失。
 
-保留五项平滑轮播、三项工具菜单和 Ctrl+Enter 保存默认系统。按 F2 打开诊断页并取消自动启动；诊断页内 Enter、Ctrl+Enter、方向键不会启动或保存，F2 或 Esc 返回原菜单。返回后可正常保存、启动和退出。普通实机 F2 不启用串口端口读写。
+## 本轮行为
 
-页面显示实际使用的 GOP 及其 PCI 关联方式、PCI ID、地址、显示模式、EDID 尺寸和动画 RAM 绘制/GOP Blt 提交耗时。只读取 PCI 配置偏移 0、8 和 GetLocation；没有 BAR/MMIO、GPU 寄存器、显卡属性或中断写入，不测量活动管线、扫描线、面板帧率，也不保证垂直同步。
+- 主菜单移除英文 F2 诊断提示。系统产品名保留 Windows、macOS、Ubuntu、FirPE，工具入口显示“工具”；工具页标签为“安装/修复”“安全图形”“FirPE”。标签与中文状态使用抗锯齿字模，不覆盖 FirPE 图标内的 PE 标识。
+- 首帧完整显示后开始完整 15 秒倒计时，整行显示“15 秒后自动启动”。个位数显示“9”“1”，没有前导零；任意有效按键取消倒计时并清除整行。
+- `render_frame()` 统一执行 16,667 微秒的帧预算。预算未到时保留待绘区域；到点后先完成一个包围矩形的 RAM 合成，再调用一次 GOP Blt。终帧即使运动已经结束也会补传。
+- 当前显示模式与目标模式相同时跳过 `SetMode`；EDID 与固定偏好重复时不会对失败模式重复尝试。退出仅在模式实际改变时恢复原模式。
+- F2 进入诊断页并取消倒计时，F2 或 Esc 返回。页内 Enter、Ctrl+Enter 和方向键不启动或保存；延期的进入/返回全屏帧不会污染动画统计，Blt 失败后排除标志持续到成功上传。
 
-设备关联先尝试同 GOP 句柄，再经该句柄设备路径找到 PCI 控制器。若控制台使用 GOP 代理，仅在枚举完整且有唯一一个 GOP 与当前帧缓冲地址、大小、模式、步长、格式全部相同时查询其 PCI 身份，页面单独标为 GOP alias；无法证明或存在歧义时显示 UNKNOWN，不选择任意 GPU。
+普通实机 F2 不启用串口端口读写。GOP/PCI 关联按同句柄、设备路径控制器、唯一相同帧缓存 GOP 依次核对；不确定时显示“未知”。诊断页只读取 PCI 配置身份与位置，不访问 BAR/MMIO 或 GPU 寄存器，不测量扫描线、活动显示管线或面板帧率。GOP Blt 没有垂直同步保证。
 
-## 实机取证
+## 当前验证
 
-1. 从该候选启动，底部应显示 `F2: DISPLAY DIAGNOSTIC / G1`。
-2. 初始先按 F2 拍下整个诊断页，确认 PCI ID、PCI LINK、MODE、EDID。
-3. F2 返回；单次左右切换、连续左右切换、快速反向各做几次。
-4. 等轮播停稳后按 F2，再拍下 DRAW US、BLT US、RECTS、PIXELS 所在完整页面。
-5. Esc 返回菜单；Esc 的菜单原有行为继续生效。仅按方向键和 F2 不改变保存的默认系统。实机取证时无需 Ctrl+Enter。
+冻结的 `src/picker.c` SHA256：
 
-记录中的微秒值使用启动时校准的 TSC。统计只包含菜单动画渲染，排除了诊断页和从诊断页返回的全屏重绘；它反映 CPU/固件调用耗时，不能直接换算为面板刷新率。看到本页也不等于确认活动显示管线。
+```text
+afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878
+```
 
-## 已通过验证
+- Zig 0.14.1、`x86_64-uefi`、O2、Wall/Wextra/Werror；诊断开启/关闭两个变体均通过 PE32+、EFI 子系统、入口可执行与无外部导入检查。R2 两个变体都含行为修正，不再要求关闭诊断后等同旧 G1/发布基线。
+- 原生四项编译和执行全部返回 0：35 个元数据/输入隔离/绘制边界案例、54 个默认项/失败案例、26 组运动案例，以及四分辨率 compositor 回归。
+- compositor：64,239 项断言、2,808 帧、17,189,092,632 次像素比较，0 失败。360 次提交间隔检查的最小值为 16,667 微秒；440 次延期、32 次空输入刷新。Blt 总数还包含失败重试与直接边界测试，不能用它除以帧数推断一次动画帧的提交次数。
+- 新增覆盖：11 个分离脏矩形不丢失；EDID 与固定偏好重复的失败模式只尝试一次；诊断进入/返回的预算延期与 Blt 失败重试、统计恢复。
+- 实际 C compositor 与 GOP RAM 上传导出的 20 张 PNG：1024×768、1280×800、1920×1080、2560×1600，各含 15/10/9/1 秒和取消状态。PNG 仅由原始 PPM 无损转换，不是浏览器重绘或实体屏幕照片。
 
-- Zig 0.14.1、x86_64-uefi、O2、Wall/Wextra/Werror 编译。
-- 关闭屏幕诊断后，去除 PE 链接时间和调试标识的可执行内容与基线完全一致。
-- 35 个元数据关联、歧义拒绝、按键隔离及绘制边界案例。
-- 54 个默认项/失败处理案例，26 组运动检查、2,780,875 项断言。
-- 四种分辨率、2644 帧、47,658 项 RAM/实际提交图像对照断言，0 失败。
-- 实际候选 EFI 的隔离 QEMU：五项双向轮播和反向输入、F2 显示、16 秒停留不启动、页内按键隔离、返回后保存 macOS 默认、退出和 FAT 环境块读回通过。
-- QEMU 中通过唯一相同帧缓冲 GOP alias 识别模拟 PCI `1234:1111`，不能用于推断本机显卡身份或证明实机闪动消失。
-- 真实 GRUB → 候选 EFI → GRUB 包装层的五项集成验证全部通过：保存后 Esc 返回、单次 Windows 分派、Ubuntu 超时分派、工具页 FirPE 和主菜单 FirPE；环境块中的单次选择均被清除，持久默认值符合预期。该验证以桩替代实际 OS 加载，未连接宿主磁盘、实体 U 盘或网络，也不是实机画面验证。
+原生与构建报告包含源码、测试、编译器及素材哈希；通过门槛要求运行后源码与快照相同、发布基线与只读素材保持原样。首次直接使用深层路径 Zig 的 AccessDenied 与首次 D 盘 QEMU 输出失败均保留为环境失败记录，不计作通过，也不冒充 EFI 行为失败。
 
-最终 GRUB 原始报告 SHA256 为 `5de66cd25c24bb5bcf31b7736d56d28b8ad24f82ea19a3833ba954ef156d8bdc`。`finalize.py` 在打包前核对准确的五个用例、源码与二进制哈希、配置哈希和隔离条件，交付包中的 `evidence/` 保留构建、原生、QEMU 与 GRUB 原始 JSON。`verification.json` 保存对应摘要和证据哈希；`SHA256SUMS.txt` 覆盖交付文件，ZIP 生成后逐文件回读核对。
+## 重建和本地验证
 
-源码和结果绑定见 `verification.json`。候选二进制 SHA256：`b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d`，400384 字节。
+所有 PowerShell 包装脚本要求 PowerShell 7。默认工具路径绑定当前工作站既有的 Zig/QEMU/OVMF 和只读素材，可通过 Python 参数调整；不下载依赖。源码与缓存按新建 ASCII run 目录隔离，已存在的 run-id 会拒绝覆盖。
 
-## U 盘部署与回读
+```powershell
+# 在此候选目录执行；请使用 PowerShell 7
+.\tests\invoke_r2.ps1 -Task build -RunId <新的构建标识>
+.\tests\invoke_r2.ps1 -Task native -RunId <新的原生标识>
+.\tests\verify_r2.ps1 -BuildReport <通过的build-report.json>
+```
 
-授权 SanDisk 的设备序列号、GPT 分区和卷身份均在写入前后复核。`patch_usb.py --prepare` 只在本地备份，`--apply` 仅替换已限定哈希的菜单程序；运行日志存在时拒绝重放。部署回执确认 831 个受保护文件中仅程序改变，其他 830 个与 Windows 默认项环境块保持原样，未改内部磁盘、BCD、NVRAM 或启动顺序，也未重启宿主。
+`build_r2.py` 构建两个 EFI；`tests/run_native_r2.py` 使用当前候选 render oracle 和发布基线的默认项/运动测试。`tests/verify_r2.ps1` 先核对当前源码与构建哈希，仅更新候选目录内的 stage，然后调用 `tests/run_qemu.py` 和 `tests/run_grub.py`。QEMU 使用既有 LocalLow ASCII 输出根目录、新 FAT 镜像、私有 OVMF 变量和 localhost QMP，无宿主磁盘、实体 USB 或网络。GRUB 的五个用例为保存后退出、Windows 单次分派、Ubuntu 超时分派、工具页 FirPE、主菜单 FirPE，实际 OS 加载均使用分派桩。
 
-旧程序保存在 U 盘的 `triboot-backup-g1-20261210/Picker.efi.before-G1`，本地 `usb-g1-backup/` 同时保留程序和默认项备份用于回滚。`usb-readback/` 是无缓冲读取的四文件快照；部署后的隔离验证只使用该本地快照和 OS 分派桩，结果记录于 `usb-readback-grub-report.json`。它不等同于从实体 U 盘启动，也不能证明闪动已经消失。
+`finalize_r2.py` 接收本轮 build/native/QEMU/GRUB 四份报告，核对源码、二进制、测试、图片及隔离条件后生成 EFI、20 张截图、原始 JSON/日志和 SHA256 清单；ZIP 按文件集合、CRC 与逐文件 SHA256 回读核对。生成二进制、第三方工具、缓存和大型测试镜像不纳入 Git。
 
-最终交付包在 `evidence/` 中包含部署回执和读回 GRUB 报告。读回副本的五个用例全部通过，原始报告 SHA256 为 `4702cad7e95b6f73098d99030c113a70bd8bd3fb693fc1752381ff7d42e5200d`。`finalize.py` 会核对部署前证据哈希、准确的五个读回用例、读回程序/素材/配置/默认项，并限制归档文件集合；重新生成的 `verification.json` 明确标记 `usbWritten=true`、`physicalUEFITest=false` 和 `vsyncImplemented=false`，保留 `preDeploymentVerificationSHA256` 关联原部署记录，部署计划与回执不改写。
+## 部署状态与历史
 
-## 构建与验证
+R2 的真实部署状态只以 `verification-r2.json` 和对应 R2 部署回执为准；本地 stage 更新及隔离 FAT 镜像测试不等于写入实体 U 盘。实体画面验收需从对应版本启动，检查单次/连续/快速反向切换及 F2 诊断页，记录完整画面；不能用 CPU 耗时推算面板刷新率。
 
-脚本默认使用既有本地 Zig/QEMU/OVMF 和真实素材快照；不会下载依赖或访问实体磁盘。`build.py --tools <工具目录> --output <ASCII输出目录>` 建立私有编译器副本和缓存，编译基线、关闭诊断、开启诊断三个变体。`tests/run_native.py` 运行 RAM-only 检查；`tests/run_qemu.py --binary <候选EFI> --assets <本地素材>` 只连接新建 FAT 镜像、私有 OVMF 变量和 localhost QMP，不连接宿主磁盘或网络。默认路径是当前工作站的历史资源位置，可在其他工作站调整后使用。
-
-生成二进制、第三方工具、缓存和大型测试镜像不纳入 Git。源码审阅发现的诊断页返回统计污染、GOP 枚举不完整误判唯一和失败 alias 的关联标签均已修正并有回归检查。
+`verification.json`、`finalize.py`、`patch_usb.py` 与 `usb-readback-grub-report.json` 属于 G1 历史证据/一次性部署工具，绑定旧二进制 `b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d`。G1 曾写入授权 SanDisk 并完成无缓冲读回和五项读回副本测试；该事实不能转用为 R2 已部署或实机修复证明。旧 G1 回滚备份仍有恢复用途，保留至后续部署及实机验收完成。

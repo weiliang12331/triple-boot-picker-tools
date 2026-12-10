@@ -1,0 +1,466 @@
+{
+  "status": "NATIVE_R2_CHECKS_PASSED",
+  "startedAt": "2026-12-10T01:06:57.597455+00:00",
+  "runDirectory": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+  "tests": [
+    {
+      "name": "screen_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gop-screen-20261209\\tests\\screen_check.c",
+      "testSHA256": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\snapshot\\tests\\screen_check.c",
+          "-o",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screen_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:06:58.118850+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\screen_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\screen_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 11.5,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screen_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:09.621269+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\screen_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\screen_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.047,
+        "stdoutSHA256": "6a62ba992dad9693a90247d4388c3060c2935426d860a2e354e2006f67f27f94",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "1fbc19097d4da3ef27d581bc659a0004ea2245dcf988df5150f4789026180d63",
+      "passed": true
+    },
+    {
+      "name": "default_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\releases\\five-item-picker-20261209\\native-tests\\default_check.c",
+      "testSHA256": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\snapshot\\tests\\default_check.c",
+          "-o",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\default_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:09.660237+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\default_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\default_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.5,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\default_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:12.159987+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\default_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\default_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.015,
+        "stdoutSHA256": "1a9ed60ea915d3efdea02373d04cb417dcfc8a2f3dd2886800cf5cf45acdc83f",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "78cd901f442562fae9dc47b6f06d076cabe73cf8f43d392a1e4b8bbb932b0f93",
+      "passed": true
+    },
+    {
+      "name": "motion_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\releases\\five-item-picker-20261209\\native-tests\\motion_check.c",
+      "testSHA256": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\snapshot\\tests\\motion_check.c",
+          "-o",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\motion_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:12.179054+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\motion_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\motion_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.578,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\motion_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:14.760170+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\motion_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\motion_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.282,
+        "stdoutSHA256": "c5eba7788b8f1a7da5e3d682cc86d53c68fcab29cbf31769dd3a538d382618c3",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "290db0fa48c347d2384a5d6d033aa2055cc2488451d6800197411fcf12fbe00f",
+      "passed": true
+    },
+    {
+      "name": "render_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gop-screen-20261209\\tests\\render_check.c",
+      "testSHA256": "595de7a1ac828f51c52ae8d8c32b6562eae44a5469e4ade9ac72fd4328d9d82e",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\snapshot\\tests\\render_check.c",
+          "-o",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\render_check.exe"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:15.045083+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\render_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\render_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.828,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\render_check.exe",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\assets.bin",
+          "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots"
+        ],
+        "cwd": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556",
+        "startedAt": "2026-12-10T01:07:17.885156+00:00",
+        "stdout": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\render_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\logs\\render_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 36.813,
+        "stdoutSHA256": "74e9ef953dab3bd52b57f273702f2f85296a2845919613bba34fb7a808296e9f",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "44968a47ce25f1a5eb4d0c23ece1cc1a9d68c00ffb5ab33860c116ecb6c723b2",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1024x768.ppm",
+      "ppmSHA256": "1648f40a15580233827c03e2769d8cc534e87bd802514866b66533ff22f1adc5",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1024x768.png",
+      "pngSHA256": "89a7f1dceab489d7eb07d4a8136af9803ac83dc0d0b56ba8dbeccdf94aead87d",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1280x800.ppm",
+      "ppmSHA256": "9c6a14825ab0b3b2a043c65a58c3ff5edb3a4299afe41f2c3a802a173176d3e8",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1280x800.png",
+      "pngSHA256": "4bba848b8b50044d8b00ba68b8d8a9d6764e13693c40eafdcc095b5e0034dcb4",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1920x1080.ppm",
+      "ppmSHA256": "bee22f01510c1602462fc3a9e03374f5a1025a11efe974aedeb85aba3a5cfc42",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_1920x1080.png",
+      "pngSHA256": "01102c33fbee10dddf187b83925391744aae576ba6f4ea16a7da14afdd8e952c",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_2560x1600.ppm",
+      "ppmSHA256": "849e2a1ed640257d6b963716f193a869eebfde5f861464eb76c5d6d19ae6f770",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_10_2560x1600.png",
+      "pngSHA256": "a8ba8cb294c0ff057e2673b6825fbb649cfaf29e64f036726162c01d4bc1c776",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1024x768.ppm",
+      "ppmSHA256": "8b245f10c9f11da1b49c1028da2413184305388ac8c2cb2078a37115f12731b4",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1024x768.png",
+      "pngSHA256": "011f0ef886067e0b5e668b63da3643c8d882bcee1fed0bd788894fb53e2adc57",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1280x800.ppm",
+      "ppmSHA256": "b7d25de27a1e4427a91afb4393ceddb8dc0031a23f2c43ba0b08d545904059dd",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1280x800.png",
+      "pngSHA256": "cd7d71cb089d7cb26e4f120d8521d74756bc2792a3cf42c6c7e64d465a4599e4",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1920x1080.ppm",
+      "ppmSHA256": "96ab1564d19de5086cfd8909afcfa20fef2540c2634589e02a719e92e505bd88",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_1920x1080.png",
+      "pngSHA256": "4556f8c8559abaa4523e0bc8463e8420078d78eec50dddae7fb39111f49acc35",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_2560x1600.ppm",
+      "ppmSHA256": "5439ceaee9214e20c81d946c059ed1c505d5173f64be75f24cbbf025fc4b2dbd",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_15_2560x1600.png",
+      "pngSHA256": "a5e34a26f9d7773a65a4ef12a4bd0c278df613416ca602f0fe2e118015a989cf",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1024x768.ppm",
+      "ppmSHA256": "65c111afd9e27b35a3f3a0b839c1f6956b4a5ea7dccc69b7ef2c059bb3514586",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1024x768.png",
+      "pngSHA256": "836ef8490165e5d3394f5caca9490925aa8d62ea997508aba700ea162021309e",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1280x800.ppm",
+      "ppmSHA256": "17eec4e107008f9de2799aa0ff874c54e616f571189df0c632eb3e8b97dd2cc5",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1280x800.png",
+      "pngSHA256": "0d18d1b49ea5ae13d954bf16f455d3ea8fdacdd91d817af1e6f689c9a6d44494",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1920x1080.ppm",
+      "ppmSHA256": "dd9cc6a1ccdc00ab3acd64d0ffb341514fb3078ce6b40b0368194107092f399a",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_1920x1080.png",
+      "pngSHA256": "88c641ce46042be42830b69f446f548c8ba4242da3764c6a98b1ed25b17dfa0e",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_2560x1600.ppm",
+      "ppmSHA256": "e7e2c0d1cf8fae309ed241f5477bd5e834adf7f5e8d48a29bffe4a9a5f1c2131",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_1_2560x1600.png",
+      "pngSHA256": "f9913fd34653f260a3c9a653c197c9ae06d8a61d2ca5086127f3838b51cab0a1",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1024x768.ppm",
+      "ppmSHA256": "b6586c7e34e0cd6494966a5cf9987771c3418a7efeab0a0f15c65aeb3be470d5",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1024x768.png",
+      "pngSHA256": "32c7015367056215c785b691eb98b657c7aa7a8b476a9776b369168b89381634",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1280x800.ppm",
+      "ppmSHA256": "f44e776641df5856b1417cc38e261166287470f5684d4be85157fecd52f42807",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1280x800.png",
+      "pngSHA256": "34082facf3f23fb402708b11a73524881c2b67766ff09f2f0bd1be1b7f17529d",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1920x1080.ppm",
+      "ppmSHA256": "1881b31400aa0b9c8babaad82f4e3963b768d480b0016b42b32ce1ae5950f55f",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_1920x1080.png",
+      "pngSHA256": "29efc2b919311d843a149ec9088f1927623ffceaa6f1bdb2fea8dd97b62c944c",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_2560x1600.ppm",
+      "ppmSHA256": "0a8a5eb72c1359d2d9f740d9b7b33e42f7deea5deb0498553016610420ea1bd7",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_9_2560x1600.png",
+      "pngSHA256": "f59115525c419f484ba07665fd515c38bb19de7d2e65f6938926942522bf54f3",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1024x768.ppm",
+      "ppmSHA256": "f49d9ca90fbfe95c518131881bb683c23024ab5088c362d7b793094492836cd2",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1024x768.png",
+      "pngSHA256": "6c6c7ee2eef6621c2814b28db38c62f3bf9ba9482b00d3410ac8ede18f037e1a",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1280x800.ppm",
+      "ppmSHA256": "2b32248857c00a148e675a0d229e36a3d56c22e242579cc8143f9812604a1495",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1280x800.png",
+      "pngSHA256": "f638d6601c559bf28f5ee1eec7225dc45e8a32698368a623974a36390a2977c1",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1920x1080.ppm",
+      "ppmSHA256": "341278e3b31e235c5b2abb671e860f2d7193b169669bd138546398e2f16d7b3d",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_1920x1080.png",
+      "pngSHA256": "a4b3ba6cfbdc611f7386da8241759431ae31589588b39597408b37496b5c1853",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_2560x1600.ppm",
+      "ppmSHA256": "90a1397f1b928dfa664f1a56c91a42630d1d5807c30a90c5a0e42302e19f3bab",
+      "png": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\screenshots\\countdown_cancelled_2560x1600.png",
+      "pngSHA256": "f08d41f86e066ad2eb6b323c88b49a005bc66112976935bebe0a6b351b05074a",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    }
+  ],
+  "physicalUEFITest": false,
+  "gpuRegistersAccessed": false,
+  "usbWritten": false,
+  "baselineModified": false,
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "baselineSHA256": {
+    "render_check.c": "58a60e788b4a06857e7caca247a7e49108994a19eab0ece68147430ca6c70d14",
+    "motion_check.c": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+    "default_check.c": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714"
+  },
+  "compiler": "D:\\DSH\\r2-picker-build-20261210\\native\\r2-final-20261210-090556\\zig.exe",
+  "compilerSHA256": "1ddf230367e07738c4a769eae66c1db7469e37bd520e81c86356453d0db2b9fd",
+  "python": "C:\\Users\\Administrator\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "pythonVersion": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "utf8Mode": 1,
+  "assetOriginalPath": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\usb-snap-menu-20261209\\stage\\EFI\\TribootSnap\\assets.bin",
+  "assetSHA256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0",
+  "expectedScreenshotCount": 20,
+  "screenshotMatrixComplete": true,
+  "snapshotSHA256": {
+    "src/choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "src/efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "src/gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "src/motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "src/picker.c": "afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878",
+    "src/screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "src/snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "src/ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "src/ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0",
+    "tests/baseline_render_check.c": "58a60e788b4a06857e7caca247a7e49108994a19eab0ece68147430ca6c70d14",
+    "tests/default_check.c": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714",
+    "tests/invoke_r2.ps1": "a6e1e3920e43b533bd421e9c3de7844f540a46fb28eea93f3679446b8a4a5cf1",
+    "tests/motion_check.c": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+    "tests/r2_support.py": "d2036ec896b021f3c88f3574b50ce35636b7d8d6bfaece5cfad6df5370e36176",
+    "tests/render_check.c": "595de7a1ac828f51c52ae8d8c32b6562eae44a5469e4ade9ac72fd4328d9d82e",
+    "tests/run_native_r2.py": "edb8906e1d09caf85b438b9d3b5661c00d1ddb05a5493653adddf9a7b6792bdc",
+    "tests/screen_check.c": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5"
+  },
+  "liveSourcesSHA256After": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "liveSourcesMatchSnapshot": true,
+  "baselineUnchanged": true,
+  "assetUnchanged": true,
+  "finishedAt": "2026-12-10T01:07:56.384633+00:00"
+}

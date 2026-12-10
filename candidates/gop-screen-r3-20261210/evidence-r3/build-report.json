@@ -1,0 +1,237 @@
+{
+  "status": "EFI_R3_COMPILED_AND_PE_CHECKED",
+  "startedAt": "2026-12-10T15:30:57.582289+00:00",
+  "runDirectory": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329",
+  "binaries": {
+    "diagnostic": {
+      "diagnostics": 1,
+      "path": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\diagnostic\\Picker.efi",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\zig.exe",
+          "cc",
+          "-target",
+          "x86_64-uefi",
+          "-std=c11",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-mno-red-zone",
+          "-fshort-wchar",
+          "-mno-stack-arg-probe",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-nostdlib",
+          "-Wl,--entry,efi_main",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\snapshot\\src\\picker.c",
+          "-o",
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\diagnostic\\Picker.efi"
+        ],
+        "cwd": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329",
+        "startedAt": "2026-12-10T15:30:58.024539+00:00",
+        "stdout": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\logs\\diagnostic.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\logs\\diagnostic.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 4.297,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "bytes": 570880,
+      "sha256": "7e4bb9366079a79a8f52f4e58839b68d33786841147a2add58d4c0411c562532",
+      "pe": {
+        "machine": "x86_64",
+        "optionalMagic": "0x20b",
+        "subsystem": 10,
+        "entryRVA": 39888,
+        "imageBytes": 581632,
+        "importDirectory": [
+          0,
+          0
+        ],
+        "delayImportDirectory": [
+          0,
+          0
+        ],
+        "sections": [
+          {
+            "name": ".text",
+            "rva": 4096,
+            "virtualBytes": 60956,
+            "rawBytes": 61440,
+            "rawOffset": 1024,
+            "characteristics": 1610612768
+          },
+          {
+            "name": ".data",
+            "rva": 65536,
+            "virtualBytes": 507384,
+            "rawBytes": 507392,
+            "rawOffset": 62464,
+            "characteristics": 3221225536
+          },
+          {
+            "name": ".pdata",
+            "rva": 573440,
+            "virtualBytes": 396,
+            "rawBytes": 512,
+            "rawOffset": 569856,
+            "characteristics": 1073741888
+          },
+          {
+            "name": ".reloc",
+            "rva": 577536,
+            "virtualBytes": 192,
+            "rawBytes": 512,
+            "rawOffset": 570368,
+            "characteristics": 1107296320
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    },
+    "disabled": {
+      "diagnostics": 0,
+      "path": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\disabled\\Picker.efi",
+      "compile": {
+        "command": [
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\zig.exe",
+          "cc",
+          "-target",
+          "x86_64-uefi",
+          "-std=c11",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-mno-red-zone",
+          "-fshort-wchar",
+          "-mno-stack-arg-probe",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-nostdlib",
+          "-Wl,--entry,efi_main",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=0",
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\snapshot\\src\\picker.c",
+          "-o",
+          "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\disabled\\Picker.efi"
+        ],
+        "cwd": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329",
+        "startedAt": "2026-12-10T15:31:02.325828+00:00",
+        "stdout": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\logs\\disabled.compile.stdout.txt",
+        "stderr": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\logs\\disabled.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "bytes": 414208,
+      "sha256": "e0dec3b541ef27eb13c2c305cddfa9d2ee1d1c51c8499d51017aacc1429afc6b",
+      "pe": {
+        "machine": "x86_64",
+        "optionalMagic": "0x20b",
+        "subsystem": 10,
+        "entryRVA": 37296,
+        "imageBytes": 425984,
+        "importDirectory": [
+          0,
+          0
+        ],
+        "delayImportDirectory": [
+          0,
+          0
+        ],
+        "sections": [
+          {
+            "name": ".text",
+            "rva": 4096,
+            "virtualBytes": 48067,
+            "rawBytes": 48128,
+            "rawOffset": 1024,
+            "characteristics": 1610612768
+          },
+          {
+            "name": ".data",
+            "rva": 53248,
+            "virtualBytes": 363752,
+            "rawBytes": 364032,
+            "rawOffset": 49152,
+            "characteristics": 3221225536
+          },
+          {
+            "name": ".pdata",
+            "rva": 417792,
+            "virtualBytes": 336,
+            "rawBytes": 512,
+            "rawOffset": 413184,
+            "characteristics": 1073741888
+          },
+          {
+            "name": ".reloc",
+            "rva": 421888,
+            "virtualBytes": 132,
+            "rawBytes": 512,
+            "rawOffset": 413696,
+            "characteristics": 1107296320
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "usbWritten": false,
+  "physicalUEFITest": false,
+  "gpuRegistersAccessed": false,
+  "disabledBaselineEqualityRequired": false,
+  "reason": "Both R3 variants contain functional corrections; old baseline equality is not an R3 contract.",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "compiler": "D:\\DSH\\r3-picker-build-20261210\\efi\\r3-release-20261210-2329\\zig.exe",
+  "compilerSHA256": "1ddf230367e07738c4a769eae66c1db7469e37bd520e81c86356453d0db2b9fd",
+  "python": "C:\\Users\\Administrator\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "pythonVersion": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "utf8Mode": 1,
+  "liveSourcesSHA256After": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "liveSourcesMatchSnapshot": true,
+  "snapshotSHA256": {
+    "build_r3.py": "f18655e343d0367f81c1fab14cea6f17ab5e17bdf2ca9f88e7642ee6de62bbd8",
+    "src/choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "src/efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "src/gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "src/motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "src/picker.c": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+    "src/screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "src/snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "src/ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "src/ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0",
+    "tests/invoke_r3.ps1": "35a2260e2ad83855a221171d78438c71f9f7e22ece3ab31f13d2061dbcfa440b",
+    "tests/r3_support.py": "8fec9b98e29c84c11f4fcf04bc8c2a7fee8cd832f57005958365350a30f0b259"
+  },
+  "finishedAt": "2026-12-10T15:31:04.329822+00:00"
+}

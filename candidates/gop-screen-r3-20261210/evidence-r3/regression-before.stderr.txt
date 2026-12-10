@@ -1,0 +1,16 @@
+FAIL line=188 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1280x800 time_us=79381000 assertion=equal_rect(last_upload_rect,present_app->MotionRect)
+FAIL pixels phase=before-first-Blt scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1280x800 time_us=79381000 x=390 y=296 actual=140d0aff expected=1c1510ff
+FAIL line=867 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1280x800 time_us=79381000 assertion=equal_rect(last_upload_rect,a->MotionRect)
+FAIL pixels phase=event-terminal-full-upload scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1280x800 time_us=79381000 x=390 y=296 actual=140d0aff expected=1c1510ff
+FAIL line=188 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1920x1080 time_us=79381000 assertion=equal_rect(last_upload_rect,present_app->MotionRect)
+FAIL pixels phase=before-first-Blt scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1920x1080 time_us=79381000 x=622 y=400 actual=140d0aff expected=160f0cff
+FAIL line=867 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1920x1080 time_us=79381000 assertion=equal_rect(last_upload_rect,a->MotionRect)
+FAIL pixels phase=event-terminal-full-upload scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1920x1080 time_us=79381000 x=622 y=400 actual=140d0aff expected=160f0cff
+FAIL line=188 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1024x768 time_us=79381000 assertion=equal_rect(last_upload_rect,present_app->MotionRect)
+FAIL pixels phase=before-first-Blt scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1024x768 time_us=79381000 x=312 y=301 actual=140d0aff expected=28201cff
+FAIL line=867 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1024x768 time_us=79381000 assertion=equal_rect(last_upload_rect,a->MotionRect)
+FAIL pixels phase=event-terminal-full-upload scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=1024x768 time_us=79381000 x=312 y=301 actual=140d0aff expected=28201cff
+FAIL line=188 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=2560x1600 time_us=79381000 assertion=equal_rect(last_upload_rect,present_app->MotionRect)
+FAIL pixels phase=before-first-Blt scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=2560x1600 time_us=79381000 x=789 y=592 actual=140e0aff expected=322c26ff
+FAIL line=867 scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=2560x1600 time_us=79381000 assertion=equal_rect(last_upload_rect,a->MotionRect)
+FAIL pixels phase=event-terminal-full-upload scenario=real-run-picker-repeated-focus-after-blocking-input-terminal size=2560x1600 time_us=79381000 x=789 y=592 actual=140e0aff expected=322c26ff

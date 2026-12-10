@@ -1,0 +1,4 @@
+# Preserve the exact bytes of tested source snapshots and hashed evidence.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.efi binary
+*.png binary

@@ -1,0 +1,96 @@
+{
+  "status": "R3_REPRODUCED_AND_FIXED_IN_RAM",
+  "productionSourceSHA256": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+  "before": {
+    "reportSHA256": "4fdc5603101bc1edebbf8fa52387cb90e2de81fcff103f8e8e823f28f825b8ee",
+    "sourceSHA256": "d4a91eb9e733edce460ce08aeceaa2611314f7b4da7e6367d7f6d05a2c1539fd",
+    "testSHA256": "05dbf470726fd47f75eea47f3317e3edfe2da927c65d816f8214a73108fa15e9",
+    "stdoutSHA256": "4b106ebc358c151445dae194f0f7a0c6f9a4dd917b554f478a0695d09f9ee3b9",
+    "stderrSHA256": "a4481126c2921f4383385dda0809ff7d5481c0ce146d2f26079ece84bd2c794d",
+    "renderResult": {
+      "assertions": 75449,
+      "failures": 16,
+      "frames": 3204,
+      "blt_calls": 3520,
+      "pixel_comparisons": 19790583064,
+      "skipped_frames": 460,
+      "snap_only_frames": 904,
+      "changed_tail_frames": 280,
+      "carousel_terminals": 104,
+      "snap_terminals": 52,
+      "first_blt_checks": 3516,
+      "disjoint_frames": 8,
+      "peak_pool_bytes": 269393624
+    },
+    "endpointMatrix": [
+      [
+        "1280x800",
+        "3",
+        "4"
+      ],
+      [
+        "1920x1080",
+        "3",
+        "8"
+      ],
+      [
+        "1024x768",
+        "3",
+        "12"
+      ],
+      [
+        "2560x1600",
+        "3",
+        "16"
+      ]
+    ]
+  },
+  "after": {
+    "reportSHA256": "3b11ef9632cc84af23ecd27c4bdc9b24a67a81523652c91a23dc099d0f330f9c",
+    "sourceSHA256": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+    "testSHA256": "929102057ede689995fabf700255c09960c8b8812f0e7dd91d40c7bc8edb560a",
+    "stdoutSHA256": "9b8852ab21bf2fd762f83e502b7e0706bf8e63c20547cb66610965718d9f8350",
+    "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "renderResult": {
+      "assertions": 75473,
+      "failures": 0,
+      "frames": 3204,
+      "blt_calls": 3520,
+      "pixel_comparisons": 19790583064,
+      "skipped_frames": 460,
+      "snap_only_frames": 904,
+      "changed_tail_frames": 280,
+      "carousel_terminals": 104,
+      "snap_terminals": 52,
+      "first_blt_checks": 3516,
+      "disjoint_frames": 8,
+      "peak_pool_bytes": 269393624
+    },
+    "endpointMatrix": [
+      [
+        "1280x800",
+        "3",
+        "0"
+      ],
+      [
+        "1920x1080",
+        "3",
+        "0"
+      ],
+      [
+        "1024x768",
+        "3",
+        "0"
+      ],
+      [
+        "2560x1600",
+        "3",
+        "0"
+      ]
+    ]
+  },
+  "testChangeAfterReproduction": "Added independent terminal_uploads counters for startup and each input event; production endpoint scenario and full-frame comparisons retained.",
+  "physicalUEFITest": false,
+  "gpuRegistersAccessed": false,
+  "vsyncImplemented": false
+}

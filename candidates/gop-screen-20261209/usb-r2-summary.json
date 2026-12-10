@@ -1,0 +1,51 @@
+{
+  "status": "R2_USB_WRITTEN_UNBUFFERED_READBACK_VERIFIED",
+  "finishedAt": "2026-12-10T13:01:30.417081+08:00",
+  "target": "EFI/TribootSnap/Picker.efi",
+  "oldSHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+  "newSHA256": "3015a8c00f581b53b78a649306beb6d284fac3f39057609a0eafbab9242c98fe",
+  "newBytes": 570368,
+  "protectedEntryCount": 971,
+  "protectedFileCount": 833,
+  "protectedFilesUnchangedExceptPicker": 832,
+  "inventoryScope": [
+    "EFI/**",
+    "boot/**",
+    "md5sum.txt"
+  ],
+  "choiceEnvSHA256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+  "defaultSetting": "windows",
+  "unbufferedReadback": true,
+  "usbWritten": true,
+  "physicalUEFITest": false,
+  "vsyncImplemented": false,
+  "internalESPWritten": false,
+  "BCDChanged": false,
+  "NVRAMChanged": false,
+  "bootOrderChanged": false,
+  "hostRebooted": false,
+  "rollbackBackupLocalOnly": true,
+  "localRollbackSHA256": "b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d",
+  "planSHA256": "cd7850b305535c7d68d3e4fd5131e4f25746d3d0c3dab72abcaef273b28eef94",
+  "localReceiptSHA256": "46a08616a483daea8796c0f62524785b7b935bd59405568de75ec71579b0e6a6",
+  "executedDeploymentScriptSHA256": "9c221d02a5875bf15bcf9ce9986b25a7adb9285155fce5d50ab14ffceb1a789e",
+  "archivedDeploymentScriptSHA256": "dc29d6efb327fbe750b29d01e821e11a8a8644cc06cc0b321ab620067d6b54d2",
+  "archivedScriptDifference": "Only four private device identity constants replaced with required environment variables; reversed replacements match executed source AST.",
+  "transactionValidation": {
+    "kind": "local temporary-directory simulation; Win32 USB I/O not simulated",
+    "passed": [
+      "normal-apply",
+      "post-write-inventory-failure-rolls-back-picker",
+      "receipt-failure-keeps-verified-r2",
+      "repeat-apply-refused",
+      "existing-temp-preserved",
+      "safe-log-output-failure-does-not-escape"
+    ]
+  },
+  "limitations": [
+    "清点覆盖 EFI、boot 全目录和 md5sum.txt，不代表整块 U 盘的所有其他文件已扫描。",
+    "本记录证明程序已写入及无缓冲读回，不证明实体 UEFI 画面、面板刷新或切换闪动已修复。",
+    "原 verification-r2.json 仍记录隔离验证时点的 usbWritten=false；当前部署事实以本次回执及摘要为准。",
+    "GOP Blt 不保证垂直同步，未访问 GPU 寄存器。"
+  ]
+}

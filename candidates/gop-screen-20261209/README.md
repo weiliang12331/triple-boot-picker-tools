@@ -45,6 +45,8 @@ afe73448a36ff7f0658568929bc37996094681f0f1691b63853abbd3618a5878
 
 ## 部署状态与历史
 
-R2 的真实部署状态只以 `verification-r2.json` 和对应 R2 部署回执为准；本地 stage 更新及隔离 FAT 镜像测试不等于写入实体 U 盘。实体画面验收需从对应版本启动，检查单次/连续/快速反向切换及 F2 诊断页，记录完整画面；不能用 CPU 耗时推算面板刷新率。
+R2 已于 2026-12-10 13:01:30（UTC+08:00）写入授权 SanDisk，仅替换菜单程序，并通过无缓冲读回与随后独立只读复核。`EFI/**`、`boot/**` 和 `md5sum.txt` 共 833 个文件中，除 Picker 外 832 个文件保持一致，Windows 默认环境块逐字节未变；未改内置 ESP、BCD、NVRAM 或启动顺序，未重启宿主。详见 [部署记录](usb-r2-deployment.md) 和 [去设备身份摘要](usb-r2-summary.json)。原 `verification-r2.json` 保留隔离验证时点的 `usbWritten=false`，本次真实部署事实由单独回执补充。
+
+实体 UEFI 画面仍未验收。需从本次 R2 启动，检查中文提示和倒计时、单次/连续/快速反向切换及 F2 诊断页，记录完整画面；不能用 CPU 耗时推算面板刷新率，不能据读回通过宣称实机闪动已消失。
 
 `verification.json`、`finalize.py`、`patch_usb.py` 与 `usb-readback-grub-report.json` 属于 G1 历史证据/一次性部署工具，绑定旧二进制 `b40d3a082b56cce37b2ebc40b78ddecfce66ca12458eeecf974195a1299c176d`。G1 曾写入授权 SanDisk 并完成无缓冲读回和五项读回副本测试；该事实不能转用为 R2 已部署或实机修复证明。旧 G1 回滚备份仍有恢复用途，保留至后续部署及实机验收完成。

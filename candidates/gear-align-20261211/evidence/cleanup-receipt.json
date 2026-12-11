@@ -1,0 +1,26 @@
+{
+  "status": "REBUILDABLE_ARTIFACTS_REMOVED",
+  "finishedAt": "2026-12-11T04:10:45.241168+00:00",
+  "removedBytes": 1056585187,
+  "removedFiles": 4742,
+  "targetCount": 94,
+  "retainedFilesChecked": 113,
+  "scope": "Only three isolated ALIGN run directories",
+  "removedKinds": [
+    "isolated compiler copies",
+    "compiler caches",
+    "native executables and PDB",
+    "copied local assets",
+    "PPM intermediates"
+  ],
+  "retained": [
+    "original toolchain and assets",
+    "all 56 lossless PNGs",
+    "both candidate EFI images",
+    "source snapshots",
+    "reports and raw logs",
+    "R3 deployment and rollback backups"
+  ],
+  "usbAccessed": false,
+  "planSHA256": "e33a592a477f07592844966a9258a31c3388ccf1930c708c8ecaec691724c029"
+}

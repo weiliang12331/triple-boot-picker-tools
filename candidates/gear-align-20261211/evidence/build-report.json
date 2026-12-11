@@ -1,0 +1,237 @@
+{
+  "status": "EFI_ALIGN_COMPILED_AND_PE_CHECKED",
+  "startedAt": "2026-12-11T03:51:16.067265+00:00",
+  "runDirectory": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211",
+  "binaries": {
+    "diagnostic": {
+      "diagnostics": 1,
+      "path": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\diagnostic\\Picker.efi",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\zig.exe",
+          "cc",
+          "-target",
+          "x86_64-uefi",
+          "-std=c11",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-mno-red-zone",
+          "-fshort-wchar",
+          "-mno-stack-arg-probe",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-nostdlib",
+          "-Wl,--entry,efi_main",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\snapshot\\src\\picker.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\diagnostic\\Picker.efi"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211",
+        "startedAt": "2026-12-11T03:51:16.485168+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\logs\\diagnostic.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\logs\\diagnostic.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 4.156,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "bytes": 570880,
+      "sha256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+      "pe": {
+        "machine": "x86_64",
+        "optionalMagic": "0x20b",
+        "subsystem": 10,
+        "entryRVA": 39936,
+        "imageBytes": 581632,
+        "importDirectory": [
+          0,
+          0
+        ],
+        "delayImportDirectory": [
+          0,
+          0
+        ],
+        "sections": [
+          {
+            "name": ".text",
+            "rva": 4096,
+            "virtualBytes": 61004,
+            "rawBytes": 61440,
+            "rawOffset": 1024,
+            "characteristics": 1610612768
+          },
+          {
+            "name": ".data",
+            "rva": 65536,
+            "virtualBytes": 507384,
+            "rawBytes": 507392,
+            "rawOffset": 62464,
+            "characteristics": 3221225536
+          },
+          {
+            "name": ".pdata",
+            "rva": 573440,
+            "virtualBytes": 396,
+            "rawBytes": 512,
+            "rawOffset": 569856,
+            "characteristics": 1073741888
+          },
+          {
+            "name": ".reloc",
+            "rva": 577536,
+            "virtualBytes": 192,
+            "rawBytes": 512,
+            "rawOffset": 570368,
+            "characteristics": 1107296320
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    },
+    "disabled": {
+      "diagnostics": 0,
+      "path": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\disabled\\Picker.efi",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\zig.exe",
+          "cc",
+          "-target",
+          "x86_64-uefi",
+          "-std=c11",
+          "-ffreestanding",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-mno-red-zone",
+          "-fshort-wchar",
+          "-mno-stack-arg-probe",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-nostdlib",
+          "-Wl,--entry,efi_main",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=0",
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\snapshot\\src\\picker.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\disabled\\Picker.efi"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211",
+        "startedAt": "2026-12-11T03:51:20.652932+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\logs\\disabled.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\logs\\disabled.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 1.781,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "bytes": 414208,
+      "sha256": "e40346893d6b752f4d6b21ce91458ccaa219048cd403ff68382612548b37e2ad",
+      "pe": {
+        "machine": "x86_64",
+        "optionalMagic": "0x20b",
+        "subsystem": 10,
+        "entryRVA": 37344,
+        "imageBytes": 425984,
+        "importDirectory": [
+          0,
+          0
+        ],
+        "delayImportDirectory": [
+          0,
+          0
+        ],
+        "sections": [
+          {
+            "name": ".text",
+            "rva": 4096,
+            "virtualBytes": 48115,
+            "rawBytes": 48128,
+            "rawOffset": 1024,
+            "characteristics": 1610612768
+          },
+          {
+            "name": ".data",
+            "rva": 53248,
+            "virtualBytes": 363752,
+            "rawBytes": 364032,
+            "rawOffset": 49152,
+            "characteristics": 3221225536
+          },
+          {
+            "name": ".pdata",
+            "rva": 417792,
+            "virtualBytes": 336,
+            "rawBytes": 512,
+            "rawOffset": 413184,
+            "characteristics": 1073741888
+          },
+          {
+            "name": ".reloc",
+            "rva": 421888,
+            "virtualBytes": 132,
+            "rawBytes": 512,
+            "rawOffset": 413696,
+            "characteristics": 1107296320
+          }
+        ],
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "usbWritten": false,
+  "physicalUEFITest": false,
+  "gpuRegistersAccessed": false,
+  "disabledBaselineEqualityRequired": false,
+  "reason": "Both ALIGN variants contain functional corrections; old baseline equality is not an ALIGN contract.",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "compiler": "D:\\DSH\\gear-align-build-20261211\\efi\\align-final-20261211\\zig.exe",
+  "compilerSHA256": "1ddf230367e07738c4a769eae66c1db7469e37bd520e81c86356453d0db2b9fd",
+  "python": "C:\\Users\\Administrator\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "pythonVersion": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "utf8Mode": 1,
+  "liveSourcesSHA256After": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "liveSourcesMatchSnapshot": true,
+  "snapshotSHA256": {
+    "build_align.py": "841687eaa0e39f8808ab8727f3e40aca8aa71416b9d7c6570c30c26541f84715",
+    "src/choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "src/efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "src/gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "src/motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "src/picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "src/screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "src/snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "src/ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "src/ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0",
+    "tests/align_support.py": "1321839f965fd13ab328bc5bd6c44dbc675a24c7b4811dc8dc323e41d3415f68",
+    "tests/invoke_align.ps1": "a84530b65e62cac26049eeb83dfe25fc0645c0d4bb7b170677eeb5d40144e01f"
+  },
+  "finishedAt": "2026-12-11T03:51:22.432870+00:00"
+}

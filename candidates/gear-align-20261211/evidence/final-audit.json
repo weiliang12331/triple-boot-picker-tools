@@ -1,0 +1,15 @@
+{
+  "status": "ALIGN_EVIDENCE_AUDIT_PASSED",
+  "localRunsAudited": true,
+  "sourceFiles": 9,
+  "productionChangedFiles": [
+    "picker.c"
+  ],
+  "evidenceFiles": 12,
+  "previewFiles": 2,
+  "pngPixelRoundTrips": 56,
+  "auditScriptSHA256": "8bdd669d70f56f2b28ce438e33ead325a70053f7eff8f940401854c130136173",
+  "previewSummarySHA256": "c0edf9984d2a1bb01e203daf3dab4e30c575bcf4ba4d678d85f48c969bfb25db",
+  "usbAccessed": false,
+  "physicalUEFITest": false
+}

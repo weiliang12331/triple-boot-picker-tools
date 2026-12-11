@@ -1,0 +1,644 @@
+{
+  "status": "NATIVE_ALIGN_CHECKS_PASSED",
+  "startedAt": "2026-12-11T03:51:16.066263+00:00",
+  "runDirectory": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+  "tests": [
+    {
+      "name": "screen_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gear-align-20261211\\tests\\screen_check.c",
+      "testSHA256": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\screen_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screen_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:16.496902+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\screen_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\screen_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 8.406,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screen_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:24.892286+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\screen_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\screen_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.047,
+        "stdoutSHA256": "6a62ba992dad9693a90247d4388c3060c2935426d860a2e354e2006f67f27f94",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "dbf41646b762e4adb29bb46f31fc5ab6668e8a42a1666a669c06a9332a5e7c0e",
+      "passed": true
+    },
+    {
+      "name": "default_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\releases\\five-item-picker-20261209\\native-tests\\default_check.c",
+      "testSHA256": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\default_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\default_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:24.947424+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\default_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\default_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.219,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\default_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:27.170402+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\default_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\default_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.0,
+        "stdoutSHA256": "1a9ed60ea915d3efdea02373d04cb417dcfc8a2f3dd2886800cf5cf45acdc83f",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "453dcff315224bcdfd77cd9df2a49b377f92386ddf074ad5af50cff9d23865d2",
+      "passed": true
+    },
+    {
+      "name": "motion_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\releases\\five-item-picker-20261209\\native-tests\\motion_check.c",
+      "testSHA256": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\motion_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\motion_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:27.187487+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\motion_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\motion_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.687,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\motion_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:29.884099+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\motion_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\motion_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.329,
+        "stdoutSHA256": "c5eba7788b8f1a7da5e3d682cc86d53c68fcab29cbf31769dd3a538d382618c3",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "091ee3ddf7f35f3c7dec7282fa7b7272d360084b52a6d141859120d8ec957651",
+      "passed": true
+    },
+    {
+      "name": "render_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gear-align-20261211\\tests\\render_check.c",
+      "testSHA256": "07a15d27afe04cae4ef30901508913ba408daed3a8fa01abf948e19c26ae8e76",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\render_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\render_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:30.211423+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\render_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\render_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.796,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\render_check.exe",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\assets.bin",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:51:33.009798+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\render_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\render_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 44.625,
+        "stdoutSHA256": "18503e398f4d1755547caa5fb7d58b6421081d6d0bccd1cee7ff1493e7c717fc",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "e9f8b649f8f0b93850f04e2cc41d88ec325175e8f73bc9b73499f11edccfd6f2",
+      "passed": true
+    },
+    {
+      "name": "transition_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gear-align-20261211\\tests\\transition_check.c",
+      "testSHA256": "7427dd5ad00a972e1151675565f101622b74820e89bb4ad5a77a4049c0761768",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\transition_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\transition_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:52:17.636353+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\transition_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\transition_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.282,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\transition_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:52:19.909179+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\transition_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\transition_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.015,
+        "stdoutSHA256": "80800a1945418acb5e846588fe3bf89bc4edaa2ec6bfbec9e9d3a2b8f8aa0a92",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "d4fff397591b757d29190d11463af40c5b66a028f6b3f56098bc3fa9c0d16a66",
+      "passed": true
+    },
+    {
+      "name": "alignment_check",
+      "maintenanceSource": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\picker-source-git\\candidates\\gear-align-20261211\\tests\\alignment_check.c",
+      "testSHA256": "db672c6cb5e05cc47c4438e31914a856982997a6967e3728d35e0c4958da0a3e",
+      "compile": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+          "cc",
+          "-std=c11",
+          "-O2",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-DTRIBOOT_SCREEN_DIAGNOSTICS=1",
+          "-ffunction-sections",
+          "-fdata-sections",
+          "-Wl,--gc-sections",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\snapshot\\tests\\alignment_check.c",
+          "-o",
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\alignment_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:52:19.930146+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\alignment_check.compile.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\alignment_check.compile.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 2.313,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execute": {
+        "command": [
+          "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\alignment_check.exe"
+        ],
+        "cwd": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211",
+        "startedAt": "2026-12-11T03:52:22.242254+00:00",
+        "stdout": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\alignment_check.execute.stdout.txt",
+        "stderr": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\logs\\alignment_check.execute.stderr.txt",
+        "returncode": 0,
+        "passed": true,
+        "seconds": 0.015,
+        "stdoutSHA256": "77783301ea9a03c72871197111af03924d3cd1ddc5ada6ea262f0bab877a3399",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "binarySHA256": "24c98ffeb4bd5e1ceac4d2dc7256da3e73ac89c6523a342a5712b76571c1c264",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1024x768.ppm",
+      "ppmSHA256": "7debaaa4aa4a11ad6d24531b5d181bfef3c618a59bf587432560fe794f46711c",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1024x768.png",
+      "pngSHA256": "dc26cfacdeebe56a308dae99caeb02fe164237bdbd6a425846e7a470b4172b71",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1280x800.ppm",
+      "ppmSHA256": "ee525c9a582ce1ff61e7f52f55d099af04232e63e20131181234f9476368d487",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1280x800.png",
+      "pngSHA256": "83d2ba66a8c2522437247b98a87b1f40c83ae21f331ec9a703a79edea237fa8b",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1920x1080.ppm",
+      "ppmSHA256": "264870f2b0e0c8296c623165d73115ea3200bb071498ac48961cfb1c72f5f5ad",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_1920x1080.png",
+      "pngSHA256": "cd81847ba2c81bed111e13bf637bac6cac647111804f5b72defe5b74f0402af1",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_2560x1600.ppm",
+      "ppmSHA256": "9ee5520a360c5aa7d1824f3c771f2a6493a10c45019d9b9b1d3f38c9e50cf89d",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_10_2560x1600.png",
+      "pngSHA256": "e6f1e85b29d0de635e0e791e89678d406910f5dbe03ae8c99085f74d6b7f3638",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1024x768.ppm",
+      "ppmSHA256": "780a648a69018177fe646024699ca737dd3610dfb0cd785f55cdc17592fb99bc",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1024x768.png",
+      "pngSHA256": "48bd64f19eb7a6877054fb1ee0c68fbe419943ae3f455655c7cdeaea2b7668f1",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1280x800.ppm",
+      "ppmSHA256": "5bf463edadafaed28bf88e2e92c513a2b749a5f90846cb87301a703dda2ad73d",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1280x800.png",
+      "pngSHA256": "eda923a2da800607d35f1aa06ea5b981887055914be5c2635f5736ae31143c43",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1920x1080.ppm",
+      "ppmSHA256": "006a43f16b074f98b8e8af53b4cbd66ca00b6f5f371cd09e97c8d5921bbe1702",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_1920x1080.png",
+      "pngSHA256": "5222140ed21b1837126518d7e5ec36db435531cebc85be5ca1e07af218330018",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_2560x1600.ppm",
+      "ppmSHA256": "703aa656f6dcb9600a5ae3844627ddc86135f50ed26da8aadc575afce7224595",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_15_2560x1600.png",
+      "pngSHA256": "f79048d82632f106f5cd1489ff596e9cf7d131541a2ac3a9841897fa102a5972",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1024x768.ppm",
+      "ppmSHA256": "7909ab3fc15e3ade77f11a9f0854b8c78f6ff3fe5d13c9715690b5ff14306d96",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1024x768.png",
+      "pngSHA256": "788b1aa42176847fb326702212fd20ea3afceff3100c939d6496c9eea13cfbb2",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1280x800.ppm",
+      "ppmSHA256": "33a391b93b8e57a30f805c971674299e0f9ff842ad33fbbd82de59fe39bca54a",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1280x800.png",
+      "pngSHA256": "7dc401d37a577cd12bf282f57a074d1713dc3ac500c49b80384880e09bd4aa38",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1920x1080.ppm",
+      "ppmSHA256": "1095c193acf93cd888a3ee01d9c780bce140d466ae4171e9ef495b49b2ec3cef",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_1920x1080.png",
+      "pngSHA256": "6706ce315b29455eea96d672d2c27c1101a2f24fd7dc16196ad1e7e3dd4ec90c",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_2560x1600.ppm",
+      "ppmSHA256": "e375c7614dad1b52aa9c91ba0fac875084886e7fdafea08916cc1dec30a1829a",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_1_2560x1600.png",
+      "pngSHA256": "b9c16308161ef00eeae6357861aaae5b35957469525df0dd8c2f2c5c9ea4faca",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1024x768.ppm",
+      "ppmSHA256": "4fe8c46f35022fa2e10b4002f2ed80ca48ad95e534f9b45013a27a09ba3bd38a",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1024x768.png",
+      "pngSHA256": "b941c73a33f83be9856f1ee83fc76e638ab9ed10f53a57d01b9468e987ee4429",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1280x800.ppm",
+      "ppmSHA256": "28131d13f2c46414af0506d2221be90c97d730c5f388987b711369046a08356c",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1280x800.png",
+      "pngSHA256": "f4d9aeb3a49195d906adeff58398c20068f7423412cc41fa518005a82a5961f2",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1920x1080.ppm",
+      "ppmSHA256": "c5bc132cebb48b72950eb53e02c305f7511b61d2d6a8a575d15dd044885ba666",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_1920x1080.png",
+      "pngSHA256": "ebb30965ec5c131d89b4b79edadc39daab6ef796ac2f8d2837561dc46e0f67fb",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_2560x1600.ppm",
+      "ppmSHA256": "97a8934dd8290072a9d31cbf6e20c4986b3495355a12b3e28cf7b3c470a58ee8",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_9_2560x1600.png",
+      "pngSHA256": "a3a89db2e22310493285a2fb3db099412efaef398319fff1ff1838d2cb945717",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1024x768.ppm",
+      "ppmSHA256": "65fbcb1d78deaf298d99502a61b1a2fd2862c55729161ddf91ea2f7b2934da1e",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1024x768.png",
+      "pngSHA256": "6beb045d6d81016400173351c8f7c6ffa0341c53c4a8d2e22ee2d1e84d9f0bb0",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1280x800.ppm",
+      "ppmSHA256": "478d335a5f6a1cecfcae00a80cabe7a1a5a89d2afba2ea6a0113d677b62ecf64",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1280x800.png",
+      "pngSHA256": "befaf2ed97cc6af4d0de829618c012159121b09c4b3a33001e72587ebccbc04d",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1920x1080.ppm",
+      "ppmSHA256": "38644add6d282e9d02ab6860fd4509e05d7da1dcb0aedf18c02e4c84b8749cb4",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_1920x1080.png",
+      "pngSHA256": "df068b06ae2a80ef552352bbf1eb30e02467fbddc90d28eb592be334a9a103bf",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_2560x1600.ppm",
+      "ppmSHA256": "69499803e6952663b6d4abf0675d2cd8a401b9bbf8102b5f78a0e09c472f0828",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\countdown_cancelled_2560x1600.png",
+      "pngSHA256": "55838b43d4ea38d10591116f8d635b334bf63c315fe0c1de391a1df00ec70c65",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1024x768.ppm",
+      "ppmSHA256": "c317b886093f3deb2a813139767f4509ca7e44e6489ac85cbe7078d9357ba3b2",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1024x768.png",
+      "pngSHA256": "4a84414832f77130ea86891f3f1499e4e53b241ac3fb5ea86d56e483fea5db20",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1280x800.ppm",
+      "ppmSHA256": "19202062bfc9bf2bf8aed00bffd7490249e52310165b615769e3f3ab6755e35c",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1280x800.png",
+      "pngSHA256": "25db2acda1bb615c1fdbf2683ff64389ba20b7ac1ed1b10097bc05650f188acb",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1920x1080.ppm",
+      "ppmSHA256": "4d1351c909e3c3f1676e90ab1623fe1e3aa4ed1e9096d8a67b728533d06333d5",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_1920x1080.png",
+      "pngSHA256": "fdea99d7d4be50a7297010dd99b0a31ae6f51ab3848a0ae4abeb219eaee65eef",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_2560x1600.ppm",
+      "ppmSHA256": "d8b31a55f78ea816fa480a99e461557da4664a0f5582bde6f0efdd67d60654a6",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-selected_2560x1600.png",
+      "pngSHA256": "61863b2bcd11fef7cef11c07166cc49d40ca55ae1335213b315b8273929e3029",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1024x768.ppm",
+      "ppmSHA256": "65fbcb1d78deaf298d99502a61b1a2fd2862c55729161ddf91ea2f7b2934da1e",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1024x768.png",
+      "pngSHA256": "6beb045d6d81016400173351c8f7c6ffa0341c53c4a8d2e22ee2d1e84d9f0bb0",
+      "width": 1024,
+      "height": 768,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1280x800.ppm",
+      "ppmSHA256": "478d335a5f6a1cecfcae00a80cabe7a1a5a89d2afba2ea6a0113d677b62ecf64",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1280x800.png",
+      "pngSHA256": "befaf2ed97cc6af4d0de829618c012159121b09c4b3a33001e72587ebccbc04d",
+      "width": 1280,
+      "height": 800,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1920x1080.ppm",
+      "ppmSHA256": "38644add6d282e9d02ab6860fd4509e05d7da1dcb0aedf18c02e4c84b8749cb4",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_1920x1080.png",
+      "pngSHA256": "df068b06ae2a80ef552352bbf1eb30e02467fbddc90d28eb592be334a9a103bf",
+      "width": 1920,
+      "height": 1080,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    },
+    {
+      "ppm": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_2560x1600.ppm",
+      "ppmSHA256": "69499803e6952663b6d4abf0675d2cd8a401b9bbf8102b5f78a0e09c472f0828",
+      "png": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\screenshots\\gear-side_2560x1600.png",
+      "pngSHA256": "55838b43d4ea38d10591116f8d635b334bf63c315fe0c1de391a1df00ec70c65",
+      "width": 2560,
+      "height": 1600,
+      "source": "actual-C-compositor-GOP-RAM-upload",
+      "imageProcessing": "lossless RGB format conversion only"
+    }
+  ],
+  "physicalUEFITest": false,
+  "gpuRegistersAccessed": false,
+  "usbWritten": false,
+  "baselineModified": false,
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "baselineSHA256": {
+    "render_check.c": "58a60e788b4a06857e7caca247a7e49108994a19eab0ece68147430ca6c70d14",
+    "motion_check.c": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+    "default_check.c": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714"
+  },
+  "compiler": "D:\\DSH\\gear-align-build-20261211\\native\\align-after-20261211\\zig.exe",
+  "compilerSHA256": "1ddf230367e07738c4a769eae66c1db7469e37bd520e81c86356453d0db2b9fd",
+  "python": "C:\\Users\\Administrator\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "pythonVersion": "3.12.14 (main, Sep  1 2026, 14:17:39) [MSC v.1944 64 bit (AMD64)]",
+  "utf8Mode": 1,
+  "assetOriginalPath": "D:\\DSH\\project\\\u4e09\u7cfb\u7edf\\usb-snap-menu-20261209\\stage\\EFI\\TribootSnap\\assets.bin",
+  "assetSHA256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0",
+  "expectedScreenshotCount": 28,
+  "screenshotMatrixComplete": true,
+  "snapshotSHA256": {
+    "src/choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "src/efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "src/gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "src/motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "src/picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "src/screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "src/snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "src/ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "src/ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0",
+    "tests/align_support.py": "1321839f965fd13ab328bc5bd6c44dbc675a24c7b4811dc8dc323e41d3415f68",
+    "tests/alignment_check.c": "db672c6cb5e05cc47c4438e31914a856982997a6967e3728d35e0c4958da0a3e",
+    "tests/baseline_render_check.c": "58a60e788b4a06857e7caca247a7e49108994a19eab0ece68147430ca6c70d14",
+    "tests/default_check.c": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714",
+    "tests/invoke_align.ps1": "a84530b65e62cac26049eeb83dfe25fc0645c0d4bb7b170677eeb5d40144e01f",
+    "tests/motion_check.c": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147",
+    "tests/render_check.c": "07a15d27afe04cae4ef30901508913ba408daed3a8fa01abf948e19c26ae8e76",
+    "tests/run_native_align.py": "c2ff597e68806f1a8de572cb2ab5fe000b2fa5fd04e8d359b64b82d85bf1075f",
+    "tests/screen_check.c": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5",
+    "tests/transition_check.c": "7427dd5ad00a972e1151675565f101622b74820e89bb4ad5a77a4049c0761768"
+  },
+  "liveSourcesSHA256After": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "liveSourcesMatchSnapshot": true,
+  "baselineUnchanged": true,
+  "assetUnchanged": true,
+  "finishedAt": "2026-12-11T03:52:24.398542+00:00"
+}

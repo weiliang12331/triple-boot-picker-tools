@@ -1,0 +1,11 @@
+# Local build inputs and USB state
+/stage/
+/usb-deployment/
+/r3-usb-deployment/
+/deployment-local/
+/__pycache__/
+*.efi
+*.exe
+*.img
+*.zip
+*.log

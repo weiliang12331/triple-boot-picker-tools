@@ -1,0 +1,139 @@
+{
+  "status": "ALIGNMENT_PREVIEW_VERIFIED",
+  "baselineCommit": "3fc6e3c94c5477597c392b32904ec8e69b208dc9",
+  "sourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "9af9e47a166a3c98939366474f5ef95089c9a756a5b5ddbcd70fb28db76e6c8e",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "baselineSourcesSHA256": {
+    "choice_env.h": "293517bb3dc9c60e3caec5aded32eaaa2a208e395376aa27df1e1053788001fa",
+    "efi_min.h": "3d8d471e6d3764e16e7395aa84d3f4b331667c32e760de3eef842336c99ad074",
+    "gop_probe.h": "19d1550e9cac9d69a24851e7747b15dbb9ef9d96e4b80e1a9c29ca041e5610e1",
+    "motion.h": "2a038fd0a9f2e1df0a6b7ed0716ec3f8281c528bd599f82f1e1c5497b154a3ef",
+    "picker.c": "c177e9d883c3d4dacf75c28b0a598c5255178237b3cec7b49263670394bf8e72",
+    "screen_debug.h": "3ea6e2577b214007d189bedd353abdab6f2e824c9751f4a3523b00135bdd6d31",
+    "snap.h": "2ec31cdc547f0f1fb119d41f6fc50b67bb71c2af81b5123bb08676f52ce2d974",
+    "ui_text.h": "1ca5698a346880436299b6dd2f4050c0a64a626c487e84a5c4ceb45d6a2496ac",
+    "ui_zh.h": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0"
+  },
+  "productionChangedFiles": [
+    "picker.c"
+  ],
+  "assetSHA256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0",
+  "resolutions": [
+    [
+      1280,
+      800
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      2560,
+      1600
+    ]
+  ],
+  "nativeTests": [
+    {
+      "name": "screen_check",
+      "passed": true,
+      "testSHA256": "a80416714ba39af2f8bbcbe18966c5f9ed26c74c2f895edeef8514dfa8f525f5"
+    },
+    {
+      "name": "default_check",
+      "passed": true,
+      "testSHA256": "6aeab95944664b05e1ba756717f6ecfdd3805b939e5cc8bd1e505f3340448714"
+    },
+    {
+      "name": "motion_check",
+      "passed": true,
+      "testSHA256": "8628eabe91d2388b91002678f93902a53c40f69576efc6992aa500af0fbda147"
+    },
+    {
+      "name": "render_check",
+      "passed": true,
+      "testSHA256": "07a15d27afe04cae4ef30901508913ba408daed3a8fa01abf948e19c26ae8e76"
+    },
+    {
+      "name": "transition_check",
+      "passed": true,
+      "testSHA256": "7427dd5ad00a972e1151675565f101622b74820e89bb4ad5a77a4049c0761768"
+    },
+    {
+      "name": "alignment_check",
+      "passed": true,
+      "testSHA256": "db672c6cb5e05cc47c4438e31914a856982997a6967e3728d35e0c4958da0a3e"
+    }
+  ],
+  "render": {
+    "assertions": 75665,
+    "failures": 0,
+    "frames": 3216,
+    "blt_calls": 3532,
+    "pixel_comparisons": 19862403352,
+    "skipped_frames": 460,
+    "snap_only_frames": 904,
+    "changed_tail_frames": 280,
+    "carousel_terminals": 104,
+    "snap_terminals": 52,
+    "first_blt_checks": 3528,
+    "disjoint_frames": 8,
+    "peak_pool_bytes": 269393624
+  },
+  "alignmentScales": 11,
+  "medallionCentrePixelOffset": [
+    0,
+    0
+  ],
+  "beforeRenderFailures": 5,
+  "beforeAlignmentFailures": 11,
+  "screenshots": 28,
+  "previewsSHA256": {
+    "design-review/gear-selected_2560x1600.png": "61863b2bcd11fef7cef11c07166cc49d40ca55ae1335213b315b8273929e3029",
+    "design-review/gear-side_2560x1600.png": "55838b43d4ea38d10591116f8d635b334bf63c315fe0c1de391a1df00ec70c65"
+  },
+  "efi": {
+    "diagnostic": {
+      "bytes": 570880,
+      "sha256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+      "passed": true
+    },
+    "disabled": {
+      "bytes": 414208,
+      "sha256": "e40346893d6b752f4d6b21ce91458ccaa219048cd403ff68382612548b37e2ad",
+      "passed": true
+    }
+  },
+  "imageSource": "actual-C-compositor-GOP-RAM-upload",
+  "imageProcessing": "lossless RGB conversion only",
+  "physicalUEFITest": false,
+  "vsyncImplemented": false,
+  "usbWritten": false,
+  "previewStageOnly": true,
+  "evidenceSHA256": {
+    "after-alignment_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after-alignment_check.execute.stdout.txt": "77783301ea9a03c72871197111af03924d3cd1ddc5ada6ea262f0bab877a3399",
+    "after-render_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after-render_check.execute.stdout.txt": "18503e398f4d1755547caa5fb7d58b6421081d6d0bccd1cee7ff1493e7c717fc",
+    "after-report.json": "6e9ce6315adc97811393765738fe7a7edb54d960e0cc54b374ae93e76132e344",
+    "before-alignment_check.execute.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "before-alignment_check.execute.stdout.txt": "5b6946c5c31969369fd32a133e8fadb1f1c83cd76ffdf515126f07146e305c75",
+    "before-render_check.execute.stderr.txt": "fa5e5db382ea93fe0d654e8a38aeea156d214a78c9b99e96c26def70a6f4bd27",
+    "before-render_check.execute.stdout.txt": "48500faf0de90a026daeb35ad5830925bbe26bf75833fccde94093493abc5000",
+    "before-report.json": "45a2a4c9e0f0fb8556ff62e1fc8b9aab6b454c22e508dbd939e597b428845c66",
+    "build-report.json": "61516040fd5a0aa6d9e73bcef9c1dfd95a906aff2db1dff71c06244b4587bc3d",
+    "production.diff": "f177e5b5680f553f5b956293675a098f1ef33bcf14ec906ea93098503f2d93ac"
+  }
+}

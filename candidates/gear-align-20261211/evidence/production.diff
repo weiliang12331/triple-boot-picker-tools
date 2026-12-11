@@ -1,0 +1,13 @@
+--- R3/src/picker.c
++++ gear-align/src/picker.c
+@@ -905,7 +905,9 @@
+ {
+     const PIXEL field={50,33,21,235};
+     const PIXEL edge={120,98,80,190};
+-    INT32 shift=scaled(a,18),cx=(INT32)tile->Width/2,cy=scaled(a,94);
++    /* Match the rounded carousel/ring anchors at every display scale. */
++    INT32 cx=scaled(a,96),cy=screen_y(a,360)-screen_y(a,276);
++    INT32 shift=(INT32)tile->Height/2-cy;
+     INT32 radius=scaled(a,64),stroke=maximum(1,scaled(a,2));
+     INT64 outer2=(INT64)radius*radius,inner=(INT64)maximum(0,radius-stroke),inner2=inner*inner;
+     INT32 x,y;

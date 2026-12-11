@@ -1,0 +1,5 @@
+FAIL line=924 scenario=gear-medallion-body-and-ring-centres size=1280x800 time_us=80100000 assertion=screen_y(a,276)+(top+bottom)/2==screen_y(a,360)
+FAIL line=923 scenario=gear-medallion-body-and-ring-centres size=1920x1080 time_us=80100000 assertion=screen_x(a,640)-scaled(a,96)+(left+right)/2==screen_x(a,640)
+FAIL line=924 scenario=gear-medallion-body-and-ring-centres size=1920x1080 time_us=80100000 assertion=screen_y(a,276)+(top+bottom)/2==screen_y(a,360)
+FAIL line=924 scenario=gear-medallion-body-and-ring-centres size=1024x768 time_us=80100000 assertion=screen_y(a,276)+(top+bottom)/2==screen_y(a,360)
+FAIL line=924 scenario=gear-medallion-body-and-ring-centres size=2560x1600 time_us=80100000 assertion=screen_y(a,276)+(top+bottom)/2==screen_y(a,360)

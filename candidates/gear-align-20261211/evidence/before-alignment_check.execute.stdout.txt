@@ -1,0 +1,12 @@
+ALIGN scale_q16=32768 expected=(337,209) actual=(337,214) offset=(0,5)
+ALIGN scale_q16=40960 expected=(417,254) actual=(417,261) offset=(0,7)
+ALIGN scale_q16=52428 expected=(529,317) actual=(529,325) offset=(0,8)
+ALIGN scale_q16=65536 expected=(657,389) actual=(657,399) offset=(0,10)
+ALIGN scale_q16=73728 expected=(737,434) actual=(737,446) offset=(0,12)
+ALIGN scale_q16=81920 expected=(817,479) actual=(817,492) offset=(0,13)
+ALIGN scale_q16=88473 expected=(881,515) actual=(880,529) offset=(-1,14)
+ALIGN scale_q16=98304 expected=(977,569) actual=(977,584) offset=(0,15)
+ALIGN scale_q16=106496 expected=(1057,614) actual=(1057,631) offset=(0,17)
+ALIGN scale_q16=114688 expected=(1137,659) actual=(1137,677) offset=(0,18)
+ALIGN scale_q16=131072 expected=(1297,749) actual=(1297,769) offset=(0,20)
+RESULT alignment_scales=11 failures=11

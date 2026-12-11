@@ -1,0 +1,55 @@
+BOUNDARY EDID-2560x1600-duplicate-failed-SetMode attempts=1 failures=0
+BOUNDARY dirty-capacity-11 size=1280x800 failures=0
+FOOTER_UPLOAD size=1280x800 deferred=0 pixels=38640 motion_pixels=231242
+FOOTER_UPLOAD size=1280x800 deferred=1 pixels=38640 motion_pixels=231242
+EVENT_TERMINAL size=1280x800 uploads=3 failures=0
+BOUNDARY diagnostic-deferred-transition-and-retry size=1280x800 failures=0
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_15_1280x800.ppm seconds=15 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_10_1280x800.ppm seconds=10 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_9_1280x800.ppm seconds=9 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_1_1280x800.ppm seconds=1 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_cancelled_1280x800.ppm seconds=-1 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-selected_1280x800.ppm seconds=-1 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-side_1280x800.ppm seconds=-1 width=1280 height=800 source=actual-C-compositor-and-GOP-RAM-upload
+MATRIX 1280x800 frames=804 failures=0
+BOUNDARY dirty-capacity-11 size=1920x1080 failures=0
+FOOTER_UPLOAD size=1920x1080 deferred=0 pixels=70794 motion_pixels=420794
+FOOTER_UPLOAD size=1920x1080 deferred=1 pixels=70794 motion_pixels=420794
+EVENT_TERMINAL size=1920x1080 uploads=3 failures=0
+BOUNDARY diagnostic-deferred-transition-and-retry size=1920x1080 failures=0
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_15_1920x1080.ppm seconds=15 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_10_1920x1080.ppm seconds=10 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_9_1920x1080.ppm seconds=9 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_1_1920x1080.ppm seconds=1 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_cancelled_1920x1080.ppm seconds=-1 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-selected_1920x1080.ppm seconds=-1 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-side_1920x1080.ppm seconds=-1 width=1920 height=1080 source=actual-C-compositor-and-GOP-RAM-upload
+MATRIX 1920x1080 frames=804 failures=0
+BOUNDARY dirty-capacity-11 size=1024x768 failures=0
+FOOTER_UPLOAD size=1024x768 deferred=0 pixels=25024 motion_pixels=148393
+FOOTER_UPLOAD size=1024x768 deferred=1 pixels=25024 motion_pixels=148393
+EVENT_TERMINAL size=1024x768 uploads=3 failures=0
+BOUNDARY diagnostic-deferred-transition-and-retry size=1024x768 failures=0
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_15_1024x768.ppm seconds=15 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_10_1024x768.ppm seconds=10 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_9_1024x768.ppm seconds=9 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_1_1024x768.ppm seconds=1 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_cancelled_1024x768.ppm seconds=-1 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-selected_1024x768.ppm seconds=-1 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-side_1024x768.ppm seconds=-1 width=1024 height=768 source=actual-C-compositor-and-GOP-RAM-upload
+MATRIX 1024x768 frames=804 failures=0
+BOUNDARY dirty-capacity-11 size=2560x1600 failures=0
+FOOTER_UPLOAD size=2560x1600 deferred=0 pixels=154560 motion_pixels=924968
+FOOTER_UPLOAD size=2560x1600 deferred=1 pixels=154560 motion_pixels=924968
+EVENT_TERMINAL size=2560x1600 uploads=3 failures=0
+BOUNDARY diagnostic-deferred-transition-and-retry size=2560x1600 failures=0
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_15_2560x1600.ppm seconds=15 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_10_2560x1600.ppm seconds=10 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_9_2560x1600.ppm seconds=9 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_1_2560x1600.ppm seconds=1 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/countdown_cancelled_2560x1600.ppm seconds=-1 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-selected_2560x1600.ppm seconds=-1 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+SNAPSHOT D:\DSH\gear-align-build-20261211\native\align-after-20261211\screenshots/gear-side_2560x1600.ppm seconds=-1 width=2560 height=1600 source=actual-C-compositor-and-GOP-RAM-upload
+MATRIX 2560x1600 frames=804 failures=0
+R3 deferred=448 empty_flushes=36 interval_checks=456 minimum_interval_us=16667
+RESULT {"assertions":75665,"failures":0,"frames":3216,"blt_calls":3532,"pixel_comparisons":19862403352,"skipped_frames":460,"snap_only_frames":904,"changed_tail_frames":280,"carousel_terminals":104,"snap_terminals":52,"first_blt_checks":3528,"disjoint_frames":8,"peak_pool_bytes":269393624}

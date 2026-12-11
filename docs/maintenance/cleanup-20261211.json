@@ -1,0 +1,158 @@
+{
+  "status": "本次无用辅助文件清理完成",
+  "finishedAtUTC": "2026-12-11T07:38:27.280705+00:00",
+  "scope": "仅本次已完成任务的13个一次性辅助脚本",
+  "rootAliases": {
+    "workspace-outputs": "当前工作区 outputs",
+    "isolated-build": "本次独立构建输出",
+    "candidate": "candidates/gear-align-20261211"
+  },
+  "removedFiles": 13,
+  "removedBytes": 43583,
+  "deleted": [
+    {
+      "root": "workspace-outputs",
+      "path": "audit-align-deployment-index.py",
+      "bytes": 3703,
+      "sha256": "1b594214ea23f8bb839d20ff334eba6d75e5329d00a144df567baba4f0e20365",
+      "reason": "部署已完成，此脚本要求当前存在一批本次暂存文件并要求全仓无其他修改，不能直接用于后续收尾。有效证据已有正式 audit、部署摘要、私有收据及执行副本；下一次 Git 隐私审查应针对实际新暂存内容，无须保留旧入口。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "audit-gear-index.py",
+      "bytes": 2233,
+      "sha256": "571c2e5c282cc8712ff7d5a95aae281f717cdb1dcb67437a15e7945bcb0a9c46",
+      "reason": "将暂存数量固定为38，且要求整个仓库没有未暂存或未跟踪文件；本次后续部署已扩展候选，旧断言过期。现有正式 audit_evidence.py 覆盖有效证据检查，后续提交应按当前差异检查范围和字节。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "cleanup-align-integration.py",
+      "bytes": 4251,
+      "sha256": "7e285618dc69c610e05aedbc8eb80f808b72f8be6457039829dbf566910f505b",
+      "reason": "deployment-cleanup 与私有 integration-cleanup-plan 均保留；脚本遇收据已存在即拒绝重放。14 个私有介质和 stage 应已删除，报告/PNG/原日志不在本次删除建议内。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "cleanup-gear-align.py",
+      "bytes": 7405,
+      "sha256": "4aed9675d971087daf982e34993914aef04f41344d20264291e834dc9045d7aa",
+      "reason": "cleanup-plan 与 cleanup-receipt 均保留并核查；脚本有事务已完成即拒绝重放条件。94 个旧目标应已不存在，后续新运行应另作新计划。无需保留本机路径绑定的已完成清理程序。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "finalize-gear-preview.py",
+      "bytes": 5888,
+      "sha256": "e96230a58af1d7be0e1ab26f0b7605b9d558b3de14f6540fffd6a23282247c61",
+      "reason": "evidence 与 design-review 已存在，首次归档入口会拒绝覆盖；校验 PPM 的旧逻辑因上轮已清理 PPM 也不能重放。正式 audit_evidence.py 可从 PNG 重建原始 P6 并核验保留证据。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "finish-align-usb.ps1",
+      "bytes": 2650,
+      "sha256": "e4635fc7c245be1d8b8aecc28becc78a782dda5f04365a40227b2f52c33d7375",
+      "reason": "正式 archive_deployment.py 与部署工具已保留；record/cleanup 已完成禁止重放，index 旧入口也仅针对历史提交。后续 Git 操作由当前差异完成，无须保留这套首次编排。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "finish-gear-align.ps1",
+      "bytes": 3154,
+      "sha256": "821beb5c59bc8bf3da5682764f2642f36265af3d01595c27302a927c62cda718",
+      "reason": "final-audit 已存在会拒绝覆盖；正式证据审计与标准 Git 命令足够。临时提交英文标题及整个候选 add 不适合后续混合工作区维护；不保留已完成发布编排。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "inspect-gear-asset.py",
+      "bytes": 916,
+      "sha256": "f09e51b5deede4d58a3198c95c7ef97128bb09d2997da2568478b111dc96360c",
+      "reason": "本次问题已由实际 C 几何断言、四分辨率渲染、11 种缩放及确认预览固定；脚本硬编码旧候选 stage，无运行或恢复必需依赖。无须为该一次性探针另增归档。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "invoke-cleanup-gear-align.ps1",
+      "bytes": 522,
+      "sha256": "3dec81eed1c1970818928a9d4c67150c340f490096be1413ff446866c8507e4c",
+      "reason": "仅包装 cleanup-gear-align.py，事务的计划、收据及保留对象哈希已有记录；不用于后续维护。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "invoke-finalize-gear-preview.ps1",
+      "bytes": 495,
+      "sha256": "8452623e8ee7d87d17a0b332f9869947eed6b3f5c1a01e7be9b256171d9fa7c6",
+      "reason": "只调用 finalize-gear-preview.py；正式只读证据审计保留且无需此包装。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "invoke-gear-align.ps1",
+      "bytes": 1531,
+      "sha256": "ddcd3a0f696b07010abbc9eef11acf232f1a2a70e5026ace2c6ad3c6be33da4c",
+      "reason": "正式 invoke_align.ps1 提供 native/build/syntax 并支持新运行名；此入口固定本次运行名，已有运行会拒绝重复创建，inspect/prepare 也已完成。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "prepare-align-deployment.py",
+      "bytes": 4992,
+      "sha256": "e7ab2c79e3fc44c24d1d8c5678391fe50579cda0eacd1c80eef851f3f9849198",
+      "reason": "正式 deploy-align-usb.py、执行时原件副本、成功收据与独立读回均已保留；DEST 或 deployment-local 存在即拒绝覆盖。生成器不是恢复工具。"
+    },
+    {
+      "root": "workspace-outputs",
+      "path": "prepare-gear-align.py",
+      "bytes": 5843,
+      "sha256": "cb65ad65c8cece9ed86ae02160930d36a2aae0b43faf7a181ee1c4f752378ec8",
+      "reason": "候选源码、正式测试、构建工具与修前/修后快照均已保留；脚本检查候选存在即拒绝运行，无法用于维护现有候选。首次创建逻辑已完成。"
+    }
+  ],
+  "retainedCritical": [
+    {
+      "root": "isolated-build",
+      "path": "efi/align-final-20261211/diagnostic/Picker.efi",
+      "bytes": 570880,
+      "sha256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+      "reason": "已部署的候选 EFI"
+    },
+    {
+      "root": "isolated-build",
+      "path": "efi/align-final-20261211/disabled/Picker.efi",
+      "bytes": 414208,
+      "sha256": "e40346893d6b752f4d6b21ce91458ccaa219048cd403ff68382612548b37e2ad",
+      "reason": "另一个已验证的 EFI 编译配置"
+    },
+    {
+      "root": "candidate",
+      "path": "deployment-local/align-local-backup/EFI/TribootSnap/Picker.efi",
+      "bytes": 570880,
+      "sha256": "7e4bb9366079a79a8f52f4e58839b68d33786841147a2add58d4c0411c562532",
+      "reason": "R3 必要回滚备份"
+    },
+    {
+      "root": "candidate",
+      "path": "deployment-local/align-local-backup/EFI/TribootSnap/choice.env",
+      "bytes": 1024,
+      "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+      "reason": "原默认环境块备份"
+    }
+  ],
+  "retainedSourceEvidenceFilesChecked": 52,
+  "retainedOther": [
+    "全部56张修前/修后原生PNG、原始日志和源码快照",
+    "已归档的QEMU/GRUB报告、截图和必要失败原因",
+    "正式构建/测试/部署工具及私有事务记录",
+    "两份EFI调试符号保留至实体UEFI验收后复评，仍有排错用途",
+    "原始工具链与素材、其他会话未完成内容"
+  ],
+  "previousCleanup": [
+    {
+      "receipt": "candidates/gear-align-20261211/evidence/cleanup-receipt.json",
+      "removedFiles": 4742,
+      "removedBytes": 1056585187
+    },
+    {
+      "receipt": "candidates/gear-align-20261211/evidence/deployment-cleanup.json",
+      "removedFiles": 18,
+      "removedBytes": 953936646
+    }
+  ],
+  "usbAccessed": false,
+  "deployedBinaryChanged": false,
+  "physicalUEFITestPerformed": false
+}

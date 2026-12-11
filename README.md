@@ -156,4 +156,4 @@ R3 旧 EFI 与默认环境块备份、设备身份和事务原始记录保留在
 | [历史交互网页](https://usemagpie.ai/a/jqigajnhmzjxh3em) | HTML/SVG/JavaScript 视觉方案，支持点按和滑动；不是当前 EFI，不会启动系统或保存介质默认项 |
 | [历史 v2026.12.08 发布区](https://github.com/weiliang12331/triple-boot-picker-tools/releases/tag/v2026.12.08) | 旧附件与校验表，不是本版完整安装包，不能据其标题推定为最新部署版本 |
 
-[分仓来源索引](SOURCE_SNAPSHOT.json)对应原始汇总仓库提交 `0d6fbbcd7dd97fd75306e52fe96c92b1d28b3e6f`。后续候选、中文说明和预览由各自 Git 提交及证据追踪。账号会话、系统镜像、固件变量、测试盘镜像、私有设备身份和完整依赖缓存不作为本项目源码交付；必要本机回滚材料继续保留。私有仓库和历史发布区需使用获授权的 GitHub 登录状态访问。
+[分仓来源索引](SOURCE_SNAPSHOT.json)对应原始汇总仓库提交 `0d6fbbcd7dd97fd75306e52fe96c92b1d28b3e6f`。后续候选、中文说明和预览由各自 Git 提交及证据追踪。账号会话、系统镜像、固件变量、测试盘镜像、私有设备身份和完整依赖缓存不作为本项目源码交付；必要本机回滚材料继续保留。本仓库已按用户要求于 2026-12-11 转为公开，仓库内容和历史发布区无需登录即可访问。可通过 GitHub 的 Code → Download ZIP 下载当前分支，或[直接下载源码 ZIP](https://github.com/weiliang12331/triple-boot-picker-tools/archive/refs/heads/main.zip)；访问方式和变更记录见[仓库公开记录](docs/maintenance/20261211-仓库公开记录.md)。

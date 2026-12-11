@@ -2,3 +2,5 @@
 * -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 *.efi binary
 *.png binary
+# Preserve raw terminal output, including intentional screen-padding spaces.
+evidence/integration-*-serial.txt -whitespace

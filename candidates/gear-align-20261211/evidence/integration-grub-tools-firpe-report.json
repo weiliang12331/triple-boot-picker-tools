@@ -1,0 +1,292 @@
+{
+  "case": "tools-firpe",
+  "status": "PASSED",
+  "syntheticFAT": {
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\guest.img",
+    "bytes": 134217728,
+    "files": 342,
+    "usedClusters": 36581
+  },
+  "imageSHA256Before": "0838e6cd99e48ac46c2c8d1dc81eca67031b29afc07d5eb1a6779dc7ce787f7a",
+  "inputDefault": "windows",
+  "command": [
+    "D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\qemu-portable\\qemu-system-x86_64.exe",
+    "-machine",
+    "q35,accel=tcg",
+    "-m",
+    "512",
+    "-smp",
+    "1",
+    "-nodefaults",
+    "-device",
+    "qemu-xhci",
+    "-device",
+    "usb-kbd",
+    "-device",
+    "VGA,xres=1280,yres=800,vgamem_mb=64",
+    "-drive",
+    "if=pflash,format=raw,unit=0,readonly=on,file=D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\emulator-runtime-extra\\OVMF_CODE_4M.fd",
+    "-drive",
+    "if=pflash,format=raw,unit=1,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\session\\OVMF_VARS.fd",
+    "-drive",
+    "if=none,id=stick,format=raw,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\guest.img",
+    "-device",
+    "usb-storage,drive=stick,removable=true",
+    "-display",
+    "none",
+    "-qmp",
+    "tcp:127.0.0.1:62037,server=on,wait=off",
+    "-net",
+    "none",
+    "-no-reboot",
+    "-serial",
+    "file:C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\session\\serial.log"
+  ],
+  "picker": {
+    "observations": [
+      {
+        "frame": 0,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 1,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 2,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 3,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 4,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 5,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 6,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 7,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 8,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 9,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 10,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      }
+    ],
+    "probe": {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        723,
+        6565,
+        52489,
+        47383,
+        3642
+      ],
+      "centerLogoPixels": 5476,
+      "pickerHeuristic": true
+    },
+    "consecutiveReadyFrames": 2,
+    "bootObservedSeconds": 4.453
+  },
+  "firstPickerFrame": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\session\\picker-ready.png",
+  "focusFrame": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\session\\tools-firpe-index-2.png",
+  "toolFirPEIndex": 2,
+  "envAfter": {
+    "bytes": 1024,
+    "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+    "header": true,
+    "choice": "none",
+    "default": "windows",
+    "trailingPadding": true,
+    "strictShape": true
+  },
+  "serial": "17 1\nTBUI_CAROUSEL 10 4\nTBUI_FRAME 1562611 7318 1571 924968 1050 1\nTBUI_CAROUSEL 11 4\nTBUI_FRAME 1579321 6627 1970 924968 1083 1\nTBUI_CAROUSEL 12 4\nTBUI_FRAME 1596040 7030 1913 924968 1116 1\nTBUI_CAROUSEL 13 4\nTBUI_FRAME 1612778 7499 1531 924968 1147 1\nTBUI_CAROUSEL 14 4\nTBUI_FRAME 1629496 8282 2155 924968 1176 1\nTBUI_CAROUSEL 15 4\nTBUI_FRAME 1646199 7023 2075 924968 1203 1\nTBUI_CAROUSEL 16 4\nTBUI_FRAME 1662940 8292 2071 924968 1227 1\nTBUI_CAROUSEL 17 4\nTBUI_FRAME 1679664 8306 2479 924968 1247 1\nTBUI_CAROUSEL 18 4\nTBUI_FRAME 1696373 7920 2144 924968 1263 1\nTBUI_CAROUSEL 19 4\nTBUI_FRAME 1713164 7666 1785 924968 1274 1\nTBUI_CAROUSEL 20 4\nTBUI_FRAME 1729933 7884 1809 924968 1279 1\nTBUI_CAROUSEL 21 4\nTBUI_FRAME 1746803 8266 1859 924968 1280 1\nTBUI_CAROUSEL 22 4\nTBUI_FRAME 1763605 4136 888 236544 1280 1\nTBUI_CAROUSEL 23 4\nTBUI_FRAME 1780319 4051 711 236544 1280 1\nTBUI_CAROUSEL 24 4\nTBUI_FRAME 1797039 2642 603 236544 1280 1\nTBUI_CAROUSEL 25 4\nTBUI_FRAME 1814015 5713 1812 924968 1280 1\nTBUI_CAROUSEL 26 0\nTBUI_FRAME 2331710 6519 2019 924968 1760 2\nTBUI_CAROUSEL 27 1\nTBUI_FRAME 2348457 7502 1912 924968 1757 2\nTBUI_CAROUSEL 28 1\nTBUI_FRAME 2365182 8186 2295 924968 1748 2\nTBUI_CAROUSEL 29 1\nTBUI_FRAME 2381948 8755 1960 924968 1734 2\nTBUI_CAROUSEL 30 1\nTBUI_FRAME 2398769 8243 2279 924968 1716 2\nTBUI_CAROUSEL 31 1\nTBUI_FRAME 2415509 9595 2578 924968 1694 2\nTBUI_CAROUSEL 32 1\nTBUI_FRAME 2432228 8278 2444 924968 1668 2\nTBUI_CAROUSEL 33 1\nTBUI_FRAME 2448980 8953 2635 924968 1640 2\nTBUI_CAROUSEL 34 1\nTBUI_FRAME 2465718 9138 1900 924968 1610 2\nTBUI_CAROUSEL 35 1\nTBUI_FRAME 2482436 9083 2139 924968 1578 2\nTBUI_CAROUSEL 36 1\nTBUI_FRAME 2499332 8364 1840 924968 1544 2\nTBUI_CAROUSEL 37 1\nTBUI_FRAME 2516087 9725 1789 924968 1511 2\nTBUI_CAROUSEL 38 1\nTBUI_FRAME 2532834 8347 1861 924968 1477 2\nTBUI_CAROUSEL 39 1\nTBUI_FRAME 2549768 8178 2669 924968 1445 2\nTBUI_CAROUSEL 40 1\nTBUI_FRAME 2566483 8099 2312 924968 1413 2\nTBUI_CAROUSEL 41 1\nTBUI_FRAME 2583279 8670 2392 924968 1384 2\nTBUI_CAROUSEL 42 1\nTBUI_FRAME 2600038 8321 2669 924968 1357 2\nTBUI_CAROUSEL 43 1\nTBUI_FRAME 2616764 8125 1941 924968 1333 2\nTBUI_CAROUSEL 44 1\nTBUI_FRAME 2633538 8891 1829 924968 1313 2\nTBUI_CAROUSEL 45 1\nTBUI_FRAME 2650272 7794 2273 924968 1297 2\nTBUI_CAROUSEL 46 1\nTBUI_FRAME 2667026 7724 1940 924968 1286 2\nTBUI_CAROUSEL 47 1\nTBUI_FRAME 2683750 7299 2695 924968 1281 2\nTBUI_CAROUSEL 48 1\nTBUI_FRAME 2700493 6513 2484 924968 1280 2\nTBUI_CAROUSEL 49 1\nTBUI_FRAME 2717217 4127 665 236544 1280 2\nTBUI_CAROUSEL 50 1\nTBUI_FRAME 2733939 4014 791 236544 1280 2\nTBUI_CAROUSEL 51 1\nTBUI_FRAME 2750676 2932 675 236544 1280 2\nTBUI_CAROUSEL 52 1\nTBUI_FRAME 2767399 3248 830 236544 1280 2\nTBUI_CAROUSEL 53 1\nTBUI_FRAME 2784116 2892 564 236544 1280 2\nTBUI_CAROUSEL 54 1\nTBUI_FRAME 2800840 6860 1892 924968 1758 2\nTBUI_CAROUSEL 55 2\nTBUI_FRAME 2817556 6782 1530 924968 1751 2\nTBUI_CAROUSEL 56 2\nTBUI_FRAME 2834284 7046 1630 924968 1739 2\nTBUI_CAROUSEL 57 2\nTBUI_FRAME 2851000 7160 2080 924968 1722 2\nTBUI_CAROUSEL 58 2\nTBUI_FRAME 2867897 7366 1721 924968 1700 2\nTBUI_CAROUSEL 59 2\nTBUI_FRAME 2884637 7561 1663 924968 1676 2\nTBUI_CAROUSEL 60 2\nTBUI_FRAME 2901370 7596 2355 924968 1648 2\nTBUI_CAROUSEL 61 2\nTBUI_FRAME 2918074 6979 1450 924968 1618 2\nTBUI_CAROUSEL 62 2\nTBUI_FRAME 2934789 6854 1949 924968 1587 2\nTBUI_CAROUSEL 63 2\nTBUI_FRAME 2951502 6560 1489 924968 1554 2\nTBUI_CAROUSEL 64 2\nTBUI_FRAME 2968208 5327 1357 924968 1521 2\nTBUI_CAROUSEL 65 2\nTBUI_FRAME 2984944 6284 1392 924968 1487 2\nTBUI_CAROUSEL 66 2\nTBUI_FRAME 3001672 6445 1651 924968 1455 2\nTBUI_CAROUSEL 67 2\nTBUI_FRAME 3018562 6803 1413 924968 1423 2\nTBUI_CAROUSEL 68 2\nTBUI_FRAME 3035286 6737 1724 924968 1393 2\nTBUI_CAROUSEL 69 2\nTBUI_FRAME 3052029 7100 1615 924968 1365 2\nTBUI_CAROUSEL 70 2\nTBUI_FRAME 3068784 7021 2065 924968 1340 2\nTBUI_CAROUSEL 71 2\nTBUI_FRAME 3085505 6588 1597 924968 1319 2\nTBUI_CAROUSEL 72 2\nTBUI_FRAME 3102221 6528 2090 924968 1302 2\nTBUI_CAROUSEL 73 2\nTBUI_FRAME 3118936 5859 1841 924968 1289 2\nTBUI_CAROUSEL 74 2\nTBUI_FRAME 3135654 6833 2203 924968 1282 2\nTBUI_CAROUSEL 75 2\nTBUI_FRAME 3152371 6898 2326 924968 1280 2\nTBUI_CAROUSEL 76 2\nTBUI_FRAME 3169084 3618 558 236544 1280 2\nTBUI_CAROUSEL 77 2\nTBUI_FRAME 3185821 4833 781 236544 1280 2\nTBUI_CAROUSEL 78 2\nTBUI_FRAME 3202581 2795 849 236544 1280 2\nTBUI_CAROUSEL 79 2\nTBUI_FRAME 3219319 2512 635 236544 1280 2\nTBUI_CAROUSEL 80 2\nTBUI_FRAME 3236067 2598 704 236544 1280 2\nTBUI_CAROUSEL 81 2\nTBUI_FRAME 3252785 2535 810 236544 1280 2\nTBUI_CAROUSEL 82 2\nTBUI_FRAME 3269494 2256 518 236544 1280 2\nTBUI_CAROUSEL 83 2\nTBUI_FRAME 3286196 2603 517 236544 1280 2\nTBUI_CAROUSEL 84 2\nTBUI_FRAME 3302910 2720 757 236544 1280 2\nTBUI_CAROUSEL 85 2\nTBUI_FRAME 3319650 2964 835 236544 1280 2\nTBUI_CAROUSEL 86 2\nTBUI_FRAME 3336350 2468 537 236544 1280 2\nTBUI_CAROUSEL 87 2\nTBUI_FRAME 3353202 3385 820 236544 1280 2\nTBUI_CAROUSEL 88 2\nTBUI_FRAME 3380217 2402 908 236544 1280 2\nTBUI_CAROUSEL 89 2\nTBUI_FRAME 3396929 2307 670 236544 1280 2\nTBUI_CAROUSEL 90 2\nTBUI_FRAME 3413668 2624 875 236544 1280 2\nTBUI_CAROUSEL 91 2\nTBUI_FRAME 3430376 1933 425 236544 1280 2\nTBUI_CAROUSEL 92 2\nTBUI_FRAME 3447112 2478 936 236544 1280 2\nTBUI_CAROUSEL 93 2\nTBUI_STATS 94 0\nTBUI_EXIT 0\n\u001b[H\u001b[J\u001b[1;1HTEST_DISPATCH=firpeTEST_DISPATCH=firpe\n\n\n\u001b[0m\u001b[30m\u001b[40m\u001b[2J\u001b[01;01H\u001b[0m\u001b[37m\u001b[40m\u001b[H\u001b[J\u001b[1;1HTEST_AFTER_WRAPPERTEST_AFTER_WRAPPER\n\n\nTEST_READY=yesTEST_READY=yes\n\n\nTEST_DEFAULT=windowsTEST_DEFAULT=windows\n\n\nTEST_MENU_DEFAULT=triboot-usb-windowsTEST_MENU_DEFAULT=triboot-usb-windows\n\n\nTEST_REPORT_DONETEST_REPORT_DONE\n\n\n\u001b[?25l\u001b[m\u001b[H\u001b[J\u001b[1;1H\u001b[2;30HGNU GRUB  version 2.14\n\n\n\u001b[m\u001b[4;2H+----------------------------------------------------------------------------+\u001b[5;2H|\u001b[5;79H|\u001b[6;2H|\u001b[6;79H|\u001b[7;2H|\u001b[7;79H|\u001b[8;2H|\u001b[8;79H|\u001b[9;2H|\u001b[9;79H|\u001b[10;2H|\u001b[10;79H|\u001b[11;2H|\u001b[11;79H|\u001b[12;2H|\u001b[12;79H|\u001b[13;2H|\u001b[13;79H|\u001b[14;2H|\u001b[14;79H|\u001b[15;2H|\u001b[15;79H|\u001b[16;2H|\u001b[16;79H|\u001b[17;2H+----------------------------------------------------------------------------+\u001b[m\u001b[18;2H\u001b[19;2H\u001b[m     Use the ^ and v keys to select which entry is highlighted.          \n\n      Press enter to boot the selected OS, `e' to edit the commands       \n\n      before booting or `c' for a command-line.                           \u001b[5;80H \u001b[7m\u001b[5;3H*Isolated verification finished                                             \u001b[m\u001b[5;78H\u001b[m\u001b[m\u001b[6;3H                                                                            \u001b[m\u001b[6;78H\u001b[m\u001b[m\u001b[7;3H                                                                            \u001b[m\u001b[7;78H\u001b[m\u001b[m\u001b[8;3H                                                                            \u001b[m\u001b[8;78H\u001b[m\u001b[m\u001b[9;3H                                                                            \u001b[m\u001b[9;78H\u001b[m\u001b[m\u001b[10;3H                                                                            \u001b[m\u001b[10;78H\u001b[m\u001b[m\u001b[11;3H                                                                            \u001b[m\u001b[11;78H\u001b[m\u001b[m\u001b[12;3H                                                                            \u001b[m\u001b[12;78H\u001b[m\u001b[m\u001b[13;3H                                                                            \u001b[m\u001b[13;78H\u001b[m\u001b[m\u001b[14;3H                                                                            \u001b[m\u001b[14;78H\u001b[m\u001b[m\u001b[15;3H                                                                            \u001b[m\u001b[15;78H\u001b[m\u001b[m\u001b[16;3H                                                                            \u001b[m\u001b[16;78H\u001b[m\u001b[16;80H \u001b[5;78H\u001b[0m\u001b[30m\u001b[40m\u001b[2J\u001b[01;01H\u001b[0m\u001b[37m\u001b[40m\u001b[02;40HGNU GRUB  version 2.14\n\n\n\u001b[04;02H┌────────────────────────────────────────────────────────────────────────────────────────────────┐\u001b[05;02H││\u001b[06;02H││\u001b[07;02H││\u001b[08;02H││\u001b[09;02H││\u001b[10;02H││\u001b[11;02H││\u001b[12;02H││\u001b[13;02H││\u001b[14;02H││\u001b[15;02H││\u001b[16;02H││\u001b[17;02H││\u001b[18;02H││\u001b[19;02H││\u001b[20;02H││\u001b[21;02H││\u001b[22;02H││\u001b[23;02H││\u001b[24;02H└────────────────────────────────────────────────────────────────────────────────────────────────┘\u001b[25;02H\u001b[26;02H     Use the ▲ and ▼ keys to select which entry is highlighted.                              \n\n      Press enter to boot the se",
+  "finalFrame": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\tools-firpe\\session\\stub-dispatch-complete.png",
+  "qemuStopped": true,
+  "screenshotsSHA256": {
+    "session\\boot-000.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-001.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-002.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-003.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-004.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-005.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-006.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-007.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-008.png": "5ffff095efc80e6e4cd2d6e37bdb795bb1842e2b5023550e9a64ad55fc3024da",
+    "session\\boot-009.png": "97cc402bd36f5fb40c1949c430fe0a3d05bb50602b0114fc1fb2e9900c097167",
+    "session\\boot-010.png": "2d4c1aba7b1f556cd11d27de840cbe82a55c41727dd7b120b11ba3fddabca3a6",
+    "session\\boot-011.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-012.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-013.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-014.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-015.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-016.png": "63a2de1e7b12f96959daad1c0f9aa463ada746ffd487d87f7329d983bd96da98",
+    "session\\boot-017.png": "63a2de1e7b12f96959daad1c0f9aa463ada746ffd487d87f7329d983bd96da98",
+    "session\\picker-ready.png": "696f1aef29bfd41233d2a4907105feb4ad14a240a8360147286642da820f73ff",
+    "session\\stub-dispatch-complete.png": "27b150a5ca5ce586bc29e76e3e5aaf526fff26ea4bf4ed173286917b9fb189b6",
+    "session\\tools-firpe-index-2.png": "dd2e0d70dda7d7d221faf0bf7c65df991d668395941ebb6d7f7ffda3e34c1be5"
+  }
+}

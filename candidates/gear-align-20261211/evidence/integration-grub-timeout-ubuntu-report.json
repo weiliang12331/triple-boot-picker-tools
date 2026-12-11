@@ -1,0 +1,290 @@
+{
+  "case": "timeout-ubuntu",
+  "status": "PASSED",
+  "syntheticFAT": {
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\guest.img",
+    "bytes": 134217728,
+    "files": 342,
+    "usedClusters": 36581
+  },
+  "imageSHA256Before": "89f74cf92c54a86fedb040c86b49efb560f67148f2a2007313c8389e3eca8b85",
+  "inputDefault": "ubuntu",
+  "command": [
+    "D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\qemu-portable\\qemu-system-x86_64.exe",
+    "-machine",
+    "q35,accel=tcg",
+    "-m",
+    "512",
+    "-smp",
+    "1",
+    "-nodefaults",
+    "-device",
+    "qemu-xhci",
+    "-device",
+    "usb-kbd",
+    "-device",
+    "VGA,xres=1280,yres=800,vgamem_mb=64",
+    "-drive",
+    "if=pflash,format=raw,unit=0,readonly=on,file=D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\emulator-runtime-extra\\OVMF_CODE_4M.fd",
+    "-drive",
+    "if=pflash,format=raw,unit=1,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\session\\OVMF_VARS.fd",
+    "-drive",
+    "if=none,id=stick,format=raw,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\guest.img",
+    "-device",
+    "usb-storage,drive=stick,removable=true",
+    "-display",
+    "none",
+    "-qmp",
+    "tcp:127.0.0.1:61990,server=on,wait=off",
+    "-net",
+    "none",
+    "-no-reboot",
+    "-serial",
+    "file:C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\session\\serial.log"
+  ],
+  "picker": {
+    "observations": [
+      {
+        "frame": 0,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 1,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 2,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 3,
+        "size": [
+          640,
+          480
+        ],
+        "scale": 0.5,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 155,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 4,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 5,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 6,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 7,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "centerLogoPixels": 0,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 8,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 9,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      },
+      {
+        "frame": 10,
+        "size": [
+          1280,
+          800
+        ],
+        "scale": 1.0,
+        "coloredTilePixels": [
+          0,
+          0,
+          1777,
+          0,
+          0
+        ],
+        "centerLogoPixels": 2461,
+        "pickerHeuristic": false
+      }
+    ],
+    "probe": {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        723,
+        47450,
+        57125,
+        16080,
+        3642
+      ],
+      "centerLogoPixels": 2511,
+      "pickerHeuristic": true
+    },
+    "consecutiveReadyFrames": 2,
+    "bootObservedSeconds": 4.282
+  },
+  "firstPickerFrame": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\session\\picker-ready.png",
+  "waitAfterPickerSeconds": 17.531,
+  "envAfter": {
+    "bytes": 1024,
+    "sha256": "aed01696d19b2d19e458e2da525bee564a9f3ed03415130811f1846901f89de0",
+    "header": true,
+    "choice": "none",
+    "default": "ubuntu",
+    "trailingPadding": true,
+    "strictShape": true
+  },
+  "serial": "\u001b[2J\u001b[01;01H\u001b[=3h\u001b[2J\u001b[01;01H\u001b[2J\u001b[01;01H\u001b[=3h\u001b[2J\u001b[01;01H\u001b[2J\u001b[01;01H\u001b[=3h\u001b[2J\u001b[01;01HBdsDxe: loading Boot0001 \"UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:01.0-2\" from PciRoot(0x0)/Pci(0x1,0x0)/USB(0x1,0x0)\nBdsDxe: starting Boot0001 \"UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:01.0-2\" from PciRoot(0x0)/Pci(0x1,0x0)/USB(0x1,0x0)\n\u001b[H\u001b[J\u001b[1;1HTEST_CONFIG_STARTEDTEST_CONFIG_STARTED\n\n\n\u001b[0m\u001b[30m\u001b[40m\u001b[2J\u001b[01;01H\u001b[0m\u001b[37m\u001b[40mTBUI_MODE 2560 1600 1 2560 16384000 0\nTBUI_DEFAULT 2 1 1 0\nTBUI_SELECTION 2 0\nTBUI_GOP 0 29\nTBUI_EDID 0 0\nTBUI_PCI unknown\nTBUI_SCREEN 0 0 0 0 0\nTBUI_MEMORY 257105726 203955712\nTBUI_STARTUP 1091440 1272778\nTBUI_STATS 0 0\nTBUI_EXIT 0\n\u001b[H\u001b[J\u001b[1;1HTEST_DISPATCH=ubuntuTEST_DISPATCH=ubuntu\n\n\n\u001b[0m\u001b[30m\u001b[40m\u001b[2J\u001b[01;01H\u001b[0m\u001b[37m\u001b[40m\u001b[H\u001b[J\u001b[1;1HTEST_AFTER_WRAPPERTEST_AFTER_WRAPPER\n\n\nTEST_READY=yesTEST_READY=yes\n\n\nTEST_DEFAULT=ubuntuTEST_DEFAULT=ubuntu\n\n\nTEST_MENU_DEFAULT=triboot-usb-ubuntuTEST_MENU_DEFAULT=triboot-usb-ubuntu\n\n\nTEST_REPORT_DONETEST_REPORT_DONE\n\n\n\u001b[?25l\u001b[m\u001b[H\u001b[J\u001b[1;1H\u001b[2;30HGNU GRUB  version 2.14\n\n\n\u001b[m\u001b[4;2H+----------------------------------------------------------------------------+\u001b[5;2H|\u001b[5;79H|\u001b[6;2H|\u001b[6;79H|\u001b[7;2H|\u001b[7;79H|\u001b[8;2H|\u001b[8;79H|\u001b[9;2H|\u001b[9;79H|\u001b[10;2H|\u001b[10;79H|\u001b[11;2H|\u001b[11;79H|\u001b[12;2H|\u001b[12;79H|\u001b[13;2H|\u001b[13;79H|\u001b[14;2H|\u001b[14;79H|\u001b[15;2H|\u001b[15;79H|\u001b[16;2H|\u001b[16;79H|\u001b[17;2H+----------------------------------------------------------------------------+\u001b[m\u001b[18;2H\u001b[19;2H\u001b[m     Use the ^ and v keys to select which entry is highlighted.          \n\n      Press enter to boot the selected OS, `e' to edit the commands       \n\n      before booting or `c' for a command-line.                           \u001b[5;80H \u001b[7m\u001b[5;3H*Isolated verification finished                                             \u001b[m\u001b[5;78H\u001b[m\u001b[m\u001b[6;3H                                                                            \u001b[m\u001b[6;78H\u001b[m\u001b[m\u001b[7;3H                                                                            \u001b[m\u001b[7;78H\u001b[m\u001b[m\u001b[8;3H                                                                            \u001b[m\u001b[8;78H\u001b[m\u001b[m\u001b[9;3H                                                                            \u001b[m\u001b[9;78H\u001b[m\u001b[m\u001b[10;3H                                                                            \u001b[m\u001b[10;78H\u001b[m\u001b[m\u001b[11;3H                                                                            \u001b[m\u001b[11;78H\u001b[m\u001b[m\u001b[12;3H                                                                            \u001b[m\u001b[12;78H\u001b[m\u001b[m\u001b[13;3H                                                                            \u001b[m\u001b[13;78H\u001b[m\u001b[m\u001b[14;3H                                                                            \u001b[m\u001b[14;78H\u001b[m\u001b[m\u001b[15;3H                                                                            \u001b[m\u001b[15;78H\u001b[m\u001b[m\u001b[16;3H                                                                            \u001b[m\u001b[16;78H\u001b[m\u001b[16;80H \u001b[5;78H\u001b[0m\u001b[30m\u001b[40m\u001b[2J\u001b[01;01H\u001b[0m\u001b[37m\u001b[40m\u001b[02;40HGNU GRUB  version 2.14\n\n\n\u001b[04;02H┌────────────────────────────────────────────────────────────────────────────────────────────────┐\u001b[05;02H││\u001b[06;02H││\u001b[07;02H││\u001b[08;02H│",
+  "finalFrame": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c\\timeout-ubuntu\\session\\stub-dispatch-complete.png",
+  "qemuStopped": true,
+  "screenshotsSHA256": {
+    "session\\boot-000.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-001.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-002.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-003.png": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+    "session\\boot-004.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-005.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-006.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-007.png": "e6549146d9d29cbec38c3e9e197c93dfe72e16bb47b63e0d4c4295e3552b8f18",
+    "session\\boot-008.png": "5ffff095efc80e6e4cd2d6e37bdb795bb1842e2b5023550e9a64ad55fc3024da",
+    "session\\boot-009.png": "97cc402bd36f5fb40c1949c430fe0a3d05bb50602b0114fc1fb2e9900c097167",
+    "session\\boot-010.png": "2d4c1aba7b1f556cd11d27de840cbe82a55c41727dd7b120b11ba3fddabca3a6",
+    "session\\boot-011.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-012.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-013.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-014.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-015.png": "880a9a589539b7d9aaeeca93fe1eb9662b5e17e95f2c753d688e72975162af2e",
+    "session\\boot-016.png": "25efe43436ce1022cb4e9f9c8580888121a3e31db7de86ec6ce5afd98e6a64dc",
+    "session\\boot-017.png": "25efe43436ce1022cb4e9f9c8580888121a3e31db7de86ec6ce5afd98e6a64dc",
+    "session\\picker-ready.png": "598301475e57ce70e0d4df7c56afa84994961d35048e6065c041d4cdf8da4605",
+    "session\\stub-dispatch-complete.png": "85f35eceec24f520e2447e2bce84516ddb6b54ba6f252c7acca32708e535b687"
+  }
+}

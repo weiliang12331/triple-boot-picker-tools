@@ -1,0 +1,35 @@
+{
+  "python": "C:\\Users\\Administrator\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "pythonBytecodeDisabled": true,
+  "sourceSnapshotReadOnly": true,
+  "networkExposed": false,
+  "status": "PINNED_LOCAL_INPUTS_MATCH",
+  "physicalUEFITest": false,
+  "preparedAt": "2026-12-11T13:25:54.3304646+09:00",
+  "usbWritten": false,
+  "powerShellVersion": "7.6.9",
+  "rawDisksExposed": false,
+  "inputs": [
+    {
+      "sha256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+      "relative": "EFI/TribootSnap/Picker.efi",
+      "bytes": 570880
+    },
+    {
+      "sha256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0",
+      "relative": "EFI/TribootSnap/assets.bin",
+      "bytes": 10043608
+    },
+    {
+      "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+      "relative": "EFI/TribootSnap/choice.env",
+      "bytes": 1024
+    },
+    {
+      "sha256": "e42cb8a44a1b3cdde121a041335bbe0af138f7786ae669597aa0c5d7c1a66cda",
+      "relative": "boot/grub/grub.cfg",
+      "bytes": 12334
+    }
+  ],
+  "hostDrivesExposed": false
+}

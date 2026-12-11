@@ -1,0 +1,57 @@
+{
+  "target": "EFI/TribootSnap/Picker.efi",
+  "oldSHA256": "7e4bb9366079a79a8f52f4e58839b68d33786841147a2add58d4c0411c562532",
+  "newSHA256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+  "newBytes": 570880,
+  "protectedEntryCount": 971,
+  "protectedFileCount": 833,
+  "protectedFilesUnchangedExceptPicker": 832,
+  "inventoryScope": [
+    "EFI/**",
+    "boot/**",
+    "md5sum.txt"
+  ],
+  "choiceEnvSHA256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+  "status": "ALIGN_DEPLOYED_AND_INDEPENDENTLY_VERIFIED",
+  "finishedAt": "2026-12-11T12:43:05.427353+08:00",
+  "independentlyReviewedAt": "2026-12-11T12:43:53.672985+08:00",
+  "defaultSetting": "windows",
+  "readbackFiles": {
+    "EFI/TribootSnap/Picker.efi": {
+      "bytes": 570880,
+      "sha256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f"
+    },
+    "EFI/TribootSnap/assets.bin": {
+      "bytes": 10043608,
+      "sha256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0"
+    },
+    "EFI/TribootSnap/choice.env": {
+      "bytes": 1024,
+      "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34"
+    },
+    "boot/grub/grub.cfg": {
+      "bytes": 12334,
+      "sha256": "e42cb8a44a1b3cdde121a041335bbe0af138f7786ae669597aa0c5d7c1a66cda"
+    }
+  },
+  "usbWritten": true,
+  "unbufferedReadback": true,
+  "deviceIdentityVerified": true,
+  "previousR3InventoryMatched": true,
+  "temporaryFileAbsent": true,
+  "rollbackBackupLocalOnly": true,
+  "rollbackVersion": "R3",
+  "physicalUEFITest": false,
+  "vsyncImplemented": false,
+  "internalDiskWritten": false,
+  "BCDChanged": false,
+  "NVRAMChanged": false,
+  "bootOrderChanged": false,
+  "hostRebooted": false,
+  "integrationSummarySHA256": "92e0fa39b75d7b89bcb597151d062cebcbef849cf9834dc6e8ed604dd5445b62",
+  "previewSummarySHA256": "c0edf9984d2a1bb01e203daf3dab4e30c575bcf4ba4d678d85f48c969bfb25db",
+  "privateReceiptSHA256": "3c063fad5bd2c0dc88ff36320197c3ef14e45d6f9f54de245ea265796c8f87c7",
+  "privateIndependentReviewSHA256": "5d0b022d5e10731e788bbdab033bba5ecade132dc1c19033775d78aabbe1c0cf",
+  "deployedSourceCommit": "21be7a4a40a849916aae50c7809aaebb94eaa203",
+  "note": "Physical display alignment and flicker acceptance require an actual UEFI boot; deployment and readback do not replace it."
+}

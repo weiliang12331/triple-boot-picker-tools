@@ -1,0 +1,145 @@
+{
+  "status": "ALIGN_ISOLATED_INTEGRATION_PASSED",
+  "binarySHA256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+  "binaryBytes": 570880,
+  "qemuPassed": true,
+  "grubPassed": true,
+  "grubPassedCases": 5,
+  "qemuStopped": true,
+  "physicalUEFITest": false,
+  "physicalNoFlickerClaimed": false,
+  "usbWritten": false,
+  "usbDeviceAccessed": false,
+  "hostDrivesExposed": false,
+  "rawDisksExposed": false,
+  "networkExposed": false,
+  "OSDispatchUsesStubs": true,
+  "qemuReport": "evidence/integration-qemu-report.json",
+  "grubReport": "evidence/integration-grub-report.json",
+  "gearSelectedFrame": "evidence/integration-qemu-gear-selected.png",
+  "evidenceSHA256": {
+    "evidence/integration-capture-correction.json": "b27ff3c1f7c107c3e22764fa4a0fbce29eef0d5edeecd05797ad89e0b931cd00",
+    "evidence/integration-grub-enter-windows-report.json": "11cdc8893ab47666870dc837000a2e06ac5f50ae9805668f2aab28e00dc16a90",
+    "evidence/integration-grub-enter-windows-serial.txt": "21cd20bf378dc6113f087ef6863a2ac05910ac0e2cca29663fe012caa240d004",
+    "evidence/integration-grub-main-firpe-report.json": "3b0c8a51890f617c95d59abe294e442fc71fa1ff60c1f4d931f4b254efa2bc79",
+    "evidence/integration-grub-main-firpe-serial.txt": "f4d87528d0a82bf9db31e4b8e8c92e5d53d49cc58db565ed4b1dd5195ef362bf",
+    "evidence/integration-grub-report.json": "30a7922cc76679f3f30bc0ab7a35edf932b276ed1464acee0ee43545814d0a17",
+    "evidence/integration-grub-save-escape-report.json": "8d744f22d0a9a6a09698a50ef416acec7cc9febe854fdab6b34759e327e0aec7",
+    "evidence/integration-grub-save-escape-serial.txt": "0080ee750452b3a5d12589d659f51a8e9cc71d3321527d08f719ac4a33d71502",
+    "evidence/integration-grub-timeout-ubuntu-report.json": "9a34516731bae87cad1870c9b5f3c9482d71d6c89e4d527ec0299e5c729ddddd",
+    "evidence/integration-grub-timeout-ubuntu-serial.txt": "fd4be6369825e41473722b0d1faff9633bc0b2b2c39c606712e1871345d0456a",
+    "evidence/integration-grub-tools-firpe-report.json": "83da4a74b4c8a86de6713f22b9a47b8e4a90680923e9d3d7f80643ba13819b94",
+    "evidence/integration-grub-tools-firpe-serial.txt": "b2cf4ede2ab699585837b33a8becc721e0bc545dc0d5d3cc240a57316a3cf202",
+    "evidence/integration-inputs.json": "3ab734aca1f4e16a5b8d4a0344d6c2ef40f5510a557adc70bf2b43b8d8331afc",
+    "evidence/integration-qemu-diagnostic-after-save.png": "da984bfbd7bb1b3412c56a686e640ed46111c767cdc72965117e554c3fd6b4f8",
+    "evidence/integration-qemu-diagnostic-ignored-keys.png": "1abb42aa4e7e7d19ad3b6c76957832abe868041488ebf43b105be39d3ca02a1e",
+    "evidence/integration-qemu-diagnostic.png": "1abb42aa4e7e7d19ad3b6c76957832abe868041488ebf43b105be39d3ca02a1e",
+    "evidence/integration-qemu-gear-selected.png": "6b131b15957e7d52cd1ac47bd34e4f69ebcb7162e43c25f50a618107060cb5e0",
+    "evidence/integration-qemu-menu.png": "c8227a336c7bbb4fb8ce71bacaecb61a819f707d8ced8c449401f27bd14098d3",
+    "evidence/integration-qemu-report.json": "85209daa6dfc202430331b76a8d4892a541aad3d1f1c0d6e021be176f7de8b3b",
+    "evidence/integration-qemu-returned.png": "c8227a336c7bbb4fb8ce71bacaecb61a819f707d8ced8c449401f27bd14098d3",
+    "evidence/integration-qemu-saved-macos.png": "83c8103a4bec5cec972b052c687ce2b977528c9adc7521074526176a56908399",
+    "evidence/integration-qemu-serial.txt": "a96665029dab2d09ba96f29ff9ea48873ef03b387d01059aa95ff6a73c422c99",
+    "evidence/integration-qemu-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "scriptsSHA256": {
+    "tests/run_qemu.py": "7902e5aaeb613c9e3b4f95ff0cb675d72ec79da3bdd353f8bf779edc538ffe82",
+    "tests/run_grub.py": "50b4dc05643747ec211f062824e869ba06e20ca59b979a99288fdb5568a21742",
+    "tests/verify_integration.ps1": "8e9c869ffa64927ffd7e2e85516dd6740efd5b786b43cb48955791f6f404f83f"
+  },
+  "qemuRun": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-133652-5e239a",
+  "grubRun": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\grub-132629-13f60c",
+  "guestCount": 6,
+  "stoppedGuestPIDs": [
+    3512,
+    10684,
+    3904,
+    29488,
+    12136,
+    30432
+  ],
+  "grubCases": [
+    {
+      "envAfter": {
+        "bytes": 1024,
+        "sha256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+        "header": true,
+        "choice": "none",
+        "default": "macos",
+        "trailingPadding": true,
+        "strictShape": true
+      },
+      "qemuStopped": true,
+      "status": "PASSED",
+      "case": "save-escape",
+      "inputDefault": "windows"
+    },
+    {
+      "envAfter": {
+        "bytes": 1024,
+        "sha256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+        "header": true,
+        "choice": "none",
+        "default": "macos",
+        "trailingPadding": true,
+        "strictShape": true
+      },
+      "qemuStopped": true,
+      "status": "PASSED",
+      "case": "enter-windows",
+      "inputDefault": "macos"
+    },
+    {
+      "envAfter": {
+        "bytes": 1024,
+        "sha256": "aed01696d19b2d19e458e2da525bee564a9f3ed03415130811f1846901f89de0",
+        "header": true,
+        "choice": "none",
+        "default": "ubuntu",
+        "trailingPadding": true,
+        "strictShape": true
+      },
+      "qemuStopped": true,
+      "status": "PASSED",
+      "case": "timeout-ubuntu",
+      "inputDefault": "ubuntu"
+    },
+    {
+      "envAfter": {
+        "bytes": 1024,
+        "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+        "header": true,
+        "choice": "none",
+        "default": "windows",
+        "trailingPadding": true,
+        "strictShape": true
+      },
+      "qemuStopped": true,
+      "status": "PASSED",
+      "case": "tools-firpe",
+      "inputDefault": "windows"
+    },
+    {
+      "envAfter": {
+        "bytes": 1024,
+        "sha256": "debdcd240dec3bde2ae825518de88cefed80f43b10c27fe8be0507ece5f56a34",
+        "header": true,
+        "choice": "none",
+        "default": "windows",
+        "trailingPadding": true,
+        "strictShape": true
+      },
+      "qemuStopped": true,
+      "status": "PASSED",
+      "case": "main-firpe",
+      "inputDefault": "windows"
+    }
+  ],
+  "completedAt": "2026-12-11T13:39:47.3409861+09:00",
+  "powerShellVersion": "7.6.9",
+  "limitations": [
+    "Local private QEMU/FAT/OVMF only; physical boot, hardware flicker and hardware FPS are not established.",
+    "Real GRUB wrapper runs; OS/FirPE dispatch functions are test stubs.",
+    "Private stage, FAT images, OVMF variables and dependencies are excluded from archived evidence."
+  ]
+}

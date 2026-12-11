@@ -1,0 +1,12 @@
+{
+  "status": "ALIGN_INTEGRATION_MEDIA_CLEANED",
+  "finishedAt": "2026-12-11T04:48:04.706219+00:00",
+  "removedBytes": 953936646,
+  "removedFiles": 18,
+  "retainedEvidenceFilesChecked": 149,
+  "privateGuestMediaRemoved": true,
+  "localStageRemoved": true,
+  "candidateEFIAndRollbackRetained": true,
+  "reportsLogsAndPNGRetained": true,
+  "usbAccessed": false
+}

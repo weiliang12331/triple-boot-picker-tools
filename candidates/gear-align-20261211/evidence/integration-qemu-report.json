@@ -1,0 +1,447 @@
+{
+  "status": "QEMU_DIAGNOSTIC_AND_SAVE_PASSED",
+  "binarySHA256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+  "binaryBytes": 570880,
+  "assetsSHA256": "87ee4c5a69d2eeb578fc5bf62fd84afe3cea16eb9c90b50b83a414c21b5734f0",
+  "fatHelperSHA256": "ada9cdec8ba97ac354afc9b950cdf75a82cfed12b071e88d552ba4a35d58cf28",
+  "command": [
+    "D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\qemu-portable\\qemu-system-x86_64.exe",
+    "-machine",
+    "q35,accel=tcg",
+    "-m",
+    "512",
+    "-smp",
+    "1",
+    "-nodefaults",
+    "-device",
+    "qemu-xhci",
+    "-device",
+    "usb-kbd",
+    "-device",
+    "VGA,xres=1280,yres=800,vgamem_mb=64",
+    "-drive",
+    "if=pflash,format=raw,unit=0,readonly=on,file=D:\\Administrator\\MyDocuments\\deepseek-harness\\default-workspace\\triple-boot-prep-20261206\\postinstall-2033\\usb-motion-ui-20261207\\tools\\emulator-runtime-extra\\OVMF_CODE_4M.fd",
+    "-drive",
+    "if=pflash,format=raw,unit=1,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-133652-5e239a\\OVMF_VARS.fd",
+    "-drive",
+    "if=none,id=stick,format=raw,file=C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-133652-5e239a\\isolated.img",
+    "-device",
+    "usb-storage,drive=stick,removable=true",
+    "-display",
+    "none",
+    "-qmp",
+    "tcp:127.0.0.1:53539,server=on,wait=off",
+    "-net",
+    "none",
+    "-no-reboot",
+    "-serial",
+    "file:C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-133652-5e239a\\serial.log"
+  ],
+  "physicalUEFITest": false,
+  "physicalNoFlickerClaimed": false,
+  "hostDrivesExposed": false,
+  "rawDisksExposed": false,
+  "networkExposed": false,
+  "usbWritten": false,
+  "usbDeviceAccessed": false,
+  "gpuRegistersAccessed": false,
+  "startedAt": "2026-12-11T13:36:52.927746+09:00",
+  "qemuPID": 3512,
+  "bootProbe": {
+    "size": [
+      2560,
+      1600
+    ],
+    "scale": 2.0,
+    "coloredTilePixels": [
+      723,
+      6565,
+      52489,
+      47383,
+      3642
+    ],
+    "centerLogoPixels": 5476,
+    "pickerHeuristic": true
+  },
+  "bootProbeObservations": [
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        640,
+        480
+      ],
+      "scale": 0.5,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 155,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        1280,
+        800
+      ],
+      "scale": 1.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        1777,
+        0,
+        0
+      ],
+      "centerLogoPixels": 2461,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "centerLogoPixels": 0,
+      "pickerHeuristic": false
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        723,
+        6565,
+        52489,
+        47383,
+        3642
+      ],
+      "centerLogoPixels": 5476,
+      "pickerHeuristic": true
+    },
+    {
+      "size": [
+        2560,
+        1600
+      ],
+      "scale": 2.0,
+      "coloredTilePixels": [
+        723,
+        6565,
+        52489,
+        47383,
+        3642
+      ],
+      "centerLogoPixels": 5476,
+      "pickerHeuristic": true
+    }
+  ],
+  "gearSelectedProbe": {
+    "size": [
+      2560,
+      1600
+    ],
+    "iconMatchesApprovedPreview": true,
+    "iconPixelBox": [
+      1190,
+      630,
+      1370,
+      810
+    ],
+    "referenceSHA256": "61863b2bcd11fef7cef11c07166cc49d40ca55ae1335213b315b8273929e3029",
+    "readinessInheritedFromVerifiedMenu": true
+  },
+  "screen": [
+    3,
+    1,
+    286331444,
+    594,
+    1
+  ],
+  "default": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "selection": [
+    1,
+    0
+  ],
+  "exit": [
+    9223372036854775829
+  ],
+  "animationObserved": true,
+  "diagnosticHeldSeconds": 16,
+  "diagnosticIgnoresLaunchAndSaveKeys": true,
+  "gearSelectedFrame": "gear-selected.png",
+  "gearSelectedSettleSeconds": 1.0,
+  "framebufferSize": [
+    2560,
+    1600
+  ],
+  "qemuStopped": true,
+  "qemuReturnCode": 0,
+  "envSHA256": "a546a7ddc78cd83e48013b697c34b6460a9fb9df3e57dadba33f219c23460196",
+  "screenshotsSHA256": {
+    "boot.png": "696f1aef29bfd41233d2a4907105feb4ad14a240a8360147286642da820f73ff",
+    "diagnostic-after-save.png": "da984bfbd7bb1b3412c56a686e640ed46111c767cdc72965117e554c3fd6b4f8",
+    "diagnostic-ignored-keys.png": "1abb42aa4e7e7d19ad3b6c76957832abe868041488ebf43b105be39d3ca02a1e",
+    "diagnostic.png": "1abb42aa4e7e7d19ad3b6c76957832abe868041488ebf43b105be39d3ca02a1e",
+    "gear-selected.png": "6b131b15957e7d52cd1ac47bd34e4f69ebcb7162e43c25f50a618107060cb5e0",
+    "menu.png": "c8227a336c7bbb4fb8ce71bacaecb61a819f707d8ced8c449401f27bd14098d3",
+    "returned.png": "c8227a336c7bbb4fb8ce71bacaecb61a819f707d8ced8c449401f27bd14098d3",
+    "saved-macos.png": "83c8103a4bec5cec972b052c687ce2b977528c9adc7521074526176a56908399"
+  },
+  "finishedAt": "2026-12-11T13:37:31.689570+09:00",
+  "run": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-133652-5e239a"
+}

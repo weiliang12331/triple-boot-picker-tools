@@ -1,0 +1,15 @@
+{
+  "qemuStopped": true,
+  "reviewedAt": "2026-12-11T13:32:20.8982960+09:00",
+  "qemuPID": 364,
+  "status": "EARLY_CAPTURE_REJECTED_AND_REPLACED",
+  "removedPrivateRun": "C:\\Users\\Administrator\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\LocalLow\\DSH-Gear-Align-20261211\\qemu-20261211-132629-f1c735",
+  "binarySHA256": "fbd237aa39eba2ea3401924222858a34bc7d9f97262a88634927cd8bebe2e07f",
+  "discardedEvidenceUsedAsPass": false,
+  "qemuReturnCode": 0,
+  "reason": "Visual review identified OVMF splash and uninitialized framebuffer in early menu/gear captures; center-white-only readiness was insufficient.",
+  "correction": "Require five colored tiles and central logo in consecutive frames, recheck menu before sending navigation, then capture settled gear selection.",
+  "rejectedGearSHA256": "5ffff095efc80e6e4cd2d6e37bdb795bb1842e2b5023550e9a64ad55fc3024da",
+  "rejectedMenuSHA256": "40d5f8145004606fbb16ac7bd24b62234d76ff87a3683a9370ed92c01f15a8f4",
+  "rejectedReportSHA256": "ee24711668bd47881d0ada5638ab6c0ad9a80d6f359bd2e35b1d8ab3de5e6d78"
+}

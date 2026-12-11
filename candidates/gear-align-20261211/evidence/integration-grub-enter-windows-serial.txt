@@ -1,0 +1,116 @@
+[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01H[2J[01;01H[=3h[2J[01;01HBdsDxe: loading Boot0001 "UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:01.0-2" from PciRoot(0x0)/Pci(0x1,0x0)/USB(0x1,0x0)
+BdsDxe: starting Boot0001 "UEFI QEMU QEMU USB HARDDRIVE 1-0000:00:01.0-2" from PciRoot(0x0)/Pci(0x1,0x0)/USB(0x1,0x0)
+[H[J[1;1HTEST_CONFIG_STARTEDTEST_CONFIG_STARTED
+
+[0m[30m[40m[2J[01;01H[0m[37m[40mTBUI_MODE 2560 1600 1 2560 16384000 0
+TBUI_DEFAULT 1 1 1 0
+TBUI_SELECTION 0 0
+TBUI_GOP 0 29
+TBUI_EDID 0 0
+TBUI_PCI unknown
+TBUI_SCREEN 0 0 0 40 1
+TBUI_MEMORY 257105726 203955712
+TBUI_STARTUP 1153132 1344627
+TBUI_FRAME 1419425 8025 4441 1820688 800 1
+TBUI_CAROUSEL 0 0
+TBUI_FRAME 1436224 7843 2137 924968 803 1
+TBUI_CAROUSEL 1 0
+TBUI_FRAME 1453024 8377 1712 924968 812 1
+TBUI_CAROUSEL 2 0
+TBUI_FRAME 1469727 7284 1617 924968 826 1
+TBUI_CAROUSEL 3 0
+TBUI_FRAME 1486590 7464 1912 924968 844 1
+TBUI_CAROUSEL 4 0
+TBUI_FRAME 1503313 7533 1933 924968 867 1
+TBUI_CAROUSEL 5 0
+TBUI_FRAME 1520031 7997 1766 924968 892 1
+TBUI_CAROUSEL 6 0
+TBUI_FRAME 1536750 6906 1581 924968 921 1
+TBUI_CAROUSEL 7 0
+TBUI_FRAME 1553472 7176 1752 924968 951 1
+TBUI_CAROUSEL 8 0
+TBUI_FRAME 1570224 7042 1811 924968 983 1
+TBUI_CAROUSEL 9 0
+TBUI_FRAME 1586941 6215 1398 924968 1016 1
+TBUI_CAROUSEL 10 0
+TBUI_FRAME 1603673 5996 1291 924968 1050 1
+TBUI_CAROUSEL 11 0
+TBUI_FRAME 1620384 4803 1347 924968 1083 1
+TBUI_CAROUSEL 12 0
+TBUI_FRAME 1637083 5465 1405 924968 1115 1
+TBUI_CAROUSEL 13 0
+TBUI_FRAME 1653827 6318 1441 924968 1146 1
+TBUI_CAROUSEL 14 0
+TBUI_FRAME 1670539 6021 2985 924968 1176 1
+TBUI_CAROUSEL 15 0
+TBUI_FRAME 1687238 5320 2786 924968 1203 1
+TBUI_CAROUSEL 16 0
+TBUI_FRAME 1703954 5902 1818 924968 1226 1
+TBUI_CAROUSEL 17 0
+TBUI_FRAME 1720668 5321 1577 924968 1246 1
+TBUI_CAROUSEL 18 0
+TBUI_FRAME 1737371 5454 1675 924968 1262 1
+TBUI_CAROUSEL 19 0
+TBUI_FRAME 1754087 5426 1353 924968 1273 1
+TBUI_CAROUSEL 20 0
+TBUI_FRAME 1770796 4955 1676 924968 1279 1
+TBUI_CAROUSEL 21 0
+TBUI_FRAME 1787516 5141 1649 924968 1280 1
+TBUI_CAROUSEL 22 0
+TBUI_FRAME 1804325 2823 628 236544 1280 1
+TBUI_CAROUSEL 23 0
+TBUI_FRAME 1821061 3158 651 236544 1280 1
+TBUI_CAROUSEL 24 0
+TBUI_FRAME 1837773 2288 536 236544 1280 1
+TBUI_CAROUSEL 25 0
+TBUI_FRAME 1854505 2869 552 236544 1280 1
+TBUI_CAROUSEL 26 0
+TBUI_FRAME 1871227 1949 576 236544 1280 1
+TBUI_CAROUSEL 27 0
+TBUI_FRAME 1887936 2653 589 236544 1280 1
+TBUI_CAROUSEL 28 0
+TBUI_FRAME 1904654 2023 475 236544 1280 1
+TBUI_CAROUSEL 29 0
+TBUI_FRAME 1921370 2155 386 236544 1280 1
+TBUI_CAROUSEL 30 0
+TBUI_FRAME 1938091 2050 537 236544 1280 1
+TBUI_CAROUSEL 31 0
+TBUI_FRAME 1954810 2246 537 236544 1280 1
+TBUI_CAROUSEL 32 0
+TBUI_FRAME 1971549 2021 467 236544 1280 1
+TBUI_CAROUSEL 33 0
+TBUI_FRAME 1988263 1816 417 236544 1280 1
+TBUI_CAROUSEL 34 0
+TBUI_FRAME 2004975 1778 422 236544 1280 1
+TBUI_CAROUSEL 35 0
+TBUI_FRAME 2021690 2555 491 236544 1280 1
+TBUI_CAROUSEL 36 0
+TBUI_FRAME 2038403 1851 488 236544 1280 1
+TBUI_CAROUSEL 37 0
+TBUI_FRAME 2066689 1943 695 236544 1280 1
+TBUI_CAROUSEL 38 0
+TBUI_FRAME 2083407 2082 580 236544 1280 1
+TBUI_CAROUSEL 39 0
+TBUI_STATS 40 0
+TBUI_EXIT 0
+[H[J[1;1HTEST_DISPATCH=windowsTEST_DISPATCH=windows
+
+[0m[30m[40m[2J[01;01H[0m[37m[40m[H[J[1;1HTEST_AFTER_WRAPPERTEST_AFTER_WRAPPER
+
+TEST_READY=yesTEST_READY=yes
+
+TEST_DEFAULT=macosTEST_DEFAULT=macos
+
+TEST_MENU_DEFAULT=triboot-usb-macosTEST_MENU_DEFAULT=triboot-usb-macos
+
+TEST_REPORT_DONETEST_REPORT_DONE
+
+[?25l[m[H[J[1;1H[2;30HGNU GRUB  version 2.14
+
+[m[4;2H+----------------------------------------------------------------------------+[5;2H|[5;79H|[6;2H|[6;79H|[7;2H|[7;79H|[8;2H|[8;79H|[9;2H|[9;79H|[10;2H|[10;79H|[11;2H|[11;79H|[12;2H|[12;79H|[13;2H|[13;79H|[14;2H|[14;79H|[15;2H|[15;79H|[16;2H|[16;79H|[17;2H+----------------------------------------------------------------------------+[m[18;2H[19;2H[m     Use the ^ and v keys to select which entry is highlighted.          
+      Press enter to boot the selected OS, `e' to edit the commands       
+      before booting or `c' for a command-line.                           [5;80H [7m[5;3H*Isolated verification finished                                             [m[5;78H[m[m[6;3H                                                                            [m[6;78H[m[m[7;3H                                                                            [m[7;78H[m[m[8;3H                                                                            [m[8;78H[m[m[9;3H                                                                            [m[9;78H[m[m[10;3H                                                                            [m[10;78H[m[m[11;3H                                                                            [m[11;78H[m[m[12;3H                                                                            [m[12;78H[m[m[13;3H                                                                            [m[13;78H[m[m[14;3H                                                                            [m[14;78H[m[m[15;3H                                                                            [m[15;78H[m[m[16;3H                                                                            [m[16;78H[m[16;80H [5;78H[0m[30m[40m[2J[01;01H[0m[37m[40m[02;40HGNU GRUB  version 2.14
+
+[04;02H┌────────────────────────────────────────────────────────────────────────────────────────────────┐[05;02H││[06;02H││[07;02H││[08;02H││[09;02H││[10;02H││[11;02H││[12;02H││[13;02H││[14;02H││[15;02H││[16;02H││[17;02H││[18;02H││[19;02H││[20;02H││[21;02H││[22;02H││[23;02H││[24;02H└────────────────────────────────────────────────────────────────────────────────────────────────┘[25;02H[26;02H     Use the ▲ and ▼ keys to select which entry is highlighted.                              
+      Press enter to boot the selected OS, `e' to edit the commands before booting or `c' for 
+      a command-line.                                                                          [0m[30m[47m[05;03H*Isolated verification finished                                                                 [0m[37m[40m[06;03H                                                                                                [07;03H                                                                                                [08;03H                                                                                                [09;03H                                                                                                [10;03H                                                                                                [11;03H                                                                                                [12;03H                                                                                                [13;03H                                                                                                [14;03H                                                                                                [15;03H                                                                                                [16;03H                                      

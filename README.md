@@ -4,7 +4,7 @@
 
 **当前版本是 2026-12-11「设置齿轮与圆环对齐版」。** 该版于当日 **12:43（北京时间）**部署到已核验身份的既定 SanDisk U 盘，并完成独立进程的无缓冲读回复核。此次只替换 `EFI/TribootSnap/Picker.efi`，其余 **832 个受保护文件未变**，默认系统仍为 **Windows**。文件部署、隔离启动与实体画面验收是三件事：**本版尚未重启主机、未完成实体 UEFI 画面和三系统真实启动验收，不能宣称实体屏幕无闪烁。**
 
-[使用说明](docs/zh-CN/使用说明.md) · [开发与验证](docs/zh-CN/开发与验证.md) · [当前候选说明](candidates/gear-align-20261211/README.md) · [部署摘要](candidates/gear-align-20261211/deployment-summary.json) · [隔离集成摘要](candidates/gear-align-20261211/integration-summary.json) · [历史预览与来源](docs/preview/README.md)
+[使用说明](docs/zh-CN/使用说明.md) · [开发与验证](docs/zh-CN/开发与验证.md) · [当前候选说明](candidates/gear-align-20261211/README.md) · [部署摘要](candidates/gear-align-20261211/deployment-summary.json) · [隔离集成摘要](candidates/gear-align-20261211/integration-summary.json) · [历史预览与来源](docs/preview/README.md) · [任务收尾规范](docs/zh-CN/任务收尾规范.md) · [本次清理与收尾记录](docs/maintenance/20261211-任务收尾记录.md)
 
 ## 当前 EFI 界面
 

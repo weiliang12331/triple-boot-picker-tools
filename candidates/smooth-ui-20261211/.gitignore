@@ -1,0 +1,10 @@
+# 测试盘、缓存与私有运行资料不归档
+/stage/
+/tests/runs/
+/__pycache__/
+*.pdb
+*.img
+*.fd
+*.exe
+*.log
+# artifacts 下两个候选 EFI 和配套 assets.bin 是本阶段交付物，明确保留。

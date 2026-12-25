@@ -1,0 +1,7 @@
+# 源码和冻结证据逐字节保存。
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.efi binary
+*.bin binary
+*.png binary
+*.webp binary
+evidence/*serial* -whitespace

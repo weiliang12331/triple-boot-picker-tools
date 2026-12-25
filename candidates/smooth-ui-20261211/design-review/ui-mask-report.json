@@ -1,0 +1,2040 @@
+{
+  "status": "UI_MASKS_GENERATED_AND_VERIFIED",
+  "generator": "generate_ui_masks.py",
+  "generatorSHA256": "10c138836403a7ff543c84eeab0a39c1cd85a83cb48482d835eca92bf4875f7c",
+  "font": "Microsoft YaHei / 微软雅黑",
+  "fontFile": "msyh.ttc",
+  "fontSHA256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f",
+  "fontIndex": 0,
+  "fontFileCopied": false,
+  "runtime": {
+    "python": "3.12.14",
+    "pillow": "12.3.0",
+    "dontWriteBytecode": true,
+    "utf8Mode": 1
+  },
+  "referenceHeader": "../gear-align-20261211/src/ui_zh.h",
+  "referenceHeaderSHA256": "b820f4e95b06b7fdfa9e26e3197c1c8af2e45f2f9ef1193c03f667eb56a2d6e0",
+  "statusTexts": [
+    "默认启动 · Windows",
+    "默认启动 · macOS",
+    "默认启动 · Ubuntu",
+    "已设为默认 · Windows",
+    "已设为默认 · macOS",
+    "已设为默认 · Ubuntu",
+    "保存失败，请重试",
+    "仅可将系统设为默认",
+    "当前固件不支持组合键"
+  ],
+  "carouselLabels": [
+    "Windows",
+    "macOS",
+    "Ubuntu",
+    "FirPE",
+    "工具",
+    "安装/修复",
+    "安全图形",
+    "秒",
+    "秒后自动启动"
+  ],
+  "iconLabels": [
+    "救援"
+  ],
+  "diagnosticLabels": [
+    "屏幕诊断 第一版",
+    "按F2或Esc返回，倒计时已取消",
+    "实际使用的图形接口",
+    "关联方式：相同接口",
+    "关联方式：设备路径控制器",
+    "关联方式：同帧缓存接口",
+    "关联方式：未知",
+    "图形设备编号：",
+    "类别与版本：",
+    "设备地址：",
+    "模式 宽/高/序号：",
+    "像素格式/步长：",
+    "显示器识别数据 宽/高：",
+    "动画帧数：",
+    "绘制耗时 最近/平均/最大：",
+    "传送耗时 最近/平均/最大：",
+    "提交区域 最近/最大：",
+    "提交像素：",
+    "单帧预算 16667 微秒·不支持同步",
+    "未访问显卡寄存器",
+    "未测量扫描线/面板刷新率",
+    "左右切换后按F2记录耗时",
+    "处理器计时不代表屏幕刷新率",
+    "设备号未确认",
+    "未知"
+  ],
+  "statusCount": 9,
+  "labelCount": 9,
+  "counterCount": 10,
+  "debugCount": 25,
+  "fontSizesRawPx": {
+    "status": 32,
+    "label0Through7": 32,
+    "legacyUnusedIconLabel": 28,
+    "debug": 32,
+    "label8AndCounter": 24
+  },
+  "countdown": {
+    "suffixText": "秒后自动启动",
+    "fontSizeRawPx": 24,
+    "commonRawHeight": 32,
+    "commonBaselineRawY": 25,
+    "cellWidthRaw": 16,
+    "cellCount": 2,
+    "fixedPrefixWidthRaw": 32,
+    "allDigitsSameDimensions": true,
+    "allDigitsInkHorizontallyCentered": true,
+    "fontMetrics": {
+      "ascent": 26,
+      "descent": 7
+    },
+    "renderingContract": "build_mask_surface: scaled(rawWidth / 2), scaled(rawHeight / 2)",
+    "display2560x1600Scale2": {
+      "fontPx": 24,
+      "cellWidthPx": 16,
+      "heightPx": 32
+    },
+    "integration": "绘制层固定预留两个 digit cell，suffix 同 y；本脚本不修改 picker.c。"
+  },
+  "checks": {
+    "rleArrayCount": 54,
+    "allRleRoundtripsPassed": true,
+    "allHeaderRoundtripsPassed": true,
+    "allLegacyMasksDecoded": true,
+    "unchangedNonCountdownCount": 43,
+    "unchangedNonCountdownMasks": [
+      "status_runs_0",
+      "status_runs_1",
+      "status_runs_2",
+      "status_runs_3",
+      "status_runs_4",
+      "status_runs_5",
+      "status_runs_6",
+      "status_runs_7",
+      "status_runs_8",
+      "label_runs_0",
+      "label_runs_1",
+      "label_runs_2",
+      "label_runs_3",
+      "label_runs_4",
+      "label_runs_5",
+      "label_runs_6",
+      "label_runs_7",
+      "icon_label_runs_0",
+      "debug_runs_0",
+      "debug_runs_1",
+      "debug_runs_2",
+      "debug_runs_3",
+      "debug_runs_4",
+      "debug_runs_5",
+      "debug_runs_6",
+      "debug_runs_7",
+      "debug_runs_8",
+      "debug_runs_9",
+      "debug_runs_10",
+      "debug_runs_11",
+      "debug_runs_12",
+      "debug_runs_13",
+      "debug_runs_14",
+      "debug_runs_15",
+      "debug_runs_16",
+      "debug_runs_17",
+      "debug_runs_18",
+      "debug_runs_19",
+      "debug_runs_20",
+      "debug_runs_21",
+      "debug_runs_22",
+      "debug_runs_23",
+      "debug_runs_24"
+    ],
+    "allNonCountdownPixelsEqualToReference": true,
+    "debugHas25EntriesAndUnsupportedSyncMeaning": true,
+    "referenceUnchanged": true,
+    "fontUnchanged": true
+  },
+  "header": {
+    "path": "src/ui_zh.h",
+    "sha256": "c366a65b67794858ce3800a49aa1f05139078d69c17aec1dbbe1841d6dde8f21",
+    "bytes": 631666,
+    "numbersPerLine": 24,
+    "maxLineChars": 91
+  },
+  "masks": [
+    {
+      "group": "status",
+      "index": 0,
+      "text": "默认启动 · Windows",
+      "fontSizeRawPx": 32,
+      "widthRaw": 298,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        296,
+        5
+      ],
+      "advanceRaw": 296.0,
+      "alphaBBox": [
+        1,
+        4,
+        296,
+        36
+      ],
+      "rleBytes": 5772,
+      "pixelSHA256": "3999635fdda7fac14d07f2aef171b236d51f525504074421a872786f95dcad99",
+      "rleSHA256": "2cf4531e62d7f9a03da95e9d42f0862e49c9a1235109c6d2d94e4971dc04d266",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        4,
+        298,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 1,
+      "text": "默认启动 · macOS",
+      "fontSizeRawPx": 32,
+      "widthRaw": 264,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        262,
+        5
+      ],
+      "advanceRaw": 262.0,
+      "alphaBBox": [
+        1,
+        4,
+        262,
+        36
+      ],
+      "rleBytes": 4882,
+      "pixelSHA256": "6ffc69a982f0b0d17c947b76f5302344e79633984f5e0082a8e60c8b5c798f6c",
+      "rleSHA256": "944b9b57849833137940353d4373cc40c27bbe91ee0aae012c056db7f9a77c70",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        52,
+        264,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 2,
+      "text": "默认启动 · Ubuntu",
+      "fontSizeRawPx": 32,
+      "widthRaw": 272,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        270,
+        5
+      ],
+      "advanceRaw": 270.0,
+      "alphaBBox": [
+        1,
+        4,
+        268,
+        36
+      ],
+      "rleBytes": 4950,
+      "pixelSHA256": "bcf17e25b1328005d300c222db8755cfd9f5fa445f44d76bd85bc08af447bb77",
+      "rleSHA256": "99941f2ae9b019bb17d04d9dd7f06e6f35f0067d0fe9c561f938c5d4155b32cd",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        100,
+        272,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 3,
+      "text": "已设为默认 · Windows",
+      "fontSizeRawPx": 32,
+      "widthRaw": 330,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        328,
+        5
+      ],
+      "advanceRaw": 328.0,
+      "alphaBBox": [
+        3,
+        4,
+        328,
+        36
+      ],
+      "rleBytes": 6306,
+      "pixelSHA256": "08d891f8a34182cb16bf8fa9a6be97f56339a9a6c20a1efd20f08b01c37fe75a",
+      "rleSHA256": "046d9dbdd1533b32ad900ba93e9e886f8b35cb70f9d28fe119815c647d6564f1",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        148,
+        330,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 4,
+      "text": "已设为默认 · macOS",
+      "fontSizeRawPx": 32,
+      "widthRaw": 296,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        294,
+        5
+      ],
+      "advanceRaw": 294.0,
+      "alphaBBox": [
+        3,
+        4,
+        294,
+        36
+      ],
+      "rleBytes": 5418,
+      "pixelSHA256": "d0ca31d7a2a1d52cabd1ed01c5299f30af68eabb4c4975dff08a749306ce5c80",
+      "rleSHA256": "a63366565cacd7805a0b1fabb02079eebcb583dba97e9bc022396fc80ca2ed33",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        196,
+        296,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 5,
+      "text": "已设为默认 · Ubuntu",
+      "fontSizeRawPx": 32,
+      "widthRaw": 304,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        302,
+        5
+      ],
+      "advanceRaw": 302.0,
+      "alphaBBox": [
+        3,
+        4,
+        300,
+        36
+      ],
+      "rleBytes": 5484,
+      "pixelSHA256": "1182b71ab4590bc99ce6379820aca3d49109d20ec4c7f6b9fe31441977458292",
+      "rleSHA256": "17c30672a0a49fb269991b3e0dc17b1c173ccdea86e9fe1de9607afc8eb55120",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        244,
+        304,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 6,
+      "text": "保存失败，请重试",
+      "fontSizeRawPx": 32,
+      "widthRaw": 258,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        256,
+        5
+      ],
+      "advanceRaw": 256.0,
+      "alphaBBox": [
+        1,
+        4,
+        257,
+        36
+      ],
+      "rleBytes": 4746,
+      "pixelSHA256": "96bfaecef48366066fb63e9c0c8aa4bdb42a29c3bea1c583749f4ae25a758751",
+      "rleSHA256": "c870e48c8dcc29c4b7d192df2ee36df62586d01ec4d6e58bc0a37bf513f693fb",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        292,
+        258,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 7,
+      "text": "仅可将系统设为默认",
+      "fontSizeRawPx": 32,
+      "widthRaw": 290,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        288,
+        5
+      ],
+      "advanceRaw": 288.0,
+      "alphaBBox": [
+        1,
+        4,
+        289,
+        36
+      ],
+      "rleBytes": 6886,
+      "pixelSHA256": "91ac7897ec230402a8bb0981c52ccdf10700caa016f2bb68ce22bc7fd30a87c9",
+      "rleSHA256": "f22888a496aac372f8c4e59491033ca9d60eadfa6bdbc78745ae25a407c78d4d",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        340,
+        290,
+        40
+      ]
+    },
+    {
+      "group": "status",
+      "index": 8,
+      "text": "当前固件不支持组合键",
+      "fontSizeRawPx": 32,
+      "widthRaw": 322,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        320,
+        4
+      ],
+      "advanceRaw": 320.0,
+      "alphaBBox": [
+        2,
+        4,
+        321,
+        35
+      ],
+      "rleBytes": 6164,
+      "pixelSHA256": "02da1c1d1ceae411a2badeb2e004118bb6cd3efbbfe52c0ae7dff3597ab290a3",
+      "rleSHA256": "8073d7292ea49b301e39b168941122bd67848791042b72c236a98a5cbae0ab95",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        388,
+        322,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 0,
+      "text": "Windows",
+      "fontSizeRawPx": 32,
+      "widthRaw": 144,
+      "heightRaw": 40,
+      "baselineRawY": 33,
+      "fontBBoxAtBaseline": [
+        0,
+        -26,
+        142,
+        0
+      ],
+      "advanceRaw": 142.0,
+      "alphaBBox": [
+        1,
+        7,
+        142,
+        33
+      ],
+      "rleBytes": 2794,
+      "pixelSHA256": "da0f539b9c54ad1bb994340dd77c499425db50ce9036fd9a0e9f26906ef7d02b",
+      "rleSHA256": "df0f503351ed6f946f463a726d3367212f09b6b9a6db1d8b93c7de571059226c",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        436,
+        144,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 1,
+      "text": "macOS",
+      "fontSizeRawPx": 32,
+      "widthRaw": 110,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -25,
+        108,
+        0
+      ],
+      "advanceRaw": 108.0,
+      "alphaBBox": [
+        3,
+        7,
+        108,
+        32
+      ],
+      "rleBytes": 1904,
+      "pixelSHA256": "0f87305f1693dbb927ef8564e30db15dd2196b241784e955de569c4b09af0448",
+      "rleSHA256": "276ecf84558c859830b34e990e1d2d7ff073920d01fb9269e8d5e51088fad981",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        484,
+        110,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 2,
+      "text": "Ubuntu",
+      "fontSizeRawPx": 32,
+      "widthRaw": 118,
+      "heightRaw": 40,
+      "baselineRawY": 33,
+      "fontBBoxAtBaseline": [
+        0,
+        -26,
+        116,
+        0
+      ],
+      "advanceRaw": 116.0,
+      "alphaBBox": [
+        3,
+        7,
+        114,
+        33
+      ],
+      "rleBytes": 1970,
+      "pixelSHA256": "e3ed7296693ee82fc1d7a9c45b2f91a45c5303ea5ce2b540dfdb6d1394680338",
+      "rleSHA256": "57a721ecd7406c32f3fe043e934ef18c1eddf7a7c0061548c2807157fee02732",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        532,
+        118,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 3,
+      "text": "FirPE",
+      "fontSizeRawPx": 32,
+      "widthRaw": 78,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -25,
+        76,
+        0
+      ],
+      "advanceRaw": 76.0,
+      "alphaBBox": [
+        4,
+        7,
+        76,
+        32
+      ],
+      "rleBytes": 1136,
+      "pixelSHA256": "1d6aa0a815a6a8251bfbf1cb1b189fa6598f630164310f932a691eb7a4c62659",
+      "rleSHA256": "d13fcfbb95d40d64b6289d6b585126e634f3bc68b522ac91f7a8ef51871e1c04",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        580,
+        78,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 4,
+      "text": "工具",
+      "fontSizeRawPx": 32,
+      "widthRaw": 66,
+      "heightRaw": 40,
+      "baselineRawY": 30,
+      "fontBBoxAtBaseline": [
+        0,
+        -25,
+        64,
+        4
+      ],
+      "advanceRaw": 64.0,
+      "alphaBBox": [
+        1,
+        5,
+        65,
+        34
+      ],
+      "rleBytes": 686,
+      "pixelSHA256": "2c30db642e0f5667ab39e79a4df5c202b79aea775c4ea6341c84144ef0e82ac3",
+      "rleSHA256": "f1fd4568202ae21d115f8d7a8b52561709ad65f5b6e144691d47de3cfc13d817",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        628,
+        66,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 5,
+      "text": "安装/修复",
+      "fontSizeRawPx": 32,
+      "widthRaw": 144,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        142,
+        4
+      ],
+      "advanceRaw": 142.0,
+      "alphaBBox": [
+        1,
+        4,
+        143,
+        36
+      ],
+      "rleBytes": 3254,
+      "pixelSHA256": "38deb7c0d7d71f2fedcd697b4d09f581696b38e4c43db698a4ca2f733e2d627b",
+      "rleSHA256": "5913899af04d79f9dc90573a785f31ab981b2dacc6a0e791faae7081cb59c1b7",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        676,
+        144,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 6,
+      "text": "安全图形",
+      "fontSizeRawPx": 32,
+      "widthRaw": 130,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        128,
+        4
+      ],
+      "advanceRaw": 128.0,
+      "alphaBBox": [
+        1,
+        4,
+        129,
+        36
+      ],
+      "rleBytes": 2702,
+      "pixelSHA256": "a4af514e127b66897589d4e197cf21307eff8305dfc18d2de39c0396545730cd",
+      "rleSHA256": "bc9d80799b2bb1496df7f04cf557492b09eaf1eb1d8815737b2f764047cd6a57",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        724,
+        130,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 7,
+      "text": "秒",
+      "fontSizeRawPx": 32,
+      "widthRaw": 34,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        32,
+        4
+      ],
+      "advanceRaw": 32.0,
+      "alphaBBox": [
+        1,
+        4,
+        33,
+        35
+      ],
+      "rleBytes": 934,
+      "pixelSHA256": "6e95fc418aad6b044c9732a353775a44c5f6249cbdeb110f4b11f7e29c9554c9",
+      "rleSHA256": "da123485ac4d9db38eddf1347444d2e0fd0480eb88aa64757ce6458a2e31c170",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        772,
+        34,
+        40
+      ]
+    },
+    {
+      "group": "label",
+      "index": 8,
+      "text": "秒后自动启动",
+      "fontSizeRawPx": 24,
+      "widthRaw": 146,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -20,
+        144,
+        3
+      ],
+      "advanceRaw": 144.0,
+      "alphaBBox": [
+        1,
+        5,
+        144,
+        28
+      ],
+      "rleBytes": 2678,
+      "pixelSHA256": "8dbc3241a132dcb50686e58e4a24a451cb67577bbcffe7f0f7e29788be638f25",
+      "rleSHA256": "239a2c8a75008431099963b0738bae05cc4b1cac01185304e3abf90d8ae28e83",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        820,
+        146,
+        32
+      ]
+    },
+    {
+      "group": "icon_label",
+      "index": 0,
+      "text": "救援",
+      "fontSizeRawPx": 28,
+      "widthRaw": 58,
+      "heightRaw": 40,
+      "baselineRawY": 29,
+      "fontBBoxAtBaseline": [
+        0,
+        -23,
+        56,
+        4
+      ],
+      "advanceRaw": 56.0,
+      "alphaBBox": [
+        1,
+        6,
+        57,
+        33
+      ],
+      "rleBytes": 1654,
+      "pixelSHA256": "4fa8dfe23889ff7c0a0c1664208856b629e7695b06cc4ca970b979ff6747d021",
+      "rleSHA256": "f47d3d5649e4f0aab29b435f969fd8d7633e24a9b73c56809d49f6da64786b8c",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        860,
+        58,
+        40
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 0,
+      "text": "0",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        1,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 318,
+      "pixelSHA256": "79cef87cb0fe7528b7f4fb9a113958a5ca53e68c92218e637cf8b7cd6f750ec0",
+      "rleSHA256": "7db46850483bbccd727c7cba19ac554ec0a9e6505d1fef9f4e2fd6cff558feda",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        908,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 1,
+      "text": "1",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        4,
+        7,
+        11,
+        25
+      ],
+      "rleBytes": 172,
+      "pixelSHA256": "8b7d68ed6506043d4804c1ffa2a63309b7fc1d9be2169cd1dea8ddc71902d669",
+      "rleSHA256": "21ba16ae4dd2908cd30cc6b19e051b3803979a75195432f7b5c6682faa103b70",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        948,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 2,
+      "text": "2",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 224,
+      "pixelSHA256": "0191bc5dcc758d161e1d6a704ddb735b3a30551d71f66da48491ce8776153c03",
+      "rleSHA256": "25b9c7e7d1a9949f45f0f1f52db87daabc516d409df392b2f2c8f0e567281c09",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        988,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 3,
+      "text": "3",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 250,
+      "pixelSHA256": "2f332b270583125d6e3fee62b49ca62f4536c24d417932f15f946e1b39366c33",
+      "rleSHA256": "66ce02ffa937e6ccca61bf66e9b1415375500d9022129c77e4281a4e340d52b8",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1028,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 4,
+      "text": "4",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        1,
+        7,
+        15,
+        25
+      ],
+      "rleBytes": 230,
+      "pixelSHA256": "652ee42dbf55e9139c7c46c3f0f8cdf50561015f0c49b412415813a58181f9ee",
+      "rleSHA256": "fab7c4caf713ff241fe1cf1f8f99453a602e3a6b3ef942d20b634819c3ebb9c0",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1068,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 5,
+      "text": "5",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        13,
+        25
+      ],
+      "rleBytes": 216,
+      "pixelSHA256": "2e0b0cb8c5d5341e810b946c7c8ce103880443626cfe153591a07c0379df625e",
+      "rleSHA256": "f05ad20875114936a2c6fa6151d8f4a47fc86cb9f9b13157ce9879f9a4558c7f",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1108,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 6,
+      "text": "6",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        1,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 306,
+      "pixelSHA256": "689b2042c96e85b711632434a180980a8d96132976d6fb3aedff0c2eba97902d",
+      "rleSHA256": "89b4b443a09aae90bd74b2a1ac1aa5e92562fc8f1b07e9c1ca37f96c9c3c6bf5",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1148,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 7,
+      "text": "7",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 168,
+      "pixelSHA256": "fe3bdecb4ff176bc8ea8a425a3bca9d0f49380feed92d5c54236637020d001b4",
+      "rleSHA256": "c03dd84efe7b9aaf95c6c3b12e96ab3a65f57b97215c912963b9f30fa374a8e9",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1188,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 8,
+      "text": "8",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 338,
+      "pixelSHA256": "141ffaffc08575289008bee05a5249b1738fe9120460493d03497d9e130d3756",
+      "rleSHA256": "e04a0e38f846c3b98f17f57eeee7cd0034119bfc3874b35e249a9aa68dfae383",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1228,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "counter",
+      "index": 9,
+      "text": "9",
+      "fontSizeRawPx": 24,
+      "widthRaw": 16,
+      "heightRaw": 32,
+      "baselineRawY": 25,
+      "fontBBoxAtBaseline": [
+        0,
+        -18,
+        14,
+        0
+      ],
+      "advanceRaw": 14.0,
+      "alphaBBox": [
+        2,
+        7,
+        14,
+        25
+      ],
+      "rleBytes": 312,
+      "pixelSHA256": "af9b7f970555a1a60c9efb2f25e2ed550ecbaf730a6c58074f1452096a0460e3",
+      "rleSHA256": "660f70c5f8b63b2b92490838680a454e7f4d2fb1e0c3ee3a8b95bdb07dafcd4c",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": false,
+      "atlasRectXYWH": [
+        4,
+        1268,
+        16,
+        32
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 0,
+      "text": "屏幕诊断 第一版",
+      "fontSizeRawPx": 32,
+      "widthRaw": 236,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        233,
+        4
+      ],
+      "advanceRaw": 233.0,
+      "alphaBBox": [
+        1,
+        4,
+        234,
+        36
+      ],
+      "rleBytes": 4840,
+      "pixelSHA256": "fee784c8caae9f695ad8d778a06a499e10ce51566884770b5e5ae2fa5b094787",
+      "rleSHA256": "9f61e39e9477b10c5597d4fd18068cd0b8c01faa606ee49bdb263f69c9627ad9",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1308,
+        236,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 1,
+      "text": "按F2或Esc返回，倒计时已取消",
+      "fontSizeRawPx": 32,
+      "widthRaw": 440,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        437,
+        5
+      ],
+      "advanceRaw": 437.0,
+      "alphaBBox": [
+        1,
+        4,
+        437,
+        36
+      ],
+      "rleBytes": 8578,
+      "pixelSHA256": "9e80c3452edcfaec04b22a4b686cb0a31b39720cd77b577b899c18c244d004ea",
+      "rleSHA256": "58ee0a702a60b4e8cdfd3d093851e9949cf68f4f4ba0886c09090414a7cc96ac",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1356,
+        440,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 2,
+      "text": "实际使用的图形接口",
+      "fontSizeRawPx": 32,
+      "widthRaw": 290,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        288,
+        4
+      ],
+      "advanceRaw": 288.0,
+      "alphaBBox": [
+        1,
+        4,
+        286,
+        36
+      ],
+      "rleBytes": 6600,
+      "pixelSHA256": "2d1d3da38cb8d4f39b938289091848772f8a1dffb256d789670fa607fe3d9e09",
+      "rleSHA256": "945dea64707c4e0e7f7c22e7d246d0d45a90f74db403f740cd5ebfcfe90a039a",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1404,
+        290,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 3,
+      "text": "关联方式：相同接口",
+      "fontSizeRawPx": 32,
+      "widthRaw": 290,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -29,
+        288,
+        5
+      ],
+      "advanceRaw": 288.0,
+      "alphaBBox": [
+        1,
+        3,
+        286,
+        37
+      ],
+      "rleBytes": 5110,
+      "pixelSHA256": "d7c30d9433fa544593c315b3f25fae2c53f4d42648567213f4c41bacd3cb10b8",
+      "rleSHA256": "3d0b85e5bd817cb74abeddd1fb8e293824128b57202e5c988ab2490577e2c982",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1452,
+        290,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 4,
+      "text": "关联方式：设备路径控制器",
+      "fontSizeRawPx": 32,
+      "widthRaw": 386,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -29,
+        384,
+        5
+      ],
+      "advanceRaw": 384.0,
+      "alphaBBox": [
+        1,
+        3,
+        385,
+        37
+      ],
+      "rleBytes": 7934,
+      "pixelSHA256": "050dbb438ea74ae8b94eb600b2f60c9bdf8b2a85a21b7d6436bb5e9940dde8d1",
+      "rleSHA256": "b73a77d07a128e1e215eb01219b5c30642a2083c3c6d804e3a68dec1fbaf4d08",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1500,
+        386,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 5,
+      "text": "关联方式：同帧缓存接口",
+      "fontSizeRawPx": 32,
+      "widthRaw": 354,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -29,
+        352,
+        5
+      ],
+      "advanceRaw": 352.0,
+      "alphaBBox": [
+        1,
+        3,
+        350,
+        37
+      ],
+      "rleBytes": 6806,
+      "pixelSHA256": "843e224593507e451c22634d4e2f8c0aeb7116bda347f24a14a806696ec853c5",
+      "rleSHA256": "7ccf8b22ff15cf8561961efba3543bb04a48891c0714734ed3e344ab5b6e9e06",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1548,
+        354,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 6,
+      "text": "关联方式：未知",
+      "fontSizeRawPx": 32,
+      "widthRaw": 226,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -29,
+        224,
+        5
+      ],
+      "advanceRaw": 224.0,
+      "alphaBBox": [
+        1,
+        3,
+        224,
+        37
+      ],
+      "rleBytes": 3744,
+      "pixelSHA256": "626e9267276f8404b4a0c9175befa3eec53d0612f26a842bb7b7b5928e9b4c0b",
+      "rleSHA256": "6061f964cc1992c3aea9a63644c4f725ebbda1f2668d0a0b840e66d124db858c",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1596,
+        226,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 7,
+      "text": "图形设备编号：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 226,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        224,
+        5
+      ],
+      "advanceRaw": 224.0,
+      "alphaBBox": [
+        3,
+        3,
+        204,
+        36
+      ],
+      "rleBytes": 4592,
+      "pixelSHA256": "8b471f434d683fb2acf343a2b3480914441fb14c0db65dbf47e093c5d0711faa",
+      "rleSHA256": "0ccdd46ed13c83c44ee3ef07fff5336f916042108d2178767745b6dc900c8fdd",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1644,
+        226,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 8,
+      "text": "类别与版本：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 194,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        192,
+        5
+      ],
+      "advanceRaw": 192.0,
+      "alphaBBox": [
+        1,
+        4,
+        172,
+        36
+      ],
+      "rleBytes": 3608,
+      "pixelSHA256": "b6704a18b91f69103df518e34b7cd721428d45a433b10f88f4f15f726773e60a",
+      "rleSHA256": "fe032da1bc403a413b1e3b807f27718822ecbd3abc9c6128705af99a5a3da094",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1692,
+        194,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 9,
+      "text": "设备地址：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 162,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        160,
+        4
+      ],
+      "advanceRaw": 160.0,
+      "alphaBBox": [
+        1,
+        4,
+        140,
+        35
+      ],
+      "rleBytes": 2980,
+      "pixelSHA256": "5a0a707bb492413a4122726e98cce280f681b6fba1bc50785073b15994fbcee1",
+      "rleSHA256": "c8f953075d4f8fda3150aada7e7b850592fa89971df32a6b45eacd1531d87f9c",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1740,
+        162,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 10,
+      "text": "模式 宽/高/序号：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 264,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        261,
+        4
+      ],
+      "advanceRaw": 261.0,
+      "alphaBBox": [
+        1,
+        4,
+        241,
+        35
+      ],
+      "rleBytes": 4078,
+      "pixelSHA256": "05f4b4235785ee7a1f265944b366d53aee35f51c0a4048109e4c23aaff3d9437",
+      "rleSHA256": "fedf0c151becee5e262d8c2ca782967cb224db5964882154d425e6db5ec2e99e",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1788,
+        264,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 11,
+      "text": "像素格式/步长：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 240,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        238,
+        5
+      ],
+      "advanceRaw": 238.0,
+      "alphaBBox": [
+        1,
+        3,
+        218,
+        36
+      ],
+      "rleBytes": 4766,
+      "pixelSHA256": "ac4b291429813b38db78721e8d7b155adce8e0d0f7465848e5a013129b79404d",
+      "rleSHA256": "376baf8e4b3c65b3fc7b7565477c9d3f0e526c10cebd799fdd26208def5399ab",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1836,
+        240,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 12,
+      "text": "显示器识别数据 宽/高：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 346,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        343,
+        5
+      ],
+      "advanceRaw": 343.0,
+      "alphaBBox": [
+        1,
+        4,
+        323,
+        36
+      ],
+      "rleBytes": 6654,
+      "pixelSHA256": "7747ed5ccff9d2b50c6560fc019ab614f28b7a6b191c58290ccfea9ca09affaa",
+      "rleSHA256": "ed9171f73eb97f59ccce432bd15556b50781c210403b939d2efa1f9522e3d872",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1884,
+        346,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 13,
+      "text": "动画帧数：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 162,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        160,
+        5
+      ],
+      "advanceRaw": 160.0,
+      "alphaBBox": [
+        1,
+        4,
+        140,
+        36
+      ],
+      "rleBytes": 3442,
+      "pixelSHA256": "de283b4fa250b8a7a5c23cca51f8d7de4f1e0d04e61daf52eef1e9243b28ee29",
+      "rleSHA256": "653772dd5acc85ec5dd08be7bc12512c466b3e1eaacbe4b311558817f9706aca",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1932,
+        162,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 14,
+      "text": "绘制耗时 最近/平均/最大：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 392,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        389,
+        5
+      ],
+      "advanceRaw": 389.0,
+      "alphaBBox": [
+        1,
+        4,
+        369,
+        36
+      ],
+      "rleBytes": 7638,
+      "pixelSHA256": "175a558e0e75feef852ef0affcffa23a604c02f2b24bcc97aba0dcc9419f10e2",
+      "rleSHA256": "511a409d4ed97b4d21f59cebc77f3d295fce739512ea65a1b1e960a3c21ec7fd",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        1980,
+        392,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 15,
+      "text": "传送耗时 最近/平均/最大：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 392,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        389,
+        5
+      ],
+      "advanceRaw": 389.0,
+      "alphaBBox": [
+        1,
+        4,
+        369,
+        36
+      ],
+      "rleBytes": 7250,
+      "pixelSHA256": "4a6e7f4ef144cc784ee6de3bf46eae4e12e8afd57ac82eca90cb2366db98dc01",
+      "rleSHA256": "190e07f94a357ea2a7e4e9ba4b6a48b66346a1982f213ab9fc32729d8c9d9487",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2028,
+        392,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 16,
+      "text": "提交区域 最近/最大：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 314,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        311,
+        5
+      ],
+      "advanceRaw": 311.0,
+      "alphaBBox": [
+        1,
+        4,
+        291,
+        36
+      ],
+      "rleBytes": 5766,
+      "pixelSHA256": "bb542385df75939453db5655c6f8507be5ecfa3dbf63e3f3f0d078f8f574aaba",
+      "rleSHA256": "506e2e12e9a2bc49e7ebd7b5b5e08fec4c2ef94829110eb181c03d1d9c868d7b",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2076,
+        314,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 17,
+      "text": "提交像素：",
+      "fontSizeRawPx": 32,
+      "widthRaw": 162,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        160,
+        5
+      ],
+      "advanceRaw": 160.0,
+      "alphaBBox": [
+        1,
+        3,
+        140,
+        36
+      ],
+      "rleBytes": 3310,
+      "pixelSHA256": "70b5bc1acfea4e2d3354ca3c72a8436796f474795560efc160e6d36fed527871",
+      "rleSHA256": "7fa4fd42a8217862165fa5c6ec494cc18d2f1e4da1dc84d9ac109fa4b1062a94",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2124,
+        162,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 18,
+      "text": "单帧预算 16667 微秒·不支持同步",
+      "fontSizeRawPx": 32,
+      "widthRaw": 476,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        473,
+        5
+      ],
+      "advanceRaw": 473.0,
+      "alphaBBox": [
+        1,
+        3,
+        474,
+        36
+      ],
+      "rleBytes": 9538,
+      "pixelSHA256": "61c61a4e5ee1e735c430c2a8583c63795346ef46d26b7b65686b29f13e402858",
+      "rleSHA256": "5d62fe2e4883d78503f05a09d09f812518002361203ff8d9f7f45fcd413d5f9b",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2172,
+        476,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 19,
+      "text": "未访问显卡寄存器",
+      "fontSizeRawPx": 32,
+      "widthRaw": 258,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        256,
+        5
+      ],
+      "advanceRaw": 256.0,
+      "alphaBBox": [
+        1,
+        3,
+        257,
+        36
+      ],
+      "rleBytes": 4674,
+      "pixelSHA256": "a523a23b03c7c822e1f2d8b2b50942dd03030987d025a4550d19acca26c32d11",
+      "rleSHA256": "993b222c789e93bc84803329be64279b743cf78b34f9b00924da18baad76ffe2",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2220,
+        258,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 20,
+      "text": "未测量扫描线/面板刷新率",
+      "fontSizeRawPx": 32,
+      "widthRaw": 368,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        366,
+        4
+      ],
+      "advanceRaw": 366.0,
+      "alphaBBox": [
+        1,
+        4,
+        367,
+        36
+      ],
+      "rleBytes": 8770,
+      "pixelSHA256": "9507c2777d56e6c9e333ad993ea732aa5e19c0c3961fb3f8be54c779d807f09b",
+      "rleSHA256": "bc11175589fb7cba9e99c93576d029de43a4f5fe7f22142093fa211ea902020f",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2268,
+        368,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 21,
+      "text": "左右切换后按F2记录耗时",
+      "fontSizeRawPx": 32,
+      "widthRaw": 358,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        356,
+        5
+      ],
+      "advanceRaw": 356.0,
+      "alphaBBox": [
+        1,
+        4,
+        357,
+        36
+      ],
+      "rleBytes": 6982,
+      "pixelSHA256": "25543bd27ab3f744955ed0c11e4d455da1bebb51c90fd025eacdc6a734721b2d",
+      "rleSHA256": "9b194be75e6f8d2fdb724a7f1d09774892ddc0fcca7934e18566aab5ae12941b",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2316,
+        358,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 22,
+      "text": "处理器计时不代表屏幕刷新率",
+      "fontSizeRawPx": 32,
+      "widthRaw": 418,
+      "heightRaw": 40,
+      "baselineRawY": 32,
+      "fontBBoxAtBaseline": [
+        0,
+        -28,
+        416,
+        4
+      ],
+      "advanceRaw": 416.0,
+      "alphaBBox": [
+        1,
+        4,
+        417,
+        36
+      ],
+      "rleBytes": 9018,
+      "pixelSHA256": "d70294b18aa09c6beb250b7e0af3d900a98b278783e44a3c021e981ebecba3e9",
+      "rleSHA256": "449ac9ff7f937e499ef2f9c3d2c79b2819aa8d9d6c009ceb18b9f6b67fea6d6f",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2364,
+        418,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 23,
+      "text": "设备号未确认",
+      "fontSizeRawPx": 32,
+      "widthRaw": 194,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        192,
+        5
+      ],
+      "advanceRaw": 192.0,
+      "alphaBBox": [
+        1,
+        4,
+        193,
+        36
+      ],
+      "rleBytes": 3822,
+      "pixelSHA256": "a14f6e7d182c40b44b6051f2ef8b81a734a06a8c06594a3f5185da36a7e094ca",
+      "rleSHA256": "b19a24d67776168e67fbb37a14332257d4d25067cff078f5ac41f557c4900cc8",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2412,
+        194,
+        40
+      ]
+    },
+    {
+      "group": "debug",
+      "index": 24,
+      "text": "未知",
+      "fontSizeRawPx": 32,
+      "widthRaw": 66,
+      "heightRaw": 40,
+      "baselineRawY": 31,
+      "fontBBoxAtBaseline": [
+        0,
+        -27,
+        64,
+        4
+      ],
+      "advanceRaw": 64.0,
+      "alphaBBox": [
+        1,
+        4,
+        64,
+        35
+      ],
+      "rleBytes": 1270,
+      "pixelSHA256": "ac805d5a567fc88d79babc3baeb5587f4cd55df00c355c67958d22c1fa32447b",
+      "rleSHA256": "6791dedae551c94a88ab2558b104a9da2cf5a00e6b15ef38908bdd764dc3e60a",
+      "rleRoundtripPassed": true,
+      "headerRoundtripPassed": true,
+      "pixelsEqualToReference": true,
+      "atlasRectXYWH": [
+        4,
+        2460,
+        66,
+        40
+      ]
+    }
+  ],
+  "outputs": {
+    "src/ui_zh.h": {
+      "sha256": "c366a65b67794858ce3800a49aa1f05139078d69c17aec1dbbe1841d6dde8f21",
+      "bytes": 631666
+    },
+    "design-review/ui-mask-overview.png": {
+      "sha256": "3c20eb8bf041b2c174aac91cc6f1d4a0d7f34a37e9526ede9d49284f4533cb60",
+      "bytes": 443893
+    },
+    "design-review/ui-mask-atlas.png": {
+      "sha256": "fbd80484a6ce4bb92f03c76f13458c1320fc52b07f3df6767beb9ccc2918b0c2",
+      "bytes": 95376
+    },
+    "design-review/ui-mask-counter.png": {
+      "sha256": "2c1ce564b2b92939f736c09960696d71d3e58c920ab7348861586aa436392dca",
+      "bytes": 1428
+    },
+    "design-review/ui-mask-suffix.png": {
+      "sha256": "57797ccfe12f923336532567d0d2406c1ef341375d0ced6218a715dc692f0435",
+      "bytes": 1213
+    },
+    "design-review/ui-mask-countdown.png": {
+      "sha256": "47b0ace5474555368c2386eb9bffaa409f7a5abbc3ff42cbac19ae293821dc39",
+      "bytes": 72379
+    }
+  },
+  "cleanup": {
+    "deletedFiles": 0,
+    "freedBytes": 0,
+    "note": "检查后无可删除项；仅保留脚本、生成头文件、字模审阅图和核验报告。"
+  },
+  "git": "按委派要求未提交/推送；由主代理统一集成。",
+  "usbWritten": false,
+  "compiled": false,
+  "qemuRun": false,
+  "physicalUEFITest": false
+}

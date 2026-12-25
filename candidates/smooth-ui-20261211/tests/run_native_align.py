@@ -92,8 +92,8 @@ def main():
         # Conversion runs even when the C process failed after exporting earlier snapshots.
         for ppm in sorted(snapshots.glob('*.ppm')):
             report['screenshots'].append(ppm_to_png(ppm))
-        report['expectedScreenshotCount'] = 28
-        report['screenshotMatrixComplete'] = len(report['screenshots']) == 28
+        report['expectedScreenshotCount'] = 40
+        report['screenshotMatrixComplete'] = len(report['screenshots']) == 40
         report['snapshotSHA256'] = hashes(out / 'snapshot')
         report['liveSourcesSHA256After'] = hashes(ROOT / 'src')
         report['liveSourcesMatchSnapshot'] = report['liveSourcesSHA256After'] == report['sourcesSHA256']

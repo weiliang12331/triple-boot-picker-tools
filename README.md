@@ -2,11 +2,11 @@
 
 面向 **Windows、macOS（OpenCore）和已安装 Ubuntu** 的 x86_64 UEFI 图形选择器，供已有三系统引导介质使用。主页以五项轮播呈现 Windows、macOS、Ubuntu、FirPE 和工具齿轮；用户可临时选择启动项、保存以后使用的默认系统，或进入安装与恢复工具页。项目同时保存生产 C 源码、原生渲染检查、隔离 EFI/GRUB 验证和各阶段部署证据。
 
-**当前版本是 2026-12-11「设置齿轮与圆环对齐版」。** 该版于当日 **12:43（北京时间）**部署到已核验身份的既定 SanDisk U 盘，并完成独立进程的无缓冲读回复核。此次只替换 `EFI/TribootSnap/Picker.efi`，其余 **832 个受保护文件未变**，默认系统仍为 **Windows**。文件部署、隔离启动与实体画面验收是三件事：**本版尚未重启主机、未完成实体 UEFI 画面和三系统真实启动验收，不能宣称实体屏幕无闪烁。**
+**最后一次有实体部署回执的版本是 2026-12-11「设置齿轮与圆环对齐版」。** 当日 12:43（北京时间）只替换了既定 SanDisk 介质上的 `EFI/TribootSnap/Picker.efi`，其余 832 个受保护文件未变，默认系统为 Windows。2026-12-25 本机复核发现，该 SanDisk 现在是 macOS/OpenCore 安装盘，介质身份与部署回执不同，仓库规定的 GRUB 启动链也不存在。因此，12-11 的部署记录仅描述历史状态，不能代表当前 U 盘已安装三系统菜单。Smooth UI 是待部署候选，尚无实体 UEFI 画面和三系统真实启动验收。
 
 [使用说明](docs/zh-CN/使用说明.md) · [开发与验证](docs/zh-CN/开发与验证.md) · [当前候选说明](candidates/gear-align-20261211/README.md) · [部署摘要](candidates/gear-align-20261211/deployment-summary.json) · [隔离集成摘要](candidates/gear-align-20261211/integration-summary.json) · [历史预览与来源](docs/preview/README.md) · [任务收尾规范](docs/zh-CN/任务收尾规范.md) · [本次清理与收尾记录](docs/maintenance/20261211-任务收尾记录.md)
 
-## 当前 EFI 界面
+## 最近一次已部署 EFI 界面
 
 下图是**当前已部署二进制在隔离 QEMU/OVMF 中实际运行的 EFI 截图**，2560 × 1600，齿轮选中、默认 Windows。它展示菜单与齿轮位置，**不是浏览器概念图，也不是实体机照片**。
 

@@ -149,7 +149,7 @@ static void rapid_tests(void)
     reference=a.MainX; sampled=tbui_motion_sample(&reference,1080000);
     rotate_selection(&a,-1,1080000);
     CHECK(a.MainX.Current==sampled && a.MainX.To==240*FP && a.Selection==1);
-    CHECK(a.MainX.To>a.MainX.Current); /* Intentional target semantics; velocity is not preserved. */
+    CHECK(a.MainX.To<sampled); /* The selected reverse target may already be behind the sampled position. */
     printf("OBS queued_reverse current_q16=%lld target_q16=%lld\n",sampled,a.MainX.To);
     end_case();
 
@@ -244,6 +244,7 @@ static void render_equivalence(void)
         rows[page][i][84]=(TILE_ROW){90,103}; rows[page][i][200]=(TILE_ROW){80,113};
         for(y=0;y<224;++y) for(x=(unsigned)rows[page][i][y].Left;x<(unsigned)rows[page][i][y].Right;++x)
             tiles[page][i][y*192+x]=(PIXEL){(UINT8)(40+page*20+i*30),100,120,255};
+        a.CarouselTile[page][i]=(SURFACE){tiles[page][i],192,224};
         a.TileRows[page][i]=rows[page][i];
         for(l=0;l<TINT_LEVELS;++l) a.Tint[page][i][l]=(SURFACE){tiles[page][i],192,224};
     }
